@@ -22,8 +22,15 @@ type MeetingWindow struct {
 
 // MeetingStatus trả too_early | open | too_late cho lịch hẹn CONFIRMED chưa kết thúc buổi tư vấn;
 // rỗng khi lịch hẹn không có phòng họp (chưa thanh toán, đã hủy, đã hoàn thành).
+// Phòng đang được chuyên gia mở lại (MeetingReopenedUntil) luôn trả open, kể cả buổi đã hoàn thành.
 func (w MeetingWindow) MeetingStatus(a Appointment, nowMs int64) string {
-	if a.Status != AppointmentStatusConfirmed || a.SessionCompletedAt != nil || a.StartTime == 0 {
+	if a.StartTime == 0 || (a.Status != AppointmentStatusConfirmed && a.Status != AppointmentStatusCompleted) {
+		return ""
+	}
+	if a.MeetingReopenedUntil != nil && nowMs < *a.MeetingReopenedUntil {
+		return MeetingStatusOpen
+	}
+	if a.Status != AppointmentStatusConfirmed || a.SessionCompletedAt != nil {
 		return ""
 	}
 	if nowMs < a.StartTime-w.Early.Milliseconds() {

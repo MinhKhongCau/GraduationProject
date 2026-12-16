@@ -50,6 +50,7 @@ export const BOOKING_ENDPOINTS = {
   /** [ADMIN] Scoped to experts the admin approved (manages). */
   ADMIN_APPOINTMENTS: "/booking/appointments/admin",
   CANCEL_APPOINTMENT: (appointmentId: string) => `/booking/appointments/${appointmentId}/cancel`,
+  REOPEN_MEETING_ROOM: (appointmentId: string) => `/booking/appointments/${appointmentId}/reopen-room`,
   APPOINTMENT_MEDICAL_RECORD: (appointmentId: string) => `/booking/appointments/${appointmentId}/medical-record`,
   MEDICAL_RECORDS: "/booking/medical-records",
   MEDICAL_RECORD: (recordId: string) => `/booking/medical-records/${recordId}`,

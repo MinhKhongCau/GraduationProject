@@ -130,3 +130,15 @@ export function useCancelBooking() {
     },
   });
 }
+
+export function useReopenMeetingRoom() {
+  const queryClient = useQueryClient();
+
+  return useApiMutation({
+    mutationFn: (appointmentId: string) => bookingApi.reopenMeetingRoom(appointmentId),
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: QUERY_KEYS.myBookings() });
+      queryClient.invalidateQueries({ queryKey: ["booking", "expert-appointments"] });
+    },
+  });
+}

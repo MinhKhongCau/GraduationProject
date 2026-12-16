@@ -146,6 +146,11 @@ export async function cancelAppointment(appointmentId: string, reason: string): 
   await bookingClient.patch(BOOKING_ENDPOINTS.CANCEL_APPOINTMENT(appointmentId), { reason });
 }
 
+/** [EXPERT] Reopens a closed meeting room to extend the call. Does not change the session's completion or payout. */
+export async function reopenMeetingRoom(appointmentId: string): Promise<void> {
+  await bookingClient.post(BOOKING_ENDPOINTS.REOPEN_MEETING_ROOM(appointmentId));
+}
+
 /** [PUBLIC] Admin-managed shift templates an expert can attach to a weekday. */
 export async function getShiftTemplates(): Promise<TimeTemplate[]> {
   const response = await bookingClient.get<ServiceEnvelope<any>>(

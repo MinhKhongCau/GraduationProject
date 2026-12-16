@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { ClipboardList, Eye, FileText, XCircle } from "lucide-react";
-import { useAppointmentMedicalRecord, type AppointmentWithPatient } from "@/hooks";
+import { useAppointmentMedicalRecord, useReopenMeetingRoom, type AppointmentWithPatient } from "@/hooks";
+import { useErrorContext } from "@/context/ErrorContext";
 import { SaveMedicalRecordModal } from "@/components/medical-record/SaveMedicalRecordModal";
 import { MedicalRecordDetailModal } from "@/components/medical-record/MedicalRecordDetailModal";
 import { MedicalRecordLoadingModal } from "@/components/medical-record/MedicalRecordLoadingModal";
@@ -28,6 +29,8 @@ export function AppointmentTableRow({ appointment, columns, onCancel }: Appointm
   const [saveModalOpen, setSaveModalOpen] = useState(false);
   const [recordOpen, setRecordOpen] = useState(false);
   const [appointmentDetailOpen, setAppointmentDetailOpen] = useState(false);
+  const reopenRoom = useReopenMeetingRoom();
+  const { showSuccess } = useErrorContext();
 
   const hasRecord = !!appointment.hasMedicalRecord;
   // Load the record only when it is viewed, or edited when one already exists (to prefill the form).
@@ -56,7 +59,15 @@ export function AppointmentTableRow({ appointment, columns, onCancel }: Appointm
           <Eye className="h-4 w-4" aria-hidden="true" />
           Chi tiết
         </RowActionItem>
-        <MeetingRoomActionItem appointment={appointment} />
+        <MeetingRoomActionItem
+          appointment={appointment}
+          isReopening={reopenRoom.isPending}
+          onReopen={() =>
+            reopenRoom.mutate(appointment.appointmentId, {
+              onSuccess: () => showSuccess("Đã mở lại phòng tư vấn."),
+            })
+          }
+        />
         {hasRecord && (
           <RowActionItem onSelect={() => setRecordOpen(true)}>
             <FileText className="h-4 w-4" aria-hidden="true" />

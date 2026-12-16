@@ -99,9 +99,19 @@ describe("Meet room (paid appointment link)", () => {
   test.each([
     ["unpaid appointment", meeting({ status: "PENDING_PAYMENT" }), "not_paid"],
     ["session already ended", meeting({ session_completed_at: NOW - MIN }), "ended"],
+    ["session ended and reopening expired", meeting({ session_completed_at: NOW - 2 * MIN, meeting_reopened_until: NOW - MIN }), "ended"],
   ])("rejects join: %s", async (_name, meetingData, code) => {
     const { call } = setup({ user: patient, meetingData });
     expect(await call("meet:join", { meetingToken: "tok-1" })).toMatchObject({ ok: false, code });
+  });
+
+  test("expert reopened a completed session: joins again", async () => {
+    const { call, socket } = setup({
+      user: expert,
+      meetingData: meeting({ session_completed_at: NOW - MIN, meeting_reopened_until: NOW + 60 * MIN }),
+    });
+    expect(await call("meet:join", { meetingToken: "tok-1" })).toMatchObject({ ok: true, role: "EXPERT" });
+    expect(socket.join).toHaveBeenCalled();
   });
 
   test.each([

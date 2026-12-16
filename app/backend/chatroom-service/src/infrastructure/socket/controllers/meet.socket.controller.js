@@ -95,7 +95,7 @@ export function meetSocketController(io, socket, deps = defaultDeps()) {
       if (meeting && (await deps.store.isEnded(meeting.appointment_id))) {
         throw new MeetError("ended", "This session has already ended");
       }
-      const role = resolveParticipant(meeting, user());
+      const role = resolveParticipant(meeting, user(), deps.now());
 
       await leave(); // one meeting per socket
       const meet = {

@@ -70,6 +70,46 @@ func (h *Handler) InternalCompleteSession(c *gin.Context) {
 	response.Success(c, "Session completed", result)
 }
 
+// ReopenMeetingRoom — POST /appointments/:id/reopen-room
+// Chuyên gia tự nguyện mở lại phòng tư vấn đã đóng để gọi thêm giờ. Không tính tiền thêm.
+func (h *Handler) ReopenMeetingRoom(c *gin.Context) {
+	appointmentID := strings.TrimSpace(c.Param("id"))
+	if _, err := uuid.Parse(appointmentID); err != nil {
+		response.Error(c, http.StatusBadRequest, "invalid appointment_id", err.Error())
+		return
+	}
+	expertID := c.GetHeader("X-User-Id")
+	if c.GetHeader("X-User-Role") != "EXPERT" || expertID == "" {
+		response.Error(c, http.StatusForbidden, "Only experts can reopen the meeting room", "forbidden")
+		return
+	}
+	meetings, ok := h.usecase.(appappointment.MeetingUsecase)
+	if !ok {
+		response.Error(c, http.StatusNotImplemented, "Meetings are not configured", "not_implemented")
+		return
+	}
+
+	result, err := meetings.ReopenMeetingRoom(c.Request.Context(), appointmentID, expertID)
+	if err != nil {
+		respondReopenError(c, err)
+		return
+	}
+	response.Success(c, "Meeting room reopened", result)
+}
+
+func respondReopenError(c *gin.Context, err error) {
+	switch {
+	case errors.Is(err, appappointment.ErrNotFound):
+		response.Error(c, http.StatusNotFound, "Appointment not found", err.Error())
+	case errors.Is(err, appappointment.ErrRoomReopenForbidden):
+		response.Error(c, http.StatusForbidden, "Only the appointment's expert can reopen the meeting room", err.Error())
+	case errors.Is(err, appappointment.ErrRoomNotReopenable):
+		response.Error(c, http.StatusConflict, "Meeting room cannot be reopened", err.Error())
+	default:
+		response.Error(c, http.StatusInternalServerError, "Meeting operation failed", err.Error())
+	}
+}
+
 func (h *Handler) meetingUsecase(c *gin.Context) (appappointment.MeetingUsecase, bool) {
 	if callerID, ok := middleware.GetCallerID(c); !ok || callerID != MeetingCallerID {
 		response.Error(c, http.StatusForbidden, "Forbidden", "caller is not allowed to manage meetings")
