@@ -32,6 +32,10 @@ func (u *fakeMeetingUsecase) CompleteSession(ctx context.Context, command appapp
 	return &appappointment.SessionCompletion{AppointmentID: command.AppointmentID, Settled: true}, nil
 }
 
+func (u *fakeMeetingUsecase) ReopenMeetingRoom(ctx context.Context, appointmentID, expertID string) (*appappointment.RoomReopen, error) {
+	return &appappointment.RoomReopen{AppointmentID: appointmentID}, nil
+}
+
 const testAppointmentID = "6f1c2b8e-4c1a-4d55-9a4e-2f0d7b1e9c11"
 
 func completeSessionContext(callerID, body string) (*gin.Context, *httptest.ResponseRecorder) {

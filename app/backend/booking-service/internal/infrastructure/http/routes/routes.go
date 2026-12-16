@@ -49,6 +49,7 @@ func RegisterAppointmentRoutes(publicGroup, privateGroup *gin.RouterGroup, inter
 	privateGroup.GET("/appointments/admin", h.GetAdmin)
 	privateGroup.GET("/appointments/:id", h.GetDetail)
 	privateGroup.PATCH("/appointments/:id/cancel", h.Cancel)
+	privateGroup.POST("/appointments/:id/reopen-room", h.ReopenMeetingRoom)
 
 	// ── Medical Record routes ──────────────────────────────────────────────
 	privateGroup.POST("/appointments/:id/medical-record", h.SaveMedicalRecord)
