@@ -218,11 +218,45 @@ export function RowActionSeparator() {
 }
 
 /**
- * "Vào phòng tư vấn" for a CONFIRMED appointment. Too early: link hidden, disabled item with the slot time.
- * Too late: disabled "room closed". No link yet: disabled "not ready".
+ * "Vào phòng tư vấn" for a CONFIRMED or COMPLETED appointment. Too early: link hidden, disabled item with the slot time.
+ * Closed (too late, or completed without a reopen): disabled "room closed", or "reopen" when `onReopen` is passed.
+ * No link yet: disabled "not ready".
  */
-export function MeetingRoomActionItem({ appointment }: { appointment: Appointment }) {
-  if (appointment.statusLabel !== "CONFIRMED") return null;
+export function MeetingRoomActionItem({
+  appointment,
+  onReopen,
+  isReopening = false,
+}: {
+  appointment: Appointment;
+  /** Expert only. Patients leave it out and see the closed state. */
+  onReopen?: () => void;
+  isReopening?: boolean;
+}) {
+  if (appointment.statusLabel !== "CONFIRMED" && appointment.statusLabel !== "COMPLETED") return null;
+
+  const isClosed =
+    appointment.meetingStatus === "too_late" ||
+    (appointment.statusLabel === "COMPLETED" && appointment.meetingStatus !== "open");
+  if (isClosed) {
+    if (onReopen) {
+      return (
+        <RowActionItem disabled={isReopening} onSelect={onReopen}>
+          <Video className="h-4 w-4" aria-hidden="true" />
+          {isReopening ? "Đang mở lại phòng..." : "Mở lại phòng tư vấn"}
+        </RowActionItem>
+      );
+    }
+    if (appointment.statusLabel === "COMPLETED") return null;
+    return (
+      <RowActionItem disabled>
+        <Video className="h-4 w-4" aria-hidden="true" />
+        <span>
+          Phòng tư vấn đã đóng
+          <span className="block text-xs font-normal text-muted-foreground">Chuyên gia có thể mở lại phòng</span>
+        </span>
+      </RowActionItem>
+    );
+  }
   if (appointment.meetingStatus === "too_early") {
     const slot = appointmentSlot(appointment);
     return (
@@ -236,14 +270,6 @@ export function MeetingRoomActionItem({ appointment }: { appointment: Appointmen
             </span>
           )}
         </span>
-      </RowActionItem>
-    );
-  }
-  if (appointment.meetingStatus === "too_late") {
-    return (
-      <RowActionItem disabled>
-        <Video className="h-4 w-4" aria-hidden="true" />
-        Phòng tư vấn đã đóng
       </RowActionItem>
     );
   }

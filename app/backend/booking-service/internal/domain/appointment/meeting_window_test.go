@@ -12,6 +12,7 @@ func TestMeetingWindowStatus(t *testing.T) {
 	minute := int64(time.Minute / time.Millisecond)
 	confirmed := Appointment{Status: AppointmentStatusConfirmed, StartTime: start, EndTime: end}
 	completedAt := end
+	reopenedUntil := end + 90*minute
 
 	cases := []struct {
 		name string
@@ -28,6 +29,9 @@ func TestMeetingWindowStatus(t *testing.T) {
 		{"completed has no room", Appointment{Status: AppointmentStatusCompleted, StartTime: start, EndTime: end}, start, ""},
 		{"session already ended", Appointment{Status: AppointmentStatusConfirmed, StartTime: start, EndTime: end, SessionCompletedAt: &completedAt}, start, ""},
 		{"slot time unknown", Appointment{Status: AppointmentStatusConfirmed}, start, ""},
+		{"reopened after late window", Appointment{Status: AppointmentStatusConfirmed, StartTime: start, EndTime: end, MeetingReopenedUntil: &reopenedUntil}, end + 61*minute, MeetingStatusOpen},
+		{"reopened completed session", Appointment{Status: AppointmentStatusCompleted, StartTime: start, EndTime: end, SessionCompletedAt: &completedAt, MeetingReopenedUntil: &reopenedUntil}, end + 61*minute, MeetingStatusOpen},
+		{"reopen expired on completed session", Appointment{Status: AppointmentStatusCompleted, StartTime: start, EndTime: end, SessionCompletedAt: &completedAt, MeetingReopenedUntil: &reopenedUntil}, reopenedUntil, ""},
 	}
 	for _, tc := range cases {
 		if got := window.MeetingStatus(tc.appt, tc.now); got != tc.want {

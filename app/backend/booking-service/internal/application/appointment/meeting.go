@@ -20,6 +20,9 @@ var (
 	ErrSessionTooShort        = errors.New("expert presence is shorter than the required minimum")
 	ErrSettlementUnavailable  = errors.New("session settlement is not configured")
 	ErrSessionSettlementFails = errors.New("session completed but payout failed")
+	ErrRoomReopenForbidden    = errors.New("only the appointment's expert can reopen the meeting room")
+	ErrRoomNotReopenable      = errors.New("meeting room cannot be reopened")
+	ErrMeetingsUnavailable    = errors.New("meetings are not configured")
 )
 
 const DefaultMeetingBaseURL = "http://localhost:3000/meet"
@@ -51,13 +54,14 @@ type MeetingOptions struct {
 
 // MeetingInfo là thông tin chatroom-service cần để cho phép vào phòng họp.
 type MeetingInfo struct {
-	AppointmentID      string `json:"appointment_id"`
-	PatientID          string `json:"patient_id"`
-	ExpertID           string `json:"expert_id"`
-	Status             string `json:"status"`
-	StartTime          int64  `json:"start_time"`
-	EndTime            int64  `json:"end_time"`
-	SessionCompletedAt *int64 `json:"session_completed_at"`
+	AppointmentID        string `json:"appointment_id"`
+	PatientID            string `json:"patient_id"`
+	ExpertID             string `json:"expert_id"`
+	Status               string `json:"status"`
+	StartTime            int64  `json:"start_time"`
+	EndTime              int64  `json:"end_time"`
+	SessionCompletedAt   *int64 `json:"session_completed_at"`
+	MeetingReopenedUntil *int64 `json:"meeting_reopened_until"`
 	// MinimumPresenceSeconds: chatroom-service dùng để biết khi nào chuyên gia được kết thúc buổi.
 	MinimumPresenceSeconds int64 `json:"minimum_presence_seconds"`
 }
@@ -75,10 +79,16 @@ type SessionCompletion struct {
 	Settled            bool   `json:"settled"`
 }
 
+type RoomReopen struct {
+	AppointmentID        string `json:"appointment_id"`
+	MeetingReopenedUntil int64  `json:"meeting_reopened_until"`
+}
+
 // MeetingUsecase: phòng họp giữa bệnh nhân và chuyên gia (chatroom-service gọi qua /internal).
 type MeetingUsecase interface {
 	GetMeetingByToken(ctx context.Context, token string) (*MeetingInfo, error)
 	CompleteSession(ctx context.Context, command CompleteSessionCommand) (*SessionCompletion, error)
+	ReopenMeetingRoom(ctx context.Context, appointmentID, expertID string) (*RoomReopen, error)
 }
 
 // NewUsecaseWithMeetings giống NewUsecaseWithProfiles và bật phòng họp + chi trả sau buổi tư vấn.
@@ -186,6 +196,53 @@ func (u *appointmentUsecase) CompleteSession(ctx context.Context, command Comple
 	}
 	result.Settled = true
 	return result, nil
+}
+
+// ReopenMeetingRoom cho chuyên gia mở lại phòng đã đóng để gọi thêm giờ. Không đổi trạng thái buổi
+// tư vấn và không gọi chi trả: buổi đã hoàn thành thì giữ nguyên.
+func (u *appointmentUsecase) ReopenMeetingRoom(ctx context.Context, appointmentID, expertID string) (*RoomReopen, error) {
+	if appointmentID == "" {
+		return nil, ErrNotFound
+	}
+	if u.uow == nil {
+		return nil, ErrReadRepositoryUnavailable
+	}
+	if u.meetings.Now == nil {
+		return nil, ErrMeetingsUnavailable
+	}
+
+	result := &RoomReopen{AppointmentID: appointmentID}
+	err := u.uow.WithinTx(ctx, func(tx Tx) error {
+		appt, err := tx.LoadAppointmentForUpdate(ctx, appointmentID)
+		if err != nil {
+			return err
+		}
+		slot, err := tx.LoadSlotForUpdate(ctx, appt.SlotID)
+		if err != nil {
+			return err
+		}
+		transition, err := appointmentdomain.PlanMeetingReopen(*appt, *slot, expertID, u.meetings.JoinWindow, u.meetings.Now().UnixMilli())
+		if err != nil {
+			return mapReopenDomainError(err)
+		}
+		result.MeetingReopenedUntil = transition.ReopenedUntil
+		return tx.UpdateAppointment(ctx, appt, transition.AppointmentUpdates)
+	})
+	if err != nil {
+		return nil, err
+	}
+	return result, nil
+}
+
+func mapReopenDomainError(err error) error {
+	switch {
+	case errors.Is(err, appointmentdomain.ErrRoomReopenForbidden):
+		return fmt.Errorf("%w: %v", ErrRoomReopenForbidden, err)
+	case errors.Is(err, appointmentdomain.ErrRoomNotReopenable):
+		return fmt.Errorf("%w: %v", ErrRoomNotReopenable, err)
+	default:
+		return err
+	}
 }
 
 func mapSessionDomainError(err error) error {
