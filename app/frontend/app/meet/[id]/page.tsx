@@ -98,7 +98,7 @@ function RemoteTile({ peer }: { peer: MeetPeer }) {
   const label = peer.role ? ROLE_LABEL[peer.role] : "Participant";
   return (
     <div className="relative min-h-0 overflow-hidden rounded-2xl border border-neutral-800 bg-black">
-      <video ref={videoRef} autoPlay playsInline className={peer.stream ? "h-full w-full object-cover" : "hidden"} />
+      <video ref={videoRef} autoPlay playsInline className={peer.stream ? "absolute inset-0 h-full w-full bg-black object-contain" : "hidden"} />
       {!peer.stream && (
         <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 p-6 text-center">
           <Spinner className="h-8 w-8" />
@@ -152,8 +152,8 @@ function MeetCall({ meet }: { meet: ReturnType<typeof useMeetRoom> }) {
     <div
       className={
         alone
-          ? "relative h-full min-h-[60vh] w-full overflow-hidden rounded-2xl border border-neutral-800 bg-neutral-900"
-          : "absolute bottom-4 right-4 z-10 h-36 w-28 overflow-hidden rounded-xl border border-neutral-700 bg-neutral-800 shadow-card sm:h-44 sm:w-36"
+          ? "relative h-full w-full overflow-hidden rounded-2xl border border-neutral-800 bg-neutral-900"
+          : "absolute bottom-4 right-4 z-10 h-32 w-24 overflow-hidden rounded-xl border border-neutral-700 bg-neutral-800 shadow-card sm:h-44 sm:w-36"
       }
     >
       <video
@@ -161,7 +161,7 @@ function MeetCall({ meet }: { meet: ReturnType<typeof useMeetRoom> }) {
         autoPlay
         playsInline
         muted
-        className={meet.isVideoOff ? "hidden" : "h-full w-full -scale-x-100 object-cover"}
+        className={meet.isVideoOff ? "hidden" : "absolute inset-0 h-full w-full -scale-x-100 object-cover"}
       />
       {meet.isVideoOff && (
         <div className="flex h-full w-full items-center justify-center text-neutral-400">
@@ -187,7 +187,7 @@ function MeetCall({ meet }: { meet: ReturnType<typeof useMeetRoom> }) {
   );
 
   return (
-    <div className="flex min-h-screen flex-col bg-neutral-950 text-white">
+    <div className="flex h-dvh flex-col overflow-hidden bg-neutral-950 text-white">
       <header className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 sm:px-6">
         <div className="flex items-center gap-2">
           <span
@@ -212,13 +212,13 @@ function MeetCall({ meet }: { meet: ReturnType<typeof useMeetRoom> }) {
         )}
       </header>
 
-      <main className="relative flex flex-1 items-center justify-center overflow-hidden px-4 pb-4 sm:px-6">
-        <div className="relative h-full min-h-[60vh] w-full max-w-5xl">
+      <main className="relative flex min-h-0 flex-1 items-center justify-center overflow-hidden px-4 pb-4 sm:px-6">
+        <div className="relative h-full w-full max-w-5xl">
           {alone ? (
             selfView
           ) : (
             <>
-              <div className={`grid h-full min-h-[60vh] auto-rows-fr gap-3 ${gridClass(meet.peers.length)}`}>
+              <div className={`grid h-full w-full auto-rows-fr gap-3 ${gridClass(meet.peers.length)}`}>
                 {meet.peers.map((peer) => (
                   <RemoteTile key={peer.id} peer={peer} />
                 ))}

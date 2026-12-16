@@ -58,24 +58,24 @@ export function CallOverlay({
       <div className="relative flex h-full max-h-[800px] w-full max-w-[600px] flex-col overflow-hidden rounded-2xl bg-neutral-900 border border-neutral-800 shadow-elevated">
         {/* Active Call UI */}
         {status === "connected" && (
-          <div className="relative flex-1 bg-black">
+          <div className="relative min-h-0 flex-1 bg-black">
             {/* Remote Video (Full Screen inside container) */}
             <video
               ref={remoteVideoRef}
               autoPlay
               playsInline
-              className="h-full w-full object-cover"
+              className="absolute inset-0 h-full w-full object-contain"
             />
 
             {/* Local Video (Thumbnail overlay) */}
             {!isVideoOff && localStream && (
-              <div className="absolute right-4 top-4 h-36 w-28 overflow-hidden rounded-xl border border-neutral-700 bg-neutral-800 shadow-card">
+              <div className="absolute right-4 top-4 h-32 w-24 overflow-hidden rounded-xl border border-neutral-700 bg-neutral-800 shadow-card">
                 <video
                   ref={localVideoRef}
                   autoPlay
                   playsInline
                   muted
-                  className="h-full w-full object-cover"
+                  className="absolute inset-0 h-full w-full object-cover"
                 />
               </div>
             )}
