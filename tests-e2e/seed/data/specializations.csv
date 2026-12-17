@@ -1,0 +1,501 @@
+code,name,slug,description,symptoms,location
+SEED-SPEC-0001,Tâm lý lâm sàng 001,seed-tam-ly-lam-sang-001,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Cô đơn, Tự ti",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0002,Tâm lý trẻ em 002,seed-tam-ly-tre-em-002,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Khó tập trung",Cơ sở Quận 1
+SEED-SPEC-0003,Tâm lý vị thành niên 003,seed-tam-ly-vi-thanh-nien-003,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Mất động lực, Lo âu kéo dài, Tự ti",Cơ sở Quận 7
+SEED-SPEC-0004,Trị liệu hôn nhân 004,seed-tri-lieu-hon-nhan-004,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Lo âu kéo dài, Mất ngủ, Cô đơn",Cơ sở Cầu Giấy
+SEED-SPEC-0005,Trị liệu gia đình 005,seed-tri-lieu-gia-dinh-005,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Cáu gắt, Mệt mỏi",Cơ sở Thủ Đức
+SEED-SPEC-0006,Rối loạn lo âu 006,seed-roi-loan-lo-au-006,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Cáu gắt, Mệt mỏi, Ám ảnh",Cơ sở Quận 1
+SEED-SPEC-0007,Trầm cảm 007,seed-tram-cam-007,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Cáu gắt, Lo âu kéo dài, Hoảng sợ",Cơ sở Quận 1
+SEED-SPEC-0008,Rối loạn giấc ngủ 008,seed-roi-loan-giac-ngu-008,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Tự ti, Hồi hộp",Cơ sở Thủ Đức
+SEED-SPEC-0009,Quản lý căng thẳng 009,seed-quan-ly-cang-thang-009,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Trầm cảm",Cơ sở Quận 7
+SEED-SPEC-0010,Tâm lý học đường 010,seed-tam-ly-hoc-duong-010,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Căng thẳng, Ám ảnh, Lo âu kéo dài",Tư vấn trực tuyến
+SEED-SPEC-0011,Tâm lý lao động 011,seed-tam-ly-lao-dong-011,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Cáu gắt",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0012,Nghiện hành vi 012,seed-nghien-hanh-vi-012,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Cáu gắt, Chán ăn",Cơ sở Thủ Đức
+SEED-SPEC-0013,Sang chấn tâm lý 013,seed-sang-chan-tam-ly-013,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Mất ngủ, Hồi hộp, Tự ti",Cơ sở Cầu Giấy
+SEED-SPEC-0014,Rối loạn ăn uống 014,seed-roi-loan-an-uong-014,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Lo âu kéo dài, Hồi hộp, Ám ảnh",Cơ sở Quận 7
+SEED-SPEC-0015,Tâm lý người cao tuổi 015,seed-tam-ly-nguoi-cao-tuoi-015,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Chán ăn, Trầm cảm, Hồi hộp",Tư vấn trực tuyến
+SEED-SPEC-0016,Phát triển bản thân 016,seed-phat-trien-ban-than-016,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Tự ti",Cơ sở Quận 7
+SEED-SPEC-0017,Trị liệu nhận thức hành vi 017,seed-tri-lieu-nhan-thuc-hanh-vi-017,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Tự ti, Ám ảnh",Cơ sở Cầu Giấy
+SEED-SPEC-0018,Chánh niệm 018,seed-chanh-niem-018,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Mất ngủ, Căng thẳng, Trầm cảm",Tư vấn trực tuyến
+SEED-SPEC-0019,Tâm lý thể thao 019,seed-tam-ly-the-thao-019,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Cáu gắt, Hoảng sợ",Cơ sở Thủ Đức
+SEED-SPEC-0020,Rối loạn cảm xúc 020,seed-roi-loan-cam-xuc-020,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Tự ti",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0021,Tâm lý lâm sàng 021,seed-tam-ly-lam-sang-021,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Căng thẳng, Cô đơn, Trầm cảm",Cơ sở Quận 7
+SEED-SPEC-0022,Tâm lý trẻ em 022,seed-tam-ly-tre-em-022,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Trầm cảm",Cơ sở Quận 7
+SEED-SPEC-0023,Tâm lý vị thành niên 023,seed-tam-ly-vi-thanh-nien-023,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Hồi hộp",Tư vấn trực tuyến
+SEED-SPEC-0024,Trị liệu hôn nhân 024,seed-tri-lieu-hon-nhan-024,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Chán ăn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0025,Trị liệu gia đình 025,seed-tri-lieu-gia-dinh-025,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Ám ảnh, Cô đơn, Hoảng sợ",Cơ sở Quận 7
+SEED-SPEC-0026,Rối loạn lo âu 026,seed-roi-loan-lo-au-026,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Ám ảnh, Cáu gắt, Khó tập trung",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0027,Trầm cảm 027,seed-tram-cam-027,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Tự ti",Cơ sở Quận 7
+SEED-SPEC-0028,Rối loạn giấc ngủ 028,seed-roi-loan-giac-ngu-028,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Cô đơn, Khó tập trung",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0029,Quản lý căng thẳng 029,seed-quan-ly-cang-thang-029,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mệt mỏi, Tự ti",Cơ sở Quận 1
+SEED-SPEC-0030,Tâm lý học đường 030,seed-tam-ly-hoc-duong-030,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Lo âu kéo dài",Cơ sở Thủ Đức
+SEED-SPEC-0031,Tâm lý lao động 031,seed-tam-ly-lao-dong-031,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Mất ngủ, Khó tập trung, Căng thẳng",Cơ sở Thủ Đức
+SEED-SPEC-0032,Nghiện hành vi 032,seed-nghien-hanh-vi-032,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Trầm cảm",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0033,Sang chấn tâm lý 033,seed-sang-chan-tam-ly-033,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Mất động lực, Căng thẳng, Tự ti",Cơ sở Quận 7
+SEED-SPEC-0034,Rối loạn ăn uống 034,seed-roi-loan-an-uong-034,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Hoảng sợ",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0035,Tâm lý người cao tuổi 035,seed-tam-ly-nguoi-cao-tuoi-035,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Khó tập trung, Hồi hộp, Chán ăn",Cơ sở Quận 7
+SEED-SPEC-0036,Phát triển bản thân 036,seed-phat-trien-ban-than-036,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Cáu gắt",Cơ sở Cầu Giấy
+SEED-SPEC-0037,Trị liệu nhận thức hành vi 037,seed-tri-lieu-nhan-thuc-hanh-vi-037,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Căng thẳng, Lo âu kéo dài",Cơ sở Quận 1
+SEED-SPEC-0038,Chánh niệm 038,seed-chanh-niem-038,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Cô đơn, Ám ảnh, Mệt mỏi",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0039,Tâm lý thể thao 039,seed-tam-ly-the-thao-039,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Căng thẳng, Hồi hộp, Chán ăn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0040,Rối loạn cảm xúc 040,seed-roi-loan-cam-xuc-040,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Hồi hộp",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0041,Tâm lý lâm sàng 041,seed-tam-ly-lam-sang-041,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Lo âu kéo dài, Ám ảnh",Cơ sở Quận 7
+SEED-SPEC-0042,Tâm lý trẻ em 042,seed-tam-ly-tre-em-042,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Căng thẳng, Mệt mỏi, Hoảng sợ",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0043,Tâm lý vị thành niên 043,seed-tam-ly-vi-thanh-nien-043,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Hồi hộp, Cáu gắt, Căng thẳng",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0044,Trị liệu hôn nhân 044,seed-tri-lieu-hon-nhan-044,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Tự ti",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0045,Trị liệu gia đình 045,seed-tri-lieu-gia-dinh-045,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Tự ti, Khó tập trung",Cơ sở Thủ Đức
+SEED-SPEC-0046,Rối loạn lo âu 046,seed-roi-loan-lo-au-046,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Trầm cảm",Cơ sở Quận 7
+SEED-SPEC-0047,Trầm cảm 047,seed-tram-cam-047,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Mất động lực",Cơ sở Quận 7
+SEED-SPEC-0048,Rối loạn giấc ngủ 048,seed-roi-loan-giac-ngu-048,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Chán ăn, Hồi hộp",Cơ sở Quận 1
+SEED-SPEC-0049,Quản lý căng thẳng 049,seed-quan-ly-cang-thang-049,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mệt mỏi, Lo âu kéo dài",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0050,Tâm lý học đường 050,seed-tam-ly-hoc-duong-050,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Hoảng sợ, Mất động lực, Mệt mỏi",Cơ sở Cầu Giấy
+SEED-SPEC-0051,Tâm lý lao động 051,seed-tam-ly-lao-dong-051,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Mất ngủ, Ám ảnh",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0052,Nghiện hành vi 052,seed-nghien-hanh-vi-052,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Cáu gắt, Trầm cảm",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0053,Sang chấn tâm lý 053,seed-sang-chan-tam-ly-053,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Lo âu kéo dài, Mệt mỏi, Cô đơn",Cơ sở Quận 1
+SEED-SPEC-0054,Rối loạn ăn uống 054,seed-roi-loan-an-uong-054,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Mất động lực, Cáu gắt, Mất ngủ",Cơ sở Cầu Giấy
+SEED-SPEC-0055,Tâm lý người cao tuổi 055,seed-tam-ly-nguoi-cao-tuoi-055,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Chán ăn, Tự ti, Trầm cảm",Cơ sở Cầu Giấy
+SEED-SPEC-0056,Phát triển bản thân 056,seed-phat-trien-ban-than-056,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Cô đơn",Cơ sở Cầu Giấy
+SEED-SPEC-0057,Trị liệu nhận thức hành vi 057,seed-tri-lieu-nhan-thuc-hanh-vi-057,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Trầm cảm",Cơ sở Cầu Giấy
+SEED-SPEC-0058,Chánh niệm 058,seed-chanh-niem-058,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Cáu gắt, Mất động lực",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0059,Tâm lý thể thao 059,seed-tam-ly-the-thao-059,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Căng thẳng, Cô đơn",Cơ sở Quận 1
+SEED-SPEC-0060,Rối loạn cảm xúc 060,seed-roi-loan-cam-xuc-060,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mệt mỏi, Căng thẳng",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0061,Tâm lý lâm sàng 061,seed-tam-ly-lam-sang-061,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Lo âu kéo dài",Cơ sở Cầu Giấy
+SEED-SPEC-0062,Tâm lý trẻ em 062,seed-tam-ly-tre-em-062,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Lo âu kéo dài, Trầm cảm",Cơ sở Thủ Đức
+SEED-SPEC-0063,Tâm lý vị thành niên 063,seed-tam-ly-vi-thanh-nien-063,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Trầm cảm, Cô đơn",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0064,Trị liệu hôn nhân 064,seed-tri-lieu-hon-nhan-064,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Mệt mỏi, Cáu gắt",Cơ sở Quận 1
+SEED-SPEC-0065,Trị liệu gia đình 065,seed-tri-lieu-gia-dinh-065,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Chán ăn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0066,Rối loạn lo âu 066,seed-roi-loan-lo-au-066,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Trầm cảm, Căng thẳng, Chán ăn",Cơ sở Cầu Giấy
+SEED-SPEC-0067,Trầm cảm 067,seed-tram-cam-067,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Ám ảnh, Căng thẳng, Khó tập trung",Cơ sở Quận 7
+SEED-SPEC-0068,Rối loạn giấc ngủ 068,seed-roi-loan-giac-ngu-068,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Ám ảnh, Mệt mỏi",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0069,Quản lý căng thẳng 069,seed-quan-ly-cang-thang-069,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mất động lực",Cơ sở Thủ Đức
+SEED-SPEC-0070,Tâm lý học đường 070,seed-tam-ly-hoc-duong-070,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mất động lực",Tư vấn trực tuyến
+SEED-SPEC-0071,Tâm lý lao động 071,seed-tam-ly-lao-dong-071,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Hoảng sợ, Ám ảnh, Mất ngủ",Cơ sở Quận 7
+SEED-SPEC-0072,Nghiện hành vi 072,seed-nghien-hanh-vi-072,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Mất ngủ, Hồi hộp, Cáu gắt",Tư vấn trực tuyến
+SEED-SPEC-0073,Sang chấn tâm lý 073,seed-sang-chan-tam-ly-073,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Trầm cảm, Căng thẳng, Hoảng sợ",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0074,Rối loạn ăn uống 074,seed-roi-loan-an-uong-074,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Hoảng sợ",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0075,Tâm lý người cao tuổi 075,seed-tam-ly-nguoi-cao-tuoi-075,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Mất động lực, Chán ăn, Hồi hộp",Cơ sở Quận 7
+SEED-SPEC-0076,Phát triển bản thân 076,seed-phat-trien-ban-than-076,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Tự ti, Ám ảnh, Hồi hộp",Cơ sở Quận 1
+SEED-SPEC-0077,Trị liệu nhận thức hành vi 077,seed-tri-lieu-nhan-thuc-hanh-vi-077,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Mất động lực, Ám ảnh",Cơ sở Cầu Giấy
+SEED-SPEC-0078,Chánh niệm 078,seed-chanh-niem-078,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Mất động lực",Tư vấn trực tuyến
+SEED-SPEC-0079,Tâm lý thể thao 079,seed-tam-ly-the-thao-079,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Tự ti",Cơ sở Quận 1
+SEED-SPEC-0080,Rối loạn cảm xúc 080,seed-roi-loan-cam-xuc-080,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Hồi hộp",Tư vấn trực tuyến
+SEED-SPEC-0081,Tâm lý lâm sàng 081,seed-tam-ly-lam-sang-081,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Cô đơn, Căng thẳng",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0082,Tâm lý trẻ em 082,seed-tam-ly-tre-em-082,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Cáu gắt",Cơ sở Quận 1
+SEED-SPEC-0083,Tâm lý vị thành niên 083,seed-tam-ly-vi-thanh-nien-083,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Cáu gắt, Hồi hộp, Tự ti",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0084,Trị liệu hôn nhân 084,seed-tri-lieu-hon-nhan-084,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Mất động lực, Hoảng sợ",Cơ sở Cầu Giấy
+SEED-SPEC-0085,Trị liệu gia đình 085,seed-tri-lieu-gia-dinh-085,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Lo âu kéo dài, Khó tập trung",Tư vấn trực tuyến
+SEED-SPEC-0086,Rối loạn lo âu 086,seed-roi-loan-lo-au-086,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Mất ngủ, Mất động lực, Lo âu kéo dài",Cơ sở Thủ Đức
+SEED-SPEC-0087,Trầm cảm 087,seed-tram-cam-087,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Mất ngủ, Mất động lực",Cơ sở Quận 1
+SEED-SPEC-0088,Rối loạn giấc ngủ 088,seed-roi-loan-giac-ngu-088,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Cáu gắt, Ám ảnh",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0089,Quản lý căng thẳng 089,seed-quan-ly-cang-thang-089,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Căng thẳng, Mệt mỏi, Tự ti",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0090,Tâm lý học đường 090,seed-tam-ly-hoc-duong-090,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Lo âu kéo dài, Khó tập trung",Cơ sở Quận 1
+SEED-SPEC-0091,Tâm lý lao động 091,seed-tam-ly-lao-dong-091,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Mất động lực, Mệt mỏi, Mất ngủ",Cơ sở Cầu Giấy
+SEED-SPEC-0092,Nghiện hành vi 092,seed-nghien-hanh-vi-092,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Trầm cảm, Lo âu kéo dài",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0093,Sang chấn tâm lý 093,seed-sang-chan-tam-ly-093,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Mất động lực",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0094,Rối loạn ăn uống 094,seed-roi-loan-an-uong-094,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Hồi hộp, Hoảng sợ",Tư vấn trực tuyến
+SEED-SPEC-0095,Tâm lý người cao tuổi 095,seed-tam-ly-nguoi-cao-tuoi-095,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mệt mỏi, Cô đơn",Cơ sở Thủ Đức
+SEED-SPEC-0096,Phát triển bản thân 096,seed-phat-trien-ban-than-096,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Khó tập trung, Lo âu kéo dài, Ám ảnh",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0097,Trị liệu nhận thức hành vi 097,seed-tri-lieu-nhan-thuc-hanh-vi-097,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Khó tập trung, Căng thẳng",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0098,Chánh niệm 098,seed-chanh-niem-098,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Ám ảnh",Cơ sở Quận 7
+SEED-SPEC-0099,Tâm lý thể thao 099,seed-tam-ly-the-thao-099,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Căng thẳng, Trầm cảm, Hoảng sợ",Cơ sở Cầu Giấy
+SEED-SPEC-0100,Rối loạn cảm xúc 100,seed-roi-loan-cam-xuc-100,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Mất động lực, Tự ti, Cáu gắt",Cơ sở Quận 1
+SEED-SPEC-0101,Tâm lý lâm sàng 101,seed-tam-ly-lam-sang-101,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Khó tập trung, Mất ngủ, Mệt mỏi",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0102,Tâm lý trẻ em 102,seed-tam-ly-tre-em-102,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Cáu gắt",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0103,Tâm lý vị thành niên 103,seed-tam-ly-vi-thanh-nien-103,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Căng thẳng",Cơ sở Thủ Đức
+SEED-SPEC-0104,Trị liệu hôn nhân 104,seed-tri-lieu-hon-nhan-104,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Lo âu kéo dài, Hồi hộp, Tự ti",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0105,Trị liệu gia đình 105,seed-tri-lieu-gia-dinh-105,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Chán ăn",Cơ sở Quận 1
+SEED-SPEC-0106,Rối loạn lo âu 106,seed-roi-loan-lo-au-106,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Cô đơn",Cơ sở Quận 7
+SEED-SPEC-0107,Trầm cảm 107,seed-tram-cam-107,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Chán ăn, Trầm cảm, Cáu gắt",Cơ sở Cầu Giấy
+SEED-SPEC-0108,Rối loạn giấc ngủ 108,seed-roi-loan-giac-ngu-108,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Mất động lực, Cô đơn, Cáu gắt",Cơ sở Thủ Đức
+SEED-SPEC-0109,Quản lý căng thẳng 109,seed-quan-ly-cang-thang-109,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Cáu gắt, Cô đơn",Cơ sở Quận 1
+SEED-SPEC-0110,Tâm lý học đường 110,seed-tam-ly-hoc-duong-110,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mất ngủ, Khó tập trung, Cáu gắt",Cơ sở Cầu Giấy
+SEED-SPEC-0111,Tâm lý lao động 111,seed-tam-ly-lao-dong-111,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Căng thẳng, Hồi hộp, Trầm cảm",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0112,Nghiện hành vi 112,seed-nghien-hanh-vi-112,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Khó tập trung, Chán ăn",Tư vấn trực tuyến
+SEED-SPEC-0113,Sang chấn tâm lý 113,seed-sang-chan-tam-ly-113,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Lo âu kéo dài, Chán ăn, Cáu gắt",Cơ sở Quận 1
+SEED-SPEC-0114,Rối loạn ăn uống 114,seed-roi-loan-an-uong-114,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Trầm cảm, Ám ảnh",Cơ sở Quận 1
+SEED-SPEC-0115,Tâm lý người cao tuổi 115,seed-tam-ly-nguoi-cao-tuoi-115,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Cáu gắt, Chán ăn",Cơ sở Quận 7
+SEED-SPEC-0116,Phát triển bản thân 116,seed-phat-trien-ban-than-116,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mất động lực, Cáu gắt, Căng thẳng",Cơ sở Quận 1
+SEED-SPEC-0117,Trị liệu nhận thức hành vi 117,seed-tri-lieu-nhan-thuc-hanh-vi-117,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Mất động lực, Lo âu kéo dài",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0118,Chánh niệm 118,seed-chanh-niem-118,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Căng thẳng",Cơ sở Thủ Đức
+SEED-SPEC-0119,Tâm lý thể thao 119,seed-tam-ly-the-thao-119,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Tự ti",Cơ sở Cầu Giấy
+SEED-SPEC-0120,Rối loạn cảm xúc 120,seed-roi-loan-cam-xuc-120,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Chán ăn, Ám ảnh, Tự ti",Cơ sở Quận 7
+SEED-SPEC-0121,Tâm lý lâm sàng 121,seed-tam-ly-lam-sang-121,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mệt mỏi",Cơ sở Quận 1
+SEED-SPEC-0122,Tâm lý trẻ em 122,seed-tam-ly-tre-em-122,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Hồi hộp, Tự ti",Tư vấn trực tuyến
+SEED-SPEC-0123,Tâm lý vị thành niên 123,seed-tam-ly-vi-thanh-nien-123,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Trầm cảm",Cơ sở Thủ Đức
+SEED-SPEC-0124,Trị liệu hôn nhân 124,seed-tri-lieu-hon-nhan-124,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Căng thẳng, Mất động lực",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0125,Trị liệu gia đình 125,seed-tri-lieu-gia-dinh-125,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Hồi hộp",Cơ sở Thủ Đức
+SEED-SPEC-0126,Rối loạn lo âu 126,seed-roi-loan-lo-au-126,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Lo âu kéo dài, Khó tập trung",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0127,Trầm cảm 127,seed-tram-cam-127,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Chán ăn, Tự ti",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0128,Rối loạn giấc ngủ 128,seed-roi-loan-giac-ngu-128,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Lo âu kéo dài",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0129,Quản lý căng thẳng 129,seed-quan-ly-cang-thang-129,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Căng thẳng",Cơ sở Quận 7
+SEED-SPEC-0130,Tâm lý học đường 130,seed-tam-ly-hoc-duong-130,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mất ngủ",Tư vấn trực tuyến
+SEED-SPEC-0131,Tâm lý lao động 131,seed-tam-ly-lao-dong-131,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mất ngủ",Cơ sở Cầu Giấy
+SEED-SPEC-0132,Nghiện hành vi 132,seed-nghien-hanh-vi-132,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Tự ti, Lo âu kéo dài",Cơ sở Cầu Giấy
+SEED-SPEC-0133,Sang chấn tâm lý 133,seed-sang-chan-tam-ly-133,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Cáu gắt, Tự ti, Hoảng sợ",Cơ sở Quận 1
+SEED-SPEC-0134,Rối loạn ăn uống 134,seed-roi-loan-an-uong-134,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Mất động lực",Tư vấn trực tuyến
+SEED-SPEC-0135,Tâm lý người cao tuổi 135,seed-tam-ly-nguoi-cao-tuoi-135,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Chán ăn",Tư vấn trực tuyến
+SEED-SPEC-0136,Phát triển bản thân 136,seed-phat-trien-ban-than-136,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Cô đơn, Căng thẳng",Cơ sở Quận 1
+SEED-SPEC-0137,Trị liệu nhận thức hành vi 137,seed-tri-lieu-nhan-thuc-hanh-vi-137,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Trầm cảm, Cáu gắt",Cơ sở Quận 1
+SEED-SPEC-0138,Chánh niệm 138,seed-chanh-niem-138,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Mất động lực",Cơ sở Quận 7
+SEED-SPEC-0139,Tâm lý thể thao 139,seed-tam-ly-the-thao-139,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Lo âu kéo dài",Cơ sở Cầu Giấy
+SEED-SPEC-0140,Rối loạn cảm xúc 140,seed-roi-loan-cam-xuc-140,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Hồi hộp, Khó tập trung",Cơ sở Quận 7
+SEED-SPEC-0141,Tâm lý lâm sàng 141,seed-tam-ly-lam-sang-141,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Tự ti, Trầm cảm, Chán ăn",Cơ sở Quận 7
+SEED-SPEC-0142,Tâm lý trẻ em 142,seed-tam-ly-tre-em-142,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Hồi hộp, Cáu gắt, Trầm cảm",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0143,Tâm lý vị thành niên 143,seed-tam-ly-vi-thanh-nien-143,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Trầm cảm",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0144,Trị liệu hôn nhân 144,seed-tri-lieu-hon-nhan-144,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Ám ảnh, Mệt mỏi, Mất động lực",Cơ sở Thủ Đức
+SEED-SPEC-0145,Trị liệu gia đình 145,seed-tri-lieu-gia-dinh-145,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Mệt mỏi, Lo âu kéo dài, Mất ngủ",Cơ sở Thủ Đức
+SEED-SPEC-0146,Rối loạn lo âu 146,seed-roi-loan-lo-au-146,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Ám ảnh, Căng thẳng, Mất động lực",Cơ sở Quận 1
+SEED-SPEC-0147,Trầm cảm 147,seed-tram-cam-147,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Chán ăn, Ám ảnh, Hoảng sợ",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0148,Rối loạn giấc ngủ 148,seed-roi-loan-giac-ngu-148,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Tự ti, Mệt mỏi, Hồi hộp",Cơ sở Thủ Đức
+SEED-SPEC-0149,Quản lý căng thẳng 149,seed-quan-ly-cang-thang-149,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Cáu gắt",Cơ sở Cầu Giấy
+SEED-SPEC-0150,Tâm lý học đường 150,seed-tam-ly-hoc-duong-150,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mệt mỏi, Ám ảnh",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0151,Tâm lý lao động 151,seed-tam-ly-lao-dong-151,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Tự ti",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0152,Nghiện hành vi 152,seed-nghien-hanh-vi-152,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Lo âu kéo dài, Ám ảnh",Cơ sở Cầu Giấy
+SEED-SPEC-0153,Sang chấn tâm lý 153,seed-sang-chan-tam-ly-153,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Cô đơn, Khó tập trung",Tư vấn trực tuyến
+SEED-SPEC-0154,Rối loạn ăn uống 154,seed-roi-loan-an-uong-154,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Mất động lực, Tự ti",Cơ sở Thủ Đức
+SEED-SPEC-0155,Tâm lý người cao tuổi 155,seed-tam-ly-nguoi-cao-tuoi-155,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Hồi hộp, Hoảng sợ",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0156,Phát triển bản thân 156,seed-phat-trien-ban-than-156,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Ám ảnh, Mất động lực",Cơ sở Cầu Giấy
+SEED-SPEC-0157,Trị liệu nhận thức hành vi 157,seed-tri-lieu-nhan-thuc-hanh-vi-157,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Ám ảnh",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0158,Chánh niệm 158,seed-chanh-niem-158,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Cô đơn, Cáu gắt, Căng thẳng",Cơ sở Cầu Giấy
+SEED-SPEC-0159,Tâm lý thể thao 159,seed-tam-ly-the-thao-159,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Khó tập trung, Lo âu kéo dài",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0160,Rối loạn cảm xúc 160,seed-roi-loan-cam-xuc-160,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Hoảng sợ, Cô đơn",Cơ sở Cầu Giấy
+SEED-SPEC-0161,Tâm lý lâm sàng 161,seed-tam-ly-lam-sang-161,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mệt mỏi, Cáu gắt",Tư vấn trực tuyến
+SEED-SPEC-0162,Tâm lý trẻ em 162,seed-tam-ly-tre-em-162,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Căng thẳng, Tự ti",Cơ sở Quận 1
+SEED-SPEC-0163,Tâm lý vị thành niên 163,seed-tam-ly-vi-thanh-nien-163,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Mất động lực, Chán ăn",Tư vấn trực tuyến
+SEED-SPEC-0164,Trị liệu hôn nhân 164,seed-tri-lieu-hon-nhan-164,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mất ngủ, Khó tập trung",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0165,Trị liệu gia đình 165,seed-tri-lieu-gia-dinh-165,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Hồi hộp",Cơ sở Quận 1
+SEED-SPEC-0166,Rối loạn lo âu 166,seed-roi-loan-lo-au-166,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Cáu gắt, Mất ngủ, Mất động lực",Cơ sở Thủ Đức
+SEED-SPEC-0167,Trầm cảm 167,seed-tram-cam-167,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Trầm cảm",Cơ sở Quận 1
+SEED-SPEC-0168,Rối loạn giấc ngủ 168,seed-roi-loan-giac-ngu-168,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Ám ảnh, Mệt mỏi, Lo âu kéo dài",Tư vấn trực tuyến
+SEED-SPEC-0169,Quản lý căng thẳng 169,seed-quan-ly-cang-thang-169,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Hồi hộp, Ám ảnh",Cơ sở Cầu Giấy
+SEED-SPEC-0170,Tâm lý học đường 170,seed-tam-ly-hoc-duong-170,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Cáu gắt",Cơ sở Quận 1
+SEED-SPEC-0171,Tâm lý lao động 171,seed-tam-ly-lao-dong-171,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Hồi hộp, Trầm cảm, Ám ảnh",Cơ sở Thủ Đức
+SEED-SPEC-0172,Nghiện hành vi 172,seed-nghien-hanh-vi-172,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Hoảng sợ, Ám ảnh",Tư vấn trực tuyến
+SEED-SPEC-0173,Sang chấn tâm lý 173,seed-sang-chan-tam-ly-173,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Khó tập trung, Căng thẳng, Cô đơn",Cơ sở Thủ Đức
+SEED-SPEC-0174,Rối loạn ăn uống 174,seed-roi-loan-an-uong-174,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Mất động lực",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0175,Tâm lý người cao tuổi 175,seed-tam-ly-nguoi-cao-tuoi-175,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Mất ngủ, Trầm cảm, Cô đơn",Cơ sở Thủ Đức
+SEED-SPEC-0176,Phát triển bản thân 176,seed-phat-trien-ban-than-176,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Mất ngủ",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0177,Trị liệu nhận thức hành vi 177,seed-tri-lieu-nhan-thuc-hanh-vi-177,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Hoảng sợ, Tự ti, Khó tập trung",Cơ sở Thủ Đức
+SEED-SPEC-0178,Chánh niệm 178,seed-chanh-niem-178,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Hồi hộp",Cơ sở Quận 7
+SEED-SPEC-0179,Tâm lý thể thao 179,seed-tam-ly-the-thao-179,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Mất ngủ, Cô đơn, Hồi hộp",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0180,Rối loạn cảm xúc 180,seed-roi-loan-cam-xuc-180,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Mất ngủ",Tư vấn trực tuyến
+SEED-SPEC-0181,Tâm lý lâm sàng 181,seed-tam-ly-lam-sang-181,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mất động lực",Cơ sở Thủ Đức
+SEED-SPEC-0182,Tâm lý trẻ em 182,seed-tam-ly-tre-em-182,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Khó tập trung, Căng thẳng",Cơ sở Thủ Đức
+SEED-SPEC-0183,Tâm lý vị thành niên 183,seed-tam-ly-vi-thanh-nien-183,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Cô đơn, Khó tập trung, Lo âu kéo dài",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0184,Trị liệu hôn nhân 184,seed-tri-lieu-hon-nhan-184,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Lo âu kéo dài",Cơ sở Cầu Giấy
+SEED-SPEC-0185,Trị liệu gia đình 185,seed-tri-lieu-gia-dinh-185,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Tự ti, Mệt mỏi",Cơ sở Thủ Đức
+SEED-SPEC-0186,Rối loạn lo âu 186,seed-roi-loan-lo-au-186,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Cáu gắt, Ám ảnh",Cơ sở Cầu Giấy
+SEED-SPEC-0187,Trầm cảm 187,seed-tram-cam-187,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Chán ăn",Tư vấn trực tuyến
+SEED-SPEC-0188,Rối loạn giấc ngủ 188,seed-roi-loan-giac-ngu-188,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Mất ngủ",Cơ sở Cầu Giấy
+SEED-SPEC-0189,Quản lý căng thẳng 189,seed-quan-ly-cang-thang-189,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Ám ảnh, Khó tập trung",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0190,Tâm lý học đường 190,seed-tam-ly-hoc-duong-190,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Hồi hộp, Mất ngủ",Cơ sở Quận 7
+SEED-SPEC-0191,Tâm lý lao động 191,seed-tam-ly-lao-dong-191,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Cáu gắt, Căng thẳng, Mất ngủ",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0192,Nghiện hành vi 192,seed-nghien-hanh-vi-192,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Cô đơn, Ám ảnh",Cơ sở Quận 1
+SEED-SPEC-0193,Sang chấn tâm lý 193,seed-sang-chan-tam-ly-193,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Ám ảnh, Lo âu kéo dài",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0194,Rối loạn ăn uống 194,seed-roi-loan-an-uong-194,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Ám ảnh, Lo âu kéo dài",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0195,Tâm lý người cao tuổi 195,seed-tam-ly-nguoi-cao-tuoi-195,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Khó tập trung, Mất ngủ",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0196,Phát triển bản thân 196,seed-phat-trien-ban-than-196,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Cáu gắt",Tư vấn trực tuyến
+SEED-SPEC-0197,Trị liệu nhận thức hành vi 197,seed-tri-lieu-nhan-thuc-hanh-vi-197,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Hoảng sợ",Tư vấn trực tuyến
+SEED-SPEC-0198,Chánh niệm 198,seed-chanh-niem-198,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Khó tập trung",Cơ sở Thủ Đức
+SEED-SPEC-0199,Tâm lý thể thao 199,seed-tam-ly-the-thao-199,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mất ngủ, Căng thẳng",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0200,Rối loạn cảm xúc 200,seed-roi-loan-cam-xuc-200,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Cô đơn, Tự ti, Mệt mỏi",Cơ sở Quận 7
+SEED-SPEC-0201,Tâm lý lâm sàng 201,seed-tam-ly-lam-sang-201,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Tự ti, Căng thẳng",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0202,Tâm lý trẻ em 202,seed-tam-ly-tre-em-202,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Mất động lực, Khó tập trung",Cơ sở Thủ Đức
+SEED-SPEC-0203,Tâm lý vị thành niên 203,seed-tam-ly-vi-thanh-nien-203,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mất ngủ, Trầm cảm, Ám ảnh",Cơ sở Quận 1
+SEED-SPEC-0204,Trị liệu hôn nhân 204,seed-tri-lieu-hon-nhan-204,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Trầm cảm, Hồi hộp, Lo âu kéo dài",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0205,Trị liệu gia đình 205,seed-tri-lieu-gia-dinh-205,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Hồi hộp",Cơ sở Thủ Đức
+SEED-SPEC-0206,Rối loạn lo âu 206,seed-roi-loan-lo-au-206,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Hồi hộp",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0207,Trầm cảm 207,seed-tram-cam-207,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Ám ảnh, Căng thẳng, Hồi hộp",Tư vấn trực tuyến
+SEED-SPEC-0208,Rối loạn giấc ngủ 208,seed-roi-loan-giac-ngu-208,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Lo âu kéo dài",Cơ sở Quận 1
+SEED-SPEC-0209,Quản lý căng thẳng 209,seed-quan-ly-cang-thang-209,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Ám ảnh, Trầm cảm",Cơ sở Quận 7
+SEED-SPEC-0210,Tâm lý học đường 210,seed-tam-ly-hoc-duong-210,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Trầm cảm, Mệt mỏi, Cô đơn",Cơ sở Quận 1
+SEED-SPEC-0211,Tâm lý lao động 211,seed-tam-ly-lao-dong-211,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Căng thẳng",Cơ sở Quận 7
+SEED-SPEC-0212,Nghiện hành vi 212,seed-nghien-hanh-vi-212,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Tự ti",Cơ sở Quận 1
+SEED-SPEC-0213,Sang chấn tâm lý 213,seed-sang-chan-tam-ly-213,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Mất ngủ",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0214,Rối loạn ăn uống 214,seed-roi-loan-an-uong-214,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Hoảng sợ, Hồi hộp",Cơ sở Cầu Giấy
+SEED-SPEC-0215,Tâm lý người cao tuổi 215,seed-tam-ly-nguoi-cao-tuoi-215,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Cô đơn, Chán ăn",Cơ sở Quận 7
+SEED-SPEC-0216,Phát triển bản thân 216,seed-phat-trien-ban-than-216,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Mất động lực, Căng thẳng",Cơ sở Thủ Đức
+SEED-SPEC-0217,Trị liệu nhận thức hành vi 217,seed-tri-lieu-nhan-thuc-hanh-vi-217,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Lo âu kéo dài, Mệt mỏi",Tư vấn trực tuyến
+SEED-SPEC-0218,Chánh niệm 218,seed-chanh-niem-218,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Mệt mỏi",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0219,Tâm lý thể thao 219,seed-tam-ly-the-thao-219,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Chán ăn",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0220,Rối loạn cảm xúc 220,seed-roi-loan-cam-xuc-220,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Cô đơn, Khó tập trung",Cơ sở Quận 7
+SEED-SPEC-0221,Tâm lý lâm sàng 221,seed-tam-ly-lam-sang-221,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Chán ăn, Hoảng sợ",Tư vấn trực tuyến
+SEED-SPEC-0222,Tâm lý trẻ em 222,seed-tam-ly-tre-em-222,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Lo âu kéo dài, Hồi hộp, Cô đơn",Cơ sở Thủ Đức
+SEED-SPEC-0223,Tâm lý vị thành niên 223,seed-tam-ly-vi-thanh-nien-223,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mệt mỏi, Tự ti",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0224,Trị liệu hôn nhân 224,seed-tri-lieu-hon-nhan-224,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Tự ti, Cáu gắt, Hoảng sợ",Tư vấn trực tuyến
+SEED-SPEC-0225,Trị liệu gia đình 225,seed-tri-lieu-gia-dinh-225,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Cáu gắt, Ám ảnh",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0226,Rối loạn lo âu 226,seed-roi-loan-lo-au-226,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mất ngủ, Cô đơn, Ám ảnh",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0227,Trầm cảm 227,seed-tram-cam-227,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Cáu gắt, Hồi hộp, Ám ảnh",Cơ sở Cầu Giấy
+SEED-SPEC-0228,Rối loạn giấc ngủ 228,seed-roi-loan-giac-ngu-228,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Trầm cảm, Mất động lực, Mệt mỏi",Cơ sở Cầu Giấy
+SEED-SPEC-0229,Quản lý căng thẳng 229,seed-quan-ly-cang-thang-229,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Khó tập trung, Trầm cảm, Chán ăn",Cơ sở Thủ Đức
+SEED-SPEC-0230,Tâm lý học đường 230,seed-tam-ly-hoc-duong-230,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Ám ảnh, Hồi hộp, Khó tập trung",Cơ sở Cầu Giấy
+SEED-SPEC-0231,Tâm lý lao động 231,seed-tam-ly-lao-dong-231,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Trầm cảm",Tư vấn trực tuyến
+SEED-SPEC-0232,Nghiện hành vi 232,seed-nghien-hanh-vi-232,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Hồi hộp, Căng thẳng",Cơ sở Cầu Giấy
+SEED-SPEC-0233,Sang chấn tâm lý 233,seed-sang-chan-tam-ly-233,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Mệt mỏi",Cơ sở Cầu Giấy
+SEED-SPEC-0234,Rối loạn ăn uống 234,seed-roi-loan-an-uong-234,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Mất động lực",Cơ sở Quận 7
+SEED-SPEC-0235,Tâm lý người cao tuổi 235,seed-tam-ly-nguoi-cao-tuoi-235,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Hồi hộp, Cô đơn",Cơ sở Thủ Đức
+SEED-SPEC-0236,Phát triển bản thân 236,seed-phat-trien-ban-than-236,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Trầm cảm, Chán ăn",Cơ sở Quận 7
+SEED-SPEC-0237,Trị liệu nhận thức hành vi 237,seed-tri-lieu-nhan-thuc-hanh-vi-237,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Cô đơn, Mệt mỏi",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0238,Chánh niệm 238,seed-chanh-niem-238,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Hoảng sợ, Chán ăn",Cơ sở Cầu Giấy
+SEED-SPEC-0239,Tâm lý thể thao 239,seed-tam-ly-the-thao-239,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Hồi hộp, Khó tập trung",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0240,Rối loạn cảm xúc 240,seed-roi-loan-cam-xuc-240,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Ám ảnh, Mệt mỏi",Cơ sở Cầu Giấy
+SEED-SPEC-0241,Tâm lý lâm sàng 241,seed-tam-ly-lam-sang-241,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Trầm cảm, Tự ti, Cáu gắt",Cơ sở Thủ Đức
+SEED-SPEC-0242,Tâm lý trẻ em 242,seed-tam-ly-tre-em-242,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Chán ăn, Cô đơn",Cơ sở Thủ Đức
+SEED-SPEC-0243,Tâm lý vị thành niên 243,seed-tam-ly-vi-thanh-nien-243,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Mất ngủ",Cơ sở Thủ Đức
+SEED-SPEC-0244,Trị liệu hôn nhân 244,seed-tri-lieu-hon-nhan-244,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Tự ti, Trầm cảm",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0245,Trị liệu gia đình 245,seed-tri-lieu-gia-dinh-245,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Căng thẳng, Chán ăn, Tự ti",Tư vấn trực tuyến
+SEED-SPEC-0246,Rối loạn lo âu 246,seed-roi-loan-lo-au-246,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Mệt mỏi, Tự ti, Căng thẳng",Cơ sở Quận 1
+SEED-SPEC-0247,Trầm cảm 247,seed-tram-cam-247,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Trầm cảm",Cơ sở Cầu Giấy
+SEED-SPEC-0248,Rối loạn giấc ngủ 248,seed-roi-loan-giac-ngu-248,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Chán ăn, Hoảng sợ",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0249,Quản lý căng thẳng 249,seed-quan-ly-cang-thang-249,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Trầm cảm",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0250,Tâm lý học đường 250,seed-tam-ly-hoc-duong-250,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mất động lực, Chán ăn, Tự ti",Cơ sở Thủ Đức
+SEED-SPEC-0251,Tâm lý lao động 251,seed-tam-ly-lao-dong-251,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Mệt mỏi, Mất động lực",Tư vấn trực tuyến
+SEED-SPEC-0252,Nghiện hành vi 252,seed-nghien-hanh-vi-252,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Mệt mỏi, Hồi hộp",Cơ sở Quận 7
+SEED-SPEC-0253,Sang chấn tâm lý 253,seed-sang-chan-tam-ly-253,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mất động lực, Chán ăn, Mệt mỏi",Cơ sở Quận 7
+SEED-SPEC-0254,Rối loạn ăn uống 254,seed-roi-loan-an-uong-254,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Trầm cảm, Lo âu kéo dài, Ám ảnh",Cơ sở Quận 7
+SEED-SPEC-0255,Tâm lý người cao tuổi 255,seed-tam-ly-nguoi-cao-tuoi-255,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Khó tập trung, Mất ngủ, Lo âu kéo dài",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0256,Phát triển bản thân 256,seed-phat-trien-ban-than-256,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mất ngủ, Trầm cảm",Tư vấn trực tuyến
+SEED-SPEC-0257,Trị liệu nhận thức hành vi 257,seed-tri-lieu-nhan-thuc-hanh-vi-257,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Căng thẳng, Cô đơn, Tự ti",Cơ sở Quận 1
+SEED-SPEC-0258,Chánh niệm 258,seed-chanh-niem-258,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mất động lực",Cơ sở Quận 7
+SEED-SPEC-0259,Tâm lý thể thao 259,seed-tam-ly-the-thao-259,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Hồi hộp, Mệt mỏi, Cáu gắt",Cơ sở Quận 1
+SEED-SPEC-0260,Rối loạn cảm xúc 260,seed-roi-loan-cam-xuc-260,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mất ngủ, Mất động lực, Lo âu kéo dài",Cơ sở Thủ Đức
+SEED-SPEC-0261,Tâm lý lâm sàng 261,seed-tam-ly-lam-sang-261,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Hoảng sợ, Khó tập trung",Cơ sở Quận 7
+SEED-SPEC-0262,Tâm lý trẻ em 262,seed-tam-ly-tre-em-262,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Hoảng sợ, Ám ảnh, Lo âu kéo dài",Cơ sở Cầu Giấy
+SEED-SPEC-0263,Tâm lý vị thành niên 263,seed-tam-ly-vi-thanh-nien-263,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Hoảng sợ, Mất động lực, Chán ăn",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0264,Trị liệu hôn nhân 264,seed-tri-lieu-hon-nhan-264,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Khó tập trung, Hoảng sợ, Cô đơn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0265,Trị liệu gia đình 265,seed-tri-lieu-gia-dinh-265,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Mệt mỏi",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0266,Rối loạn lo âu 266,seed-roi-loan-lo-au-266,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Lo âu kéo dài",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0267,Trầm cảm 267,seed-tram-cam-267,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Khó tập trung",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0268,Rối loạn giấc ngủ 268,seed-roi-loan-giac-ngu-268,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Cáu gắt, Mệt mỏi",Cơ sở Cầu Giấy
+SEED-SPEC-0269,Quản lý căng thẳng 269,seed-quan-ly-cang-thang-269,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Cáu gắt, Lo âu kéo dài, Mất ngủ",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0270,Tâm lý học đường 270,seed-tam-ly-hoc-duong-270,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Trầm cảm, Cô đơn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0271,Tâm lý lao động 271,seed-tam-ly-lao-dong-271,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Hồi hộp",Cơ sở Quận 1
+SEED-SPEC-0272,Nghiện hành vi 272,seed-nghien-hanh-vi-272,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Trầm cảm, Chán ăn",Cơ sở Quận 7
+SEED-SPEC-0273,Sang chấn tâm lý 273,seed-sang-chan-tam-ly-273,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Căng thẳng",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0274,Rối loạn ăn uống 274,seed-roi-loan-an-uong-274,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Trầm cảm",Cơ sở Quận 1
+SEED-SPEC-0275,Tâm lý người cao tuổi 275,seed-tam-ly-nguoi-cao-tuoi-275,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Ám ảnh, Khó tập trung",Tư vấn trực tuyến
+SEED-SPEC-0276,Phát triển bản thân 276,seed-phat-trien-ban-than-276,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Khó tập trung, Hồi hộp",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0277,Trị liệu nhận thức hành vi 277,seed-tri-lieu-nhan-thuc-hanh-vi-277,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Cô đơn, Khó tập trung",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0278,Chánh niệm 278,seed-chanh-niem-278,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Ám ảnh, Mệt mỏi, Khó tập trung",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0279,Tâm lý thể thao 279,seed-tam-ly-the-thao-279,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Khó tập trung",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0280,Rối loạn cảm xúc 280,seed-roi-loan-cam-xuc-280,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Trầm cảm",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0281,Tâm lý lâm sàng 281,seed-tam-ly-lam-sang-281,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Mất ngủ, Lo âu kéo dài, Căng thẳng",Cơ sở Quận 1
+SEED-SPEC-0282,Tâm lý trẻ em 282,seed-tam-ly-tre-em-282,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Mệt mỏi",Cơ sở Quận 7
+SEED-SPEC-0283,Tâm lý vị thành niên 283,seed-tam-ly-vi-thanh-nien-283,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Cáu gắt, Ám ảnh",Cơ sở Thủ Đức
+SEED-SPEC-0284,Trị liệu hôn nhân 284,seed-tri-lieu-hon-nhan-284,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Cô đơn, Khó tập trung",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0285,Trị liệu gia đình 285,seed-tri-lieu-gia-dinh-285,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Khó tập trung, Tự ti, Ám ảnh",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0286,Rối loạn lo âu 286,seed-roi-loan-lo-au-286,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Cáu gắt, Cô đơn",Tư vấn trực tuyến
+SEED-SPEC-0287,Trầm cảm 287,seed-tram-cam-287,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Ám ảnh, Mất ngủ",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0288,Rối loạn giấc ngủ 288,seed-roi-loan-giac-ngu-288,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Hoảng sợ",Tư vấn trực tuyến
+SEED-SPEC-0289,Quản lý căng thẳng 289,seed-quan-ly-cang-thang-289,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Cáu gắt, Chán ăn, Trầm cảm",Cơ sở Cầu Giấy
+SEED-SPEC-0290,Tâm lý học đường 290,seed-tam-ly-hoc-duong-290,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Chán ăn, Hoảng sợ",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0291,Tâm lý lao động 291,seed-tam-ly-lao-dong-291,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Khó tập trung, Mệt mỏi",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0292,Nghiện hành vi 292,seed-nghien-hanh-vi-292,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mệt mỏi, Mất động lực, Trầm cảm",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0293,Sang chấn tâm lý 293,seed-sang-chan-tam-ly-293,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Trầm cảm, Hồi hộp",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0294,Rối loạn ăn uống 294,seed-roi-loan-an-uong-294,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Cô đơn, Mất động lực, Khó tập trung",Cơ sở Quận 1
+SEED-SPEC-0295,Tâm lý người cao tuổi 295,seed-tam-ly-nguoi-cao-tuoi-295,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Khó tập trung, Mất ngủ",Cơ sở Cầu Giấy
+SEED-SPEC-0296,Phát triển bản thân 296,seed-phat-trien-ban-than-296,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Khó tập trung, Trầm cảm, Ám ảnh",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0297,Trị liệu nhận thức hành vi 297,seed-tri-lieu-nhan-thuc-hanh-vi-297,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Khó tập trung",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0298,Chánh niệm 298,seed-chanh-niem-298,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Khó tập trung, Tự ti, Cáu gắt",Cơ sở Cầu Giấy
+SEED-SPEC-0299,Tâm lý thể thao 299,seed-tam-ly-the-thao-299,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Hoảng sợ",Tư vấn trực tuyến
+SEED-SPEC-0300,Rối loạn cảm xúc 300,seed-roi-loan-cam-xuc-300,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Khó tập trung, Trầm cảm, Hồi hộp",Cơ sở Cầu Giấy
+SEED-SPEC-0301,Tâm lý lâm sàng 301,seed-tam-ly-lam-sang-301,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Khó tập trung, Cáu gắt",Cơ sở Quận 7
+SEED-SPEC-0302,Tâm lý trẻ em 302,seed-tam-ly-tre-em-302,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Cô đơn",Cơ sở Thủ Đức
+SEED-SPEC-0303,Tâm lý vị thành niên 303,seed-tam-ly-vi-thanh-nien-303,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mệt mỏi, Căng thẳng, Mất ngủ",Cơ sở Quận 1
+SEED-SPEC-0304,Trị liệu hôn nhân 304,seed-tri-lieu-hon-nhan-304,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mất động lực",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0305,Trị liệu gia đình 305,seed-tri-lieu-gia-dinh-305,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Chán ăn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0306,Rối loạn lo âu 306,seed-roi-loan-lo-au-306,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Cáu gắt",Cơ sở Cầu Giấy
+SEED-SPEC-0307,Trầm cảm 307,seed-tram-cam-307,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Mất ngủ, Căng thẳng",Cơ sở Cầu Giấy
+SEED-SPEC-0308,Rối loạn giấc ngủ 308,seed-roi-loan-giac-ngu-308,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Khó tập trung, Chán ăn",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0309,Quản lý căng thẳng 309,seed-quan-ly-cang-thang-309,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Mệt mỏi, Tự ti",Cơ sở Quận 7
+SEED-SPEC-0310,Tâm lý học đường 310,seed-tam-ly-hoc-duong-310,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Ám ảnh, Trầm cảm, Mất ngủ",Cơ sở Thủ Đức
+SEED-SPEC-0311,Tâm lý lao động 311,seed-tam-ly-lao-dong-311,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Chán ăn",Tư vấn trực tuyến
+SEED-SPEC-0312,Nghiện hành vi 312,seed-nghien-hanh-vi-312,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Chán ăn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0313,Sang chấn tâm lý 313,seed-sang-chan-tam-ly-313,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Mất động lực, Cáu gắt",Cơ sở Cầu Giấy
+SEED-SPEC-0314,Rối loạn ăn uống 314,seed-roi-loan-an-uong-314,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Chán ăn, Mất ngủ",Cơ sở Thủ Đức
+SEED-SPEC-0315,Tâm lý người cao tuổi 315,seed-tam-ly-nguoi-cao-tuoi-315,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Mất ngủ",Cơ sở Thủ Đức
+SEED-SPEC-0316,Phát triển bản thân 316,seed-phat-trien-ban-than-316,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Hồi hộp, Trầm cảm, Lo âu kéo dài",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0317,Trị liệu nhận thức hành vi 317,seed-tri-lieu-nhan-thuc-hanh-vi-317,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Cáu gắt, Căng thẳng",Tư vấn trực tuyến
+SEED-SPEC-0318,Chánh niệm 318,seed-chanh-niem-318,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Mệt mỏi, Trầm cảm, Căng thẳng",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0319,Tâm lý thể thao 319,seed-tam-ly-the-thao-319,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Cáu gắt, Hoảng sợ, Ám ảnh",Cơ sở Quận 1
+SEED-SPEC-0320,Rối loạn cảm xúc 320,seed-roi-loan-cam-xuc-320,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Căng thẳng",Cơ sở Quận 7
+SEED-SPEC-0321,Tâm lý lâm sàng 321,seed-tam-ly-lam-sang-321,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mất ngủ, Cáu gắt",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0322,Tâm lý trẻ em 322,seed-tam-ly-tre-em-322,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Mất động lực, Khó tập trung",Cơ sở Cầu Giấy
+SEED-SPEC-0323,Tâm lý vị thành niên 323,seed-tam-ly-vi-thanh-nien-323,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Tự ti, Cô đơn",Cơ sở Quận 1
+SEED-SPEC-0324,Trị liệu hôn nhân 324,seed-tri-lieu-hon-nhan-324,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Cáu gắt, Lo âu kéo dài, Khó tập trung",Cơ sở Cầu Giấy
+SEED-SPEC-0325,Trị liệu gia đình 325,seed-tri-lieu-gia-dinh-325,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Cô đơn, Lo âu kéo dài",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0326,Rối loạn lo âu 326,seed-roi-loan-lo-au-326,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mất động lực, Cáu gắt",Tư vấn trực tuyến
+SEED-SPEC-0327,Trầm cảm 327,seed-tram-cam-327,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Mất động lực",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0328,Rối loạn giấc ngủ 328,seed-roi-loan-giac-ngu-328,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mệt mỏi",Cơ sở Quận 1
+SEED-SPEC-0329,Quản lý căng thẳng 329,seed-quan-ly-cang-thang-329,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Trầm cảm, Cô đơn, Cáu gắt",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0330,Tâm lý học đường 330,seed-tam-ly-hoc-duong-330,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Hồi hộp, Cáu gắt, Mệt mỏi",Tư vấn trực tuyến
+SEED-SPEC-0331,Tâm lý lao động 331,seed-tam-ly-lao-dong-331,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Ám ảnh",Cơ sở Cầu Giấy
+SEED-SPEC-0332,Nghiện hành vi 332,seed-nghien-hanh-vi-332,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Mệt mỏi, Trầm cảm",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0333,Sang chấn tâm lý 333,seed-sang-chan-tam-ly-333,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Mất ngủ, Khó tập trung, Cô đơn",Cơ sở Quận 7
+SEED-SPEC-0334,Rối loạn ăn uống 334,seed-roi-loan-an-uong-334,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Trầm cảm, Ám ảnh, Cô đơn",Cơ sở Quận 1
+SEED-SPEC-0335,Tâm lý người cao tuổi 335,seed-tam-ly-nguoi-cao-tuoi-335,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Cáu gắt",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0336,Phát triển bản thân 336,seed-phat-trien-ban-than-336,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Căng thẳng",Cơ sở Quận 1
+SEED-SPEC-0337,Trị liệu nhận thức hành vi 337,seed-tri-lieu-nhan-thuc-hanh-vi-337,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Hồi hộp, Khó tập trung",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0338,Chánh niệm 338,seed-chanh-niem-338,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Mất động lực, Chán ăn, Tự ti",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0339,Tâm lý thể thao 339,seed-tam-ly-the-thao-339,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Khó tập trung, Căng thẳng",Tư vấn trực tuyến
+SEED-SPEC-0340,Rối loạn cảm xúc 340,seed-roi-loan-cam-xuc-340,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Khó tập trung, Cô đơn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0341,Tâm lý lâm sàng 341,seed-tam-ly-lam-sang-341,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Trầm cảm, Lo âu kéo dài",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0342,Tâm lý trẻ em 342,seed-tam-ly-tre-em-342,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Mất ngủ",Cơ sở Cầu Giấy
+SEED-SPEC-0343,Tâm lý vị thành niên 343,seed-tam-ly-vi-thanh-nien-343,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Mất động lực, Tự ti, Trầm cảm",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0344,Trị liệu hôn nhân 344,seed-tri-lieu-hon-nhan-344,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Tự ti",Cơ sở Quận 7
+SEED-SPEC-0345,Trị liệu gia đình 345,seed-tri-lieu-gia-dinh-345,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Khó tập trung, Chán ăn",Cơ sở Quận 1
+SEED-SPEC-0346,Rối loạn lo âu 346,seed-roi-loan-lo-au-346,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mất ngủ, Lo âu kéo dài",Cơ sở Thủ Đức
+SEED-SPEC-0347,Trầm cảm 347,seed-tram-cam-347,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Mệt mỏi, Hoảng sợ",Cơ sở Quận 7
+SEED-SPEC-0348,Rối loạn giấc ngủ 348,seed-roi-loan-giac-ngu-348,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Cô đơn",Cơ sở Thủ Đức
+SEED-SPEC-0349,Quản lý căng thẳng 349,seed-quan-ly-cang-thang-349,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Hồi hộp, Mất ngủ, Cô đơn",Cơ sở Cầu Giấy
+SEED-SPEC-0350,Tâm lý học đường 350,seed-tam-ly-hoc-duong-350,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Tự ti, Hoảng sợ, Trầm cảm",Cơ sở Cầu Giấy
+SEED-SPEC-0351,Tâm lý lao động 351,seed-tam-ly-lao-dong-351,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Ám ảnh",Cơ sở Cầu Giấy
+SEED-SPEC-0352,Nghiện hành vi 352,seed-nghien-hanh-vi-352,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Ám ảnh, Cô đơn, Khó tập trung",Tư vấn trực tuyến
+SEED-SPEC-0353,Sang chấn tâm lý 353,seed-sang-chan-tam-ly-353,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Cáu gắt, Căng thẳng",Cơ sở Quận 1
+SEED-SPEC-0354,Rối loạn ăn uống 354,seed-roi-loan-an-uong-354,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Mất ngủ",Tư vấn trực tuyến
+SEED-SPEC-0355,Tâm lý người cao tuổi 355,seed-tam-ly-nguoi-cao-tuoi-355,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Hồi hộp",Cơ sở Thủ Đức
+SEED-SPEC-0356,Phát triển bản thân 356,seed-phat-trien-ban-than-356,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Tự ti, Cô đơn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0357,Trị liệu nhận thức hành vi 357,seed-tri-lieu-nhan-thuc-hanh-vi-357,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Hoảng sợ, Mất ngủ, Cô đơn",Cơ sở Quận 1
+SEED-SPEC-0358,Chánh niệm 358,seed-chanh-niem-358,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mệt mỏi, Cáu gắt, Tự ti",Cơ sở Quận 7
+SEED-SPEC-0359,Tâm lý thể thao 359,seed-tam-ly-the-thao-359,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Mệt mỏi",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0360,Rối loạn cảm xúc 360,seed-roi-loan-cam-xuc-360,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Cô đơn, Hồi hộp, Lo âu kéo dài",Cơ sở Cầu Giấy
+SEED-SPEC-0361,Tâm lý lâm sàng 361,seed-tam-ly-lam-sang-361,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Mệt mỏi, Căng thẳng, Chán ăn",Cơ sở Quận 7
+SEED-SPEC-0362,Tâm lý trẻ em 362,seed-tam-ly-tre-em-362,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Ám ảnh, Chán ăn",Tư vấn trực tuyến
+SEED-SPEC-0363,Tâm lý vị thành niên 363,seed-tam-ly-vi-thanh-nien-363,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Lo âu kéo dài",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0364,Trị liệu hôn nhân 364,seed-tri-lieu-hon-nhan-364,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Cô đơn",Cơ sở Thủ Đức
+SEED-SPEC-0365,Trị liệu gia đình 365,seed-tri-lieu-gia-dinh-365,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mất ngủ",Cơ sở Quận 7
+SEED-SPEC-0366,Rối loạn lo âu 366,seed-roi-loan-lo-au-366,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Lo âu kéo dài",Cơ sở Quận 7
+SEED-SPEC-0367,Trầm cảm 367,seed-tram-cam-367,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Chán ăn, Mất động lực",Cơ sở Quận 7
+SEED-SPEC-0368,Rối loạn giấc ngủ 368,seed-roi-loan-giac-ngu-368,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Mất động lực",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0369,Quản lý căng thẳng 369,seed-quan-ly-cang-thang-369,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Hồi hộp",Cơ sở Cầu Giấy
+SEED-SPEC-0370,Tâm lý học đường 370,seed-tam-ly-hoc-duong-370,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Mất ngủ",Cơ sở Thủ Đức
+SEED-SPEC-0371,Tâm lý lao động 371,seed-tam-ly-lao-dong-371,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Chán ăn",Cơ sở Cầu Giấy
+SEED-SPEC-0372,Nghiện hành vi 372,seed-nghien-hanh-vi-372,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Hoảng sợ",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0373,Sang chấn tâm lý 373,seed-sang-chan-tam-ly-373,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Cô đơn",Tư vấn trực tuyến
+SEED-SPEC-0374,Rối loạn ăn uống 374,seed-roi-loan-an-uong-374,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Khó tập trung, Mệt mỏi, Ám ảnh",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0375,Tâm lý người cao tuổi 375,seed-tam-ly-nguoi-cao-tuoi-375,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Cô đơn, Ám ảnh",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0376,Phát triển bản thân 376,seed-phat-trien-ban-than-376,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Hoảng sợ, Hồi hộp, Trầm cảm",Tư vấn trực tuyến
+SEED-SPEC-0377,Trị liệu nhận thức hành vi 377,seed-tri-lieu-nhan-thuc-hanh-vi-377,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Chán ăn, Cáu gắt",Cơ sở Quận 7
+SEED-SPEC-0378,Chánh niệm 378,seed-chanh-niem-378,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Hoảng sợ, Mệt mỏi",Cơ sở Thủ Đức
+SEED-SPEC-0379,Tâm lý thể thao 379,seed-tam-ly-the-thao-379,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mất động lực",Cơ sở Cầu Giấy
+SEED-SPEC-0380,Rối loạn cảm xúc 380,seed-roi-loan-cam-xuc-380,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Cô đơn, Chán ăn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0381,Tâm lý lâm sàng 381,seed-tam-ly-lam-sang-381,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Lo âu kéo dài, Cáu gắt",Cơ sở Cầu Giấy
+SEED-SPEC-0382,Tâm lý trẻ em 382,seed-tam-ly-tre-em-382,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Lo âu kéo dài, Cô đơn, Mất ngủ",Cơ sở Cầu Giấy
+SEED-SPEC-0383,Tâm lý vị thành niên 383,seed-tam-ly-vi-thanh-nien-383,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Ám ảnh, Hoảng sợ, Mệt mỏi",Cơ sở Cầu Giấy
+SEED-SPEC-0384,Trị liệu hôn nhân 384,seed-tri-lieu-hon-nhan-384,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Ám ảnh, Lo âu kéo dài, Cô đơn",Cơ sở Quận 1
+SEED-SPEC-0385,Trị liệu gia đình 385,seed-tri-lieu-gia-dinh-385,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Cô đơn, Cáu gắt, Mất ngủ",Cơ sở Quận 1
+SEED-SPEC-0386,Rối loạn lo âu 386,seed-roi-loan-lo-au-386,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mệt mỏi",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0387,Trầm cảm 387,seed-tram-cam-387,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Mất ngủ, Hồi hộp",Tư vấn trực tuyến
+SEED-SPEC-0388,Rối loạn giấc ngủ 388,seed-roi-loan-giac-ngu-388,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Cáu gắt",Cơ sở Cầu Giấy
+SEED-SPEC-0389,Quản lý căng thẳng 389,seed-quan-ly-cang-thang-389,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Cô đơn, Hồi hộp, Tự ti",Cơ sở Thủ Đức
+SEED-SPEC-0390,Tâm lý học đường 390,seed-tam-ly-hoc-duong-390,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Tự ti, Lo âu kéo dài",Cơ sở Quận 1
+SEED-SPEC-0391,Tâm lý lao động 391,seed-tam-ly-lao-dong-391,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Mệt mỏi, Mất ngủ, Tự ti",Cơ sở Quận 1
+SEED-SPEC-0392,Nghiện hành vi 392,seed-nghien-hanh-vi-392,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Mất ngủ, Mất động lực, Cô đơn",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0393,Sang chấn tâm lý 393,seed-sang-chan-tam-ly-393,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Chán ăn, Căng thẳng, Mất động lực",Tư vấn trực tuyến
+SEED-SPEC-0394,Rối loạn ăn uống 394,seed-roi-loan-an-uong-394,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Căng thẳng",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0395,Tâm lý người cao tuổi 395,seed-tam-ly-nguoi-cao-tuoi-395,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Chán ăn, Cáu gắt",Cơ sở Cầu Giấy
+SEED-SPEC-0396,Phát triển bản thân 396,seed-phat-trien-ban-than-396,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mệt mỏi, Mất động lực, Hoảng sợ",Cơ sở Quận 7
+SEED-SPEC-0397,Trị liệu nhận thức hành vi 397,seed-tri-lieu-nhan-thuc-hanh-vi-397,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Khó tập trung, Hoảng sợ, Lo âu kéo dài",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0398,Chánh niệm 398,seed-chanh-niem-398,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Cô đơn",Cơ sở Quận 1
+SEED-SPEC-0399,Tâm lý thể thao 399,seed-tam-ly-the-thao-399,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Khó tập trung",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0400,Rối loạn cảm xúc 400,seed-roi-loan-cam-xuc-400,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Cáu gắt, Chán ăn",Cơ sở Quận 1
+SEED-SPEC-0401,Tâm lý lâm sàng 401,seed-tam-ly-lam-sang-401,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Hoảng sợ, Hồi hộp",Cơ sở Thủ Đức
+SEED-SPEC-0402,Tâm lý trẻ em 402,seed-tam-ly-tre-em-402,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Chán ăn",Cơ sở Thủ Đức
+SEED-SPEC-0403,Tâm lý vị thành niên 403,seed-tam-ly-vi-thanh-nien-403,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Lo âu kéo dài, Mệt mỏi",Cơ sở Thủ Đức
+SEED-SPEC-0404,Trị liệu hôn nhân 404,seed-tri-lieu-hon-nhan-404,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Căng thẳng, Khó tập trung, Mệt mỏi",Cơ sở Quận 7
+SEED-SPEC-0405,Trị liệu gia đình 405,seed-tri-lieu-gia-dinh-405,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Trầm cảm, Cô đơn",Tư vấn trực tuyến
+SEED-SPEC-0406,Rối loạn lo âu 406,seed-roi-loan-lo-au-406,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Hồi hộp",Cơ sở Cầu Giấy
+SEED-SPEC-0407,Trầm cảm 407,seed-tram-cam-407,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Mất ngủ, Khó tập trung",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0408,Rối loạn giấc ngủ 408,seed-roi-loan-giac-ngu-408,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Lo âu kéo dài, Tự ti, Trầm cảm",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0409,Quản lý căng thẳng 409,seed-quan-ly-cang-thang-409,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Mất động lực, Căng thẳng, Lo âu kéo dài",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0410,Tâm lý học đường 410,seed-tam-ly-hoc-duong-410,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Mất động lực, Mất ngủ",Cơ sở Quận 1
+SEED-SPEC-0411,Tâm lý lao động 411,seed-tam-ly-lao-dong-411,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Trầm cảm, Căng thẳng, Chán ăn",Cơ sở Cầu Giấy
+SEED-SPEC-0412,Nghiện hành vi 412,seed-nghien-hanh-vi-412,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Lo âu kéo dài, Chán ăn, Mất động lực",Cơ sở Cầu Giấy
+SEED-SPEC-0413,Sang chấn tâm lý 413,seed-sang-chan-tam-ly-413,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Tự ti, Khó tập trung",Cơ sở Cầu Giấy
+SEED-SPEC-0414,Rối loạn ăn uống 414,seed-roi-loan-an-uong-414,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Mệt mỏi, Căng thẳng, Trầm cảm",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0415,Tâm lý người cao tuổi 415,seed-tam-ly-nguoi-cao-tuoi-415,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Khó tập trung, Hoảng sợ, Hồi hộp",Cơ sở Quận 7
+SEED-SPEC-0416,Phát triển bản thân 416,seed-phat-trien-ban-than-416,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Mệt mỏi, Khó tập trung",Cơ sở Thủ Đức
+SEED-SPEC-0417,Trị liệu nhận thức hành vi 417,seed-tri-lieu-nhan-thuc-hanh-vi-417,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Mất ngủ, Chán ăn",Cơ sở Thủ Đức
+SEED-SPEC-0418,Chánh niệm 418,seed-chanh-niem-418,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Tự ti, Trầm cảm",Cơ sở Thủ Đức
+SEED-SPEC-0419,Tâm lý thể thao 419,seed-tam-ly-the-thao-419,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Trầm cảm, Lo âu kéo dài, Ám ảnh",Cơ sở Cầu Giấy
+SEED-SPEC-0420,Rối loạn cảm xúc 420,seed-roi-loan-cam-xuc-420,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Chán ăn, Ám ảnh",Cơ sở Quận 7
+SEED-SPEC-0421,Tâm lý lâm sàng 421,seed-tam-ly-lam-sang-421,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Mất ngủ",Tư vấn trực tuyến
+SEED-SPEC-0422,Tâm lý trẻ em 422,seed-tam-ly-tre-em-422,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Lo âu kéo dài, Khó tập trung, Trầm cảm",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0423,Tâm lý vị thành niên 423,seed-tam-ly-vi-thanh-nien-423,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Hoảng sợ, Cáu gắt",Tư vấn trực tuyến
+SEED-SPEC-0424,Trị liệu hôn nhân 424,seed-tri-lieu-hon-nhan-424,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Hồi hộp, Mất ngủ, Khó tập trung",Cơ sở Cầu Giấy
+SEED-SPEC-0425,Trị liệu gia đình 425,seed-tri-lieu-gia-dinh-425,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Trầm cảm, Lo âu kéo dài, Chán ăn",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0426,Rối loạn lo âu 426,seed-roi-loan-lo-au-426,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Mệt mỏi",Cơ sở Thủ Đức
+SEED-SPEC-0427,Trầm cảm 427,seed-tram-cam-427,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Căng thẳng",Tư vấn trực tuyến
+SEED-SPEC-0428,Rối loạn giấc ngủ 428,seed-roi-loan-giac-ngu-428,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Mất ngủ, Cô đơn, Tự ti",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0429,Quản lý căng thẳng 429,seed-quan-ly-cang-thang-429,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Ám ảnh",Tư vấn trực tuyến
+SEED-SPEC-0430,Tâm lý học đường 430,seed-tam-ly-hoc-duong-430,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Ám ảnh",Cơ sở Thủ Đức
+SEED-SPEC-0431,Tâm lý lao động 431,seed-tam-ly-lao-dong-431,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Chán ăn, Tự ti",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0432,Nghiện hành vi 432,seed-nghien-hanh-vi-432,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Mệt mỏi, Cáu gắt, Trầm cảm",Cơ sở Thủ Đức
+SEED-SPEC-0433,Sang chấn tâm lý 433,seed-sang-chan-tam-ly-433,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Chán ăn, Khó tập trung, Mất ngủ",Cơ sở Cầu Giấy
+SEED-SPEC-0434,Rối loạn ăn uống 434,seed-roi-loan-an-uong-434,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Lo âu kéo dài",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0435,Tâm lý người cao tuổi 435,seed-tam-ly-nguoi-cao-tuoi-435,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Chán ăn, Tự ti, Hồi hộp",Cơ sở Thủ Đức
+SEED-SPEC-0436,Phát triển bản thân 436,seed-phat-trien-ban-than-436,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Chán ăn, Căng thẳng, Mệt mỏi",Cơ sở Quận 1
+SEED-SPEC-0437,Trị liệu nhận thức hành vi 437,seed-tri-lieu-nhan-thuc-hanh-vi-437,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Mệt mỏi, Ám ảnh",Cơ sở Quận 1
+SEED-SPEC-0438,Chánh niệm 438,seed-chanh-niem-438,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Chán ăn, Mất ngủ",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0439,Tâm lý thể thao 439,seed-tam-ly-the-thao-439,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Hồi hộp, Ám ảnh",Cơ sở Quận 7
+SEED-SPEC-0440,Rối loạn cảm xúc 440,seed-roi-loan-cam-xuc-440,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Cô đơn, Mệt mỏi, Mất động lực",Cơ sở Quận 1
+SEED-SPEC-0441,Tâm lý lâm sàng 441,seed-tam-ly-lam-sang-441,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Căng thẳng, Trầm cảm",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0442,Tâm lý trẻ em 442,seed-tam-ly-tre-em-442,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Khó tập trung, Mệt mỏi",Cơ sở Cầu Giấy
+SEED-SPEC-0443,Tâm lý vị thành niên 443,seed-tam-ly-vi-thanh-nien-443,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Lo âu kéo dài, Mất động lực",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0444,Trị liệu hôn nhân 444,seed-tri-lieu-hon-nhan-444,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Tự ti, Cô đơn, Mất động lực",Cơ sở Thủ Đức
+SEED-SPEC-0445,Trị liệu gia đình 445,seed-tri-lieu-gia-dinh-445,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Lo âu kéo dài, Trầm cảm, Tự ti",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0446,Rối loạn lo âu 446,seed-roi-loan-lo-au-446,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Mất động lực",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0447,Trầm cảm 447,seed-tram-cam-447,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Mệt mỏi, Hoảng sợ",Cơ sở Quận 7
+SEED-SPEC-0448,Rối loạn giấc ngủ 448,seed-roi-loan-giac-ngu-448,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Mất động lực, Ám ảnh, Lo âu kéo dài",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0449,Quản lý căng thẳng 449,seed-quan-ly-cang-thang-449,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Hoảng sợ, Chán ăn, Hồi hộp",Tư vấn trực tuyến
+SEED-SPEC-0450,Tâm lý học đường 450,seed-tam-ly-hoc-duong-450,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Hồi hộp",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0451,Tâm lý lao động 451,seed-tam-ly-lao-dong-451,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Chán ăn",Cơ sở Quận 1
+SEED-SPEC-0452,Nghiện hành vi 452,seed-nghien-hanh-vi-452,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Mất ngủ",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0453,Sang chấn tâm lý 453,seed-sang-chan-tam-ly-453,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Chán ăn",Cơ sở Quận 1
+SEED-SPEC-0454,Rối loạn ăn uống 454,seed-roi-loan-an-uong-454,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Ám ảnh, Căng thẳng, Mệt mỏi",Cơ sở Quận 1
+SEED-SPEC-0455,Tâm lý người cao tuổi 455,seed-tam-ly-nguoi-cao-tuoi-455,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Hoảng sợ",Cơ sở Cầu Giấy
+SEED-SPEC-0456,Phát triển bản thân 456,seed-phat-trien-ban-than-456,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Trầm cảm, Mệt mỏi",Cơ sở Thủ Đức
+SEED-SPEC-0457,Trị liệu nhận thức hành vi 457,seed-tri-lieu-nhan-thuc-hanh-vi-457,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mệt mỏi, Cáu gắt, Chán ăn",Cơ sở Quận 1
+SEED-SPEC-0458,Chánh niệm 458,seed-chanh-niem-458,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Chán ăn, Mệt mỏi",Cơ sở Quận 1
+SEED-SPEC-0459,Tâm lý thể thao 459,seed-tam-ly-the-thao-459,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Cô đơn, Cáu gắt",Tư vấn trực tuyến
+SEED-SPEC-0460,Rối loạn cảm xúc 460,seed-roi-loan-cam-xuc-460,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Mệt mỏi",Cơ sở Quận 1
+SEED-SPEC-0461,Tâm lý lâm sàng 461,seed-tam-ly-lam-sang-461,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Ám ảnh, Tự ti, Cô đơn, Căng thẳng",Cơ sở Quận 1
+SEED-SPEC-0462,Tâm lý trẻ em 462,seed-tam-ly-tre-em-462,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Tự ti",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0463,Tâm lý vị thành niên 463,seed-tam-ly-vi-thanh-nien-463,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Mất động lực, Khó tập trung",Cơ sở Quận 1
+SEED-SPEC-0464,Trị liệu hôn nhân 464,seed-tri-lieu-hon-nhan-464,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Cô đơn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0465,Trị liệu gia đình 465,seed-tri-lieu-gia-dinh-465,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Trầm cảm, Mệt mỏi, Cáu gắt",Cơ sở Quận 7
+SEED-SPEC-0466,Rối loạn lo âu 466,seed-roi-loan-lo-au-466,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Mất ngủ",Cơ sở Quận 1
+SEED-SPEC-0467,Trầm cảm 467,seed-tram-cam-467,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Lo âu kéo dài, Hoảng sợ, Mất ngủ",Cơ sở Quận 1
+SEED-SPEC-0468,Rối loạn giấc ngủ 468,seed-roi-loan-giac-ngu-468,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Lo âu kéo dài",Cơ sở Quận 7
+SEED-SPEC-0469,Quản lý căng thẳng 469,seed-quan-ly-cang-thang-469,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Căng thẳng, Ám ảnh, Mất động lực",Cơ sở Thủ Đức
+SEED-SPEC-0470,Tâm lý học đường 470,seed-tam-ly-hoc-duong-470,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Cô đơn, Chán ăn",Cơ sở Quận 1
+SEED-SPEC-0471,Tâm lý lao động 471,seed-tam-ly-lao-dong-471,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Mất động lực, Cáu gắt",Tư vấn trực tuyến
+SEED-SPEC-0472,Nghiện hành vi 472,seed-nghien-hanh-vi-472,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Khó tập trung",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0473,Sang chấn tâm lý 473,seed-sang-chan-tam-ly-473,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Mất ngủ, Mất động lực, Trầm cảm",Cơ sở Cầu Giấy
+SEED-SPEC-0474,Rối loạn ăn uống 474,seed-roi-loan-an-uong-474,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Lo âu kéo dài, Cáu gắt, Mệt mỏi, Trầm cảm",Cơ sở Quận 7
+SEED-SPEC-0475,Tâm lý người cao tuổi 475,seed-tam-ly-nguoi-cao-tuoi-475,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Mất ngủ, Mệt mỏi, Trầm cảm",Cơ sở Thủ Đức
+SEED-SPEC-0476,Phát triển bản thân 476,seed-phat-trien-ban-than-476,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Trầm cảm",Cơ sở Quận 1
+SEED-SPEC-0477,Trị liệu nhận thức hành vi 477,seed-tri-lieu-nhan-thuc-hanh-vi-477,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Khó tập trung, Lo âu kéo dài, Hồi hộp",Tư vấn trực tuyến
+SEED-SPEC-0478,Chánh niệm 478,seed-chanh-niem-478,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Lo âu kéo dài, Chán ăn, Căng thẳng",Cơ sở Quận 1
+SEED-SPEC-0479,Tâm lý thể thao 479,seed-tam-ly-the-thao-479,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Hồi hộp, Mất ngủ, Khó tập trung",Cơ sở Cầu Giấy
+SEED-SPEC-0480,Rối loạn cảm xúc 480,seed-roi-loan-cam-xuc-480,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Tự ti, Trầm cảm",Tư vấn trực tuyến
+SEED-SPEC-0481,Tâm lý lâm sàng 481,seed-tam-ly-lam-sang-481,Chuyên khoa tâm lý lâm sàng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Căng thẳng, Hồi hộp, Ám ảnh, Hoảng sợ",Cơ sở Cầu Giấy
+SEED-SPEC-0482,Tâm lý trẻ em 482,seed-tam-ly-tre-em-482,Chuyên khoa tâm lý trẻ em - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Trầm cảm, Khó tập trung, Ám ảnh",Cơ sở Thủ Đức
+SEED-SPEC-0483,Tâm lý vị thành niên 483,seed-tam-ly-vi-thanh-nien-483,Chuyên khoa tâm lý vị thành niên - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Lo âu kéo dài, Trầm cảm",Cơ sở Cầu Giấy
+SEED-SPEC-0484,Trị liệu hôn nhân 484,seed-tri-lieu-hon-nhan-484,Chuyên khoa trị liệu hôn nhân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Chán ăn",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0485,Trị liệu gia đình 485,seed-tri-lieu-gia-dinh-485,Chuyên khoa trị liệu gia đình - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Tự ti",Tư vấn trực tuyến
+SEED-SPEC-0486,Rối loạn lo âu 486,seed-roi-loan-lo-au-486,Chuyên khoa rối loạn lo âu - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Mất động lực, Hoảng sợ, Khó tập trung",Cơ sở Cầu Giấy
+SEED-SPEC-0487,Trầm cảm 487,seed-tram-cam-487,Chuyên khoa trầm cảm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hoảng sợ, Mất động lực, Cô đơn, Ám ảnh",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0488,Rối loạn giấc ngủ 488,seed-roi-loan-giac-ngu-488,Chuyên khoa rối loạn giấc ngủ - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Căng thẳng, Cáu gắt",Cơ sở Quận 1
+SEED-SPEC-0489,Quản lý căng thẳng 489,seed-quan-ly-cang-thang-489,Chuyên khoa quản lý căng thẳng - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất ngủ, Mất động lực, Căng thẳng",Tư vấn trực tuyến
+SEED-SPEC-0490,Tâm lý học đường 490,seed-tam-ly-hoc-duong-490,Chuyên khoa tâm lý học đường - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cô đơn, Mất động lực, Khó tập trung",Cơ sở Cầu Giấy
+SEED-SPEC-0491,Tâm lý lao động 491,seed-tam-ly-lao-dong-491,Chuyên khoa tâm lý lao động - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mất động lực, Chán ăn",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0492,Nghiện hành vi 492,seed-nghien-hanh-vi-492,Chuyên khoa nghiện hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Mệt mỏi, Mất ngủ",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0493,Sang chấn tâm lý 493,seed-sang-chan-tam-ly-493,Chuyên khoa sang chấn tâm lý - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Lo âu kéo dài, Mất động lực, Chán ăn",Phòng khám MindCare - Tầng 2
+SEED-SPEC-0494,Rối loạn ăn uống 494,seed-roi-loan-an-uong-494,Chuyên khoa rối loạn ăn uống - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Cáu gắt, Căng thẳng, Lo âu kéo dài, Hoảng sợ",Cơ sở Quận 7
+SEED-SPEC-0495,Tâm lý người cao tuổi 495,seed-tam-ly-nguoi-cao-tuoi-495,Chuyên khoa tâm lý người cao tuổi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Trầm cảm, Lo âu kéo dài",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0496,Phát triển bản thân 496,seed-phat-trien-ban-than-496,Chuyên khoa phát triển bản thân - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Hồi hộp, Mất động lực, Trầm cảm, Chán ăn",Phòng khám MindCare - Tầng 3
+SEED-SPEC-0497,Trị liệu nhận thức hành vi 497,seed-tri-lieu-nhan-thuc-hanh-vi-497,Chuyên khoa trị liệu nhận thức hành vi - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Mệt mỏi, Hồi hộp, Mất ngủ",Cơ sở Quận 7
+SEED-SPEC-0498,Chánh niệm 498,seed-chanh-niem-498,Chuyên khoa chánh niệm - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Khó tập trung, Lo âu kéo dài",Cơ sở Thủ Đức
+SEED-SPEC-0499,Tâm lý thể thao 499,seed-tam-ly-the-thao-499,Chuyên khoa tâm lý thể thao - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Chán ăn, Lo âu kéo dài, Cô đơn",Cơ sở Quận 7
+SEED-SPEC-0500,Rối loạn cảm xúc 500,seed-roi-loan-cam-xuc-500,Chuyên khoa rối loạn cảm xúc - hỗ trợ đánh giá và trị liệu chuyên sâu.,"Tự ti, Cô đơn",Phòng khám MindCare - Tầng 2

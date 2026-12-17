@@ -1,0 +1,501 @@
+group_code,group_name,description,options
+SEED_OPT_0001,Thang 4 mức #001,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0002,Thang 4 mức #002,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0003,Thang 4 mức #003,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0004,Thang 2 mức #004,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0005,Thang 5 mức #005,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0006,Thang 4 mức #006,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0007,Thang 4 mức #007,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0008,Thang 4 mức #008,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0009,Thang 2 mức #009,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0010,Thang 5 mức #010,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0011,Thang 4 mức #011,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0012,Thang 4 mức #012,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0013,Thang 4 mức #013,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0014,Thang 2 mức #014,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0015,Thang 5 mức #015,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0016,Thang 4 mức #016,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0017,Thang 4 mức #017,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0018,Thang 4 mức #018,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0019,Thang 2 mức #019,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0020,Thang 5 mức #020,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0021,Thang 4 mức #021,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0022,Thang 4 mức #022,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0023,Thang 4 mức #023,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0024,Thang 2 mức #024,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0025,Thang 5 mức #025,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0026,Thang 4 mức #026,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0027,Thang 4 mức #027,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0028,Thang 4 mức #028,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0029,Thang 2 mức #029,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0030,Thang 5 mức #030,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0031,Thang 4 mức #031,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0032,Thang 4 mức #032,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0033,Thang 4 mức #033,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0034,Thang 2 mức #034,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0035,Thang 5 mức #035,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0036,Thang 4 mức #036,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0037,Thang 4 mức #037,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0038,Thang 4 mức #038,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0039,Thang 2 mức #039,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0040,Thang 5 mức #040,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0041,Thang 4 mức #041,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0042,Thang 4 mức #042,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0043,Thang 4 mức #043,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0044,Thang 2 mức #044,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0045,Thang 5 mức #045,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0046,Thang 4 mức #046,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0047,Thang 4 mức #047,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0048,Thang 4 mức #048,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0049,Thang 2 mức #049,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0050,Thang 5 mức #050,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0051,Thang 4 mức #051,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0052,Thang 4 mức #052,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0053,Thang 4 mức #053,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0054,Thang 2 mức #054,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0055,Thang 5 mức #055,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0056,Thang 4 mức #056,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0057,Thang 4 mức #057,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0058,Thang 4 mức #058,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0059,Thang 2 mức #059,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0060,Thang 5 mức #060,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0061,Thang 4 mức #061,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0062,Thang 4 mức #062,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0063,Thang 4 mức #063,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0064,Thang 2 mức #064,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0065,Thang 5 mức #065,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0066,Thang 4 mức #066,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0067,Thang 4 mức #067,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0068,Thang 4 mức #068,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0069,Thang 2 mức #069,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0070,Thang 5 mức #070,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0071,Thang 4 mức #071,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0072,Thang 4 mức #072,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0073,Thang 4 mức #073,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0074,Thang 2 mức #074,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0075,Thang 5 mức #075,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0076,Thang 4 mức #076,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0077,Thang 4 mức #077,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0078,Thang 4 mức #078,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0079,Thang 2 mức #079,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0080,Thang 5 mức #080,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0081,Thang 4 mức #081,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0082,Thang 4 mức #082,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0083,Thang 4 mức #083,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0084,Thang 2 mức #084,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0085,Thang 5 mức #085,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0086,Thang 4 mức #086,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0087,Thang 4 mức #087,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0088,Thang 4 mức #088,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0089,Thang 2 mức #089,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0090,Thang 5 mức #090,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0091,Thang 4 mức #091,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0092,Thang 4 mức #092,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0093,Thang 4 mức #093,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0094,Thang 2 mức #094,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0095,Thang 5 mức #095,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0096,Thang 4 mức #096,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0097,Thang 4 mức #097,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0098,Thang 4 mức #098,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0099,Thang 2 mức #099,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0100,Thang 5 mức #100,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0101,Thang 4 mức #101,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0102,Thang 4 mức #102,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0103,Thang 4 mức #103,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0104,Thang 2 mức #104,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0105,Thang 5 mức #105,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0106,Thang 4 mức #106,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0107,Thang 4 mức #107,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0108,Thang 4 mức #108,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0109,Thang 2 mức #109,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0110,Thang 5 mức #110,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0111,Thang 4 mức #111,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0112,Thang 4 mức #112,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0113,Thang 4 mức #113,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0114,Thang 2 mức #114,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0115,Thang 5 mức #115,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0116,Thang 4 mức #116,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0117,Thang 4 mức #117,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0118,Thang 4 mức #118,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0119,Thang 2 mức #119,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0120,Thang 5 mức #120,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0121,Thang 4 mức #121,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0122,Thang 4 mức #122,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0123,Thang 4 mức #123,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0124,Thang 2 mức #124,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0125,Thang 5 mức #125,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0126,Thang 4 mức #126,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0127,Thang 4 mức #127,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0128,Thang 4 mức #128,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0129,Thang 2 mức #129,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0130,Thang 5 mức #130,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0131,Thang 4 mức #131,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0132,Thang 4 mức #132,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0133,Thang 4 mức #133,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0134,Thang 2 mức #134,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0135,Thang 5 mức #135,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0136,Thang 4 mức #136,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0137,Thang 4 mức #137,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0138,Thang 4 mức #138,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0139,Thang 2 mức #139,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0140,Thang 5 mức #140,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0141,Thang 4 mức #141,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0142,Thang 4 mức #142,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0143,Thang 4 mức #143,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0144,Thang 2 mức #144,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0145,Thang 5 mức #145,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0146,Thang 4 mức #146,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0147,Thang 4 mức #147,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0148,Thang 4 mức #148,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0149,Thang 2 mức #149,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0150,Thang 5 mức #150,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0151,Thang 4 mức #151,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0152,Thang 4 mức #152,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0153,Thang 4 mức #153,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0154,Thang 2 mức #154,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0155,Thang 5 mức #155,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0156,Thang 4 mức #156,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0157,Thang 4 mức #157,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0158,Thang 4 mức #158,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0159,Thang 2 mức #159,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0160,Thang 5 mức #160,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0161,Thang 4 mức #161,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0162,Thang 4 mức #162,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0163,Thang 4 mức #163,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0164,Thang 2 mức #164,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0165,Thang 5 mức #165,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0166,Thang 4 mức #166,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0167,Thang 4 mức #167,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0168,Thang 4 mức #168,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0169,Thang 2 mức #169,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0170,Thang 5 mức #170,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0171,Thang 4 mức #171,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0172,Thang 4 mức #172,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0173,Thang 4 mức #173,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0174,Thang 2 mức #174,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0175,Thang 5 mức #175,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0176,Thang 4 mức #176,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0177,Thang 4 mức #177,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0178,Thang 4 mức #178,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0179,Thang 2 mức #179,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0180,Thang 5 mức #180,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0181,Thang 4 mức #181,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0182,Thang 4 mức #182,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0183,Thang 4 mức #183,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0184,Thang 2 mức #184,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0185,Thang 5 mức #185,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0186,Thang 4 mức #186,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0187,Thang 4 mức #187,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0188,Thang 4 mức #188,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0189,Thang 2 mức #189,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0190,Thang 5 mức #190,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0191,Thang 4 mức #191,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0192,Thang 4 mức #192,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0193,Thang 4 mức #193,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0194,Thang 2 mức #194,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0195,Thang 5 mức #195,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0196,Thang 4 mức #196,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0197,Thang 4 mức #197,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0198,Thang 4 mức #198,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0199,Thang 2 mức #199,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0200,Thang 5 mức #200,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0201,Thang 4 mức #201,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0202,Thang 4 mức #202,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0203,Thang 4 mức #203,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0204,Thang 2 mức #204,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0205,Thang 5 mức #205,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0206,Thang 4 mức #206,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0207,Thang 4 mức #207,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0208,Thang 4 mức #208,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0209,Thang 2 mức #209,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0210,Thang 5 mức #210,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0211,Thang 4 mức #211,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0212,Thang 4 mức #212,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0213,Thang 4 mức #213,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0214,Thang 2 mức #214,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0215,Thang 5 mức #215,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0216,Thang 4 mức #216,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0217,Thang 4 mức #217,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0218,Thang 4 mức #218,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0219,Thang 2 mức #219,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0220,Thang 5 mức #220,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0221,Thang 4 mức #221,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0222,Thang 4 mức #222,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0223,Thang 4 mức #223,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0224,Thang 2 mức #224,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0225,Thang 5 mức #225,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0226,Thang 4 mức #226,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0227,Thang 4 mức #227,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0228,Thang 4 mức #228,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0229,Thang 2 mức #229,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0230,Thang 5 mức #230,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0231,Thang 4 mức #231,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0232,Thang 4 mức #232,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0233,Thang 4 mức #233,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0234,Thang 2 mức #234,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0235,Thang 5 mức #235,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0236,Thang 4 mức #236,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0237,Thang 4 mức #237,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0238,Thang 4 mức #238,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0239,Thang 2 mức #239,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0240,Thang 5 mức #240,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0241,Thang 4 mức #241,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0242,Thang 4 mức #242,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0243,Thang 4 mức #243,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0244,Thang 2 mức #244,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0245,Thang 5 mức #245,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0246,Thang 4 mức #246,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0247,Thang 4 mức #247,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0248,Thang 4 mức #248,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0249,Thang 2 mức #249,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0250,Thang 5 mức #250,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0251,Thang 4 mức #251,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0252,Thang 4 mức #252,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0253,Thang 4 mức #253,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0254,Thang 2 mức #254,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0255,Thang 5 mức #255,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0256,Thang 4 mức #256,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0257,Thang 4 mức #257,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0258,Thang 4 mức #258,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0259,Thang 2 mức #259,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0260,Thang 5 mức #260,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0261,Thang 4 mức #261,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0262,Thang 4 mức #262,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0263,Thang 4 mức #263,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0264,Thang 2 mức #264,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0265,Thang 5 mức #265,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0266,Thang 4 mức #266,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0267,Thang 4 mức #267,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0268,Thang 4 mức #268,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0269,Thang 2 mức #269,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0270,Thang 5 mức #270,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0271,Thang 4 mức #271,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0272,Thang 4 mức #272,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0273,Thang 4 mức #273,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0274,Thang 2 mức #274,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0275,Thang 5 mức #275,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0276,Thang 4 mức #276,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0277,Thang 4 mức #277,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0278,Thang 4 mức #278,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0279,Thang 2 mức #279,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0280,Thang 5 mức #280,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0281,Thang 4 mức #281,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0282,Thang 4 mức #282,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0283,Thang 4 mức #283,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0284,Thang 2 mức #284,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0285,Thang 5 mức #285,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0286,Thang 4 mức #286,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0287,Thang 4 mức #287,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0288,Thang 4 mức #288,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0289,Thang 2 mức #289,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0290,Thang 5 mức #290,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0291,Thang 4 mức #291,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0292,Thang 4 mức #292,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0293,Thang 4 mức #293,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0294,Thang 2 mức #294,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0295,Thang 5 mức #295,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0296,Thang 4 mức #296,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0297,Thang 4 mức #297,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0298,Thang 4 mức #298,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0299,Thang 2 mức #299,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0300,Thang 5 mức #300,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0301,Thang 4 mức #301,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0302,Thang 4 mức #302,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0303,Thang 4 mức #303,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0304,Thang 2 mức #304,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0305,Thang 5 mức #305,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0306,Thang 4 mức #306,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0307,Thang 4 mức #307,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0308,Thang 4 mức #308,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0309,Thang 2 mức #309,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0310,Thang 5 mức #310,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0311,Thang 4 mức #311,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0312,Thang 4 mức #312,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0313,Thang 4 mức #313,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0314,Thang 2 mức #314,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0315,Thang 5 mức #315,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0316,Thang 4 mức #316,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0317,Thang 4 mức #317,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0318,Thang 4 mức #318,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0319,Thang 2 mức #319,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0320,Thang 5 mức #320,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0321,Thang 4 mức #321,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0322,Thang 4 mức #322,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0323,Thang 4 mức #323,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0324,Thang 2 mức #324,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0325,Thang 5 mức #325,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0326,Thang 4 mức #326,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0327,Thang 4 mức #327,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0328,Thang 4 mức #328,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0329,Thang 2 mức #329,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0330,Thang 5 mức #330,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0331,Thang 4 mức #331,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0332,Thang 4 mức #332,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0333,Thang 4 mức #333,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0334,Thang 2 mức #334,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0335,Thang 5 mức #335,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0336,Thang 4 mức #336,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0337,Thang 4 mức #337,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0338,Thang 4 mức #338,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0339,Thang 2 mức #339,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0340,Thang 5 mức #340,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0341,Thang 4 mức #341,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0342,Thang 4 mức #342,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0343,Thang 4 mức #343,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0344,Thang 2 mức #344,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0345,Thang 5 mức #345,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0346,Thang 4 mức #346,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0347,Thang 4 mức #347,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0348,Thang 4 mức #348,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0349,Thang 2 mức #349,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0350,Thang 5 mức #350,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0351,Thang 4 mức #351,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0352,Thang 4 mức #352,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0353,Thang 4 mức #353,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0354,Thang 2 mức #354,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0355,Thang 5 mức #355,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0356,Thang 4 mức #356,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0357,Thang 4 mức #357,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0358,Thang 4 mức #358,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0359,Thang 2 mức #359,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0360,Thang 5 mức #360,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0361,Thang 4 mức #361,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0362,Thang 4 mức #362,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0363,Thang 4 mức #363,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0364,Thang 2 mức #364,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0365,Thang 5 mức #365,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0366,Thang 4 mức #366,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0367,Thang 4 mức #367,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0368,Thang 4 mức #368,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0369,Thang 2 mức #369,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0370,Thang 5 mức #370,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0371,Thang 4 mức #371,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0372,Thang 4 mức #372,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0373,Thang 4 mức #373,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0374,Thang 2 mức #374,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0375,Thang 5 mức #375,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0376,Thang 4 mức #376,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0377,Thang 4 mức #377,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0378,Thang 4 mức #378,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0379,Thang 2 mức #379,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0380,Thang 5 mức #380,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0381,Thang 4 mức #381,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0382,Thang 4 mức #382,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0383,Thang 4 mức #383,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0384,Thang 2 mức #384,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0385,Thang 5 mức #385,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0386,Thang 4 mức #386,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0387,Thang 4 mức #387,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0388,Thang 4 mức #388,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0389,Thang 2 mức #389,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0390,Thang 5 mức #390,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0391,Thang 4 mức #391,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0392,Thang 4 mức #392,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0393,Thang 4 mức #393,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0394,Thang 2 mức #394,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0395,Thang 5 mức #395,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0396,Thang 4 mức #396,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0397,Thang 4 mức #397,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0398,Thang 4 mức #398,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0399,Thang 2 mức #399,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0400,Thang 5 mức #400,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0401,Thang 4 mức #401,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0402,Thang 4 mức #402,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0403,Thang 4 mức #403,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0404,Thang 2 mức #404,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0405,Thang 5 mức #405,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0406,Thang 4 mức #406,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0407,Thang 4 mức #407,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0408,Thang 4 mức #408,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0409,Thang 2 mức #409,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0410,Thang 5 mức #410,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0411,Thang 4 mức #411,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0412,Thang 4 mức #412,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0413,Thang 4 mức #413,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0414,Thang 2 mức #414,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0415,Thang 5 mức #415,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0416,Thang 4 mức #416,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0417,Thang 4 mức #417,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0418,Thang 4 mức #418,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0419,Thang 2 mức #419,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0420,Thang 5 mức #420,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0421,Thang 4 mức #421,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0422,Thang 4 mức #422,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0423,Thang 4 mức #423,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0424,Thang 2 mức #424,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0425,Thang 5 mức #425,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0426,Thang 4 mức #426,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0427,Thang 4 mức #427,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0428,Thang 4 mức #428,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0429,Thang 2 mức #429,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0430,Thang 5 mức #430,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0431,Thang 4 mức #431,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0432,Thang 4 mức #432,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0433,Thang 4 mức #433,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0434,Thang 2 mức #434,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0435,Thang 5 mức #435,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0436,Thang 4 mức #436,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0437,Thang 4 mức #437,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0438,Thang 4 mức #438,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0439,Thang 2 mức #439,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0440,Thang 5 mức #440,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0441,Thang 4 mức #441,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0442,Thang 4 mức #442,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0443,Thang 4 mức #443,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0444,Thang 2 mức #444,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0445,Thang 5 mức #445,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0446,Thang 4 mức #446,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0447,Thang 4 mức #447,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0448,Thang 4 mức #448,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0449,Thang 2 mức #449,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0450,Thang 5 mức #450,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0451,Thang 4 mức #451,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0452,Thang 4 mức #452,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0453,Thang 4 mức #453,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0454,Thang 2 mức #454,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0455,Thang 5 mức #455,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0456,Thang 4 mức #456,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0457,Thang 4 mức #457,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0458,Thang 4 mức #458,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0459,Thang 2 mức #459,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0460,Thang 5 mức #460,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0461,Thang 4 mức #461,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0462,Thang 4 mức #462,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0463,Thang 4 mức #463,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0464,Thang 2 mức #464,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0465,Thang 5 mức #465,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0466,Thang 4 mức #466,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0467,Thang 4 mức #467,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0468,Thang 4 mức #468,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0469,Thang 2 mức #469,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0470,Thang 5 mức #470,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0471,Thang 4 mức #471,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0472,Thang 4 mức #472,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0473,Thang 4 mức #473,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0474,Thang 2 mức #474,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0475,Thang 5 mức #475,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0476,Thang 4 mức #476,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0477,Thang 4 mức #477,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0478,Thang 4 mức #478,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0479,Thang 2 mức #479,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0480,Thang 5 mức #480,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0481,Thang 4 mức #481,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0482,Thang 4 mức #482,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0483,Thang 4 mức #483,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0484,Thang 2 mức #484,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0485,Thang 5 mức #485,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0486,Thang 4 mức #486,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0487,Thang 4 mức #487,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0488,Thang 4 mức #488,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0489,Thang 2 mức #489,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0490,Thang 5 mức #490,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0491,Thang 4 mức #491,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0492,Thang 4 mức #492,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0493,Thang 4 mức #493,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0494,Thang 2 mức #494,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0495,Thang 5 mức #495,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
+SEED_OPT_0496,Thang 4 mức #496,Không bao giờ / Thỉnh thoảng / Thường xuyên / Luôn luôn,Không bao giờ:0:0|Thỉnh thoảng:1:1|Thường xuyên:2:2|Luôn luôn:3:3
+SEED_OPT_0497,Thang 4 mức #497,Không ngày nào / Vài ngày / Hơn nửa số ngày / Gần như mỗi ngày,Không ngày nào:0:0|Vài ngày:1:1|Hơn nửa số ngày:2:2|Gần như mỗi ngày:3:3
+SEED_OPT_0498,Thang 4 mức #498,Hoàn toàn không đồng ý / Không đồng ý / Đồng ý / Hoàn toàn đồng ý,Hoàn toàn không đồng ý:0:0|Không đồng ý:1:1|Đồng ý:2:2|Hoàn toàn đồng ý:3:3
+SEED_OPT_0499,Thang 2 mức #499,Có / Không,Có:0:0|Không:1:1
+SEED_OPT_0500,Thang 5 mức #500,Rất ít / Ít / Trung bình / Nhiều / Rất nhiều,Rất ít:0:0|Ít:1:1|Trung bình:2:2|Nhiều:3:3|Rất nhiều:4:4
