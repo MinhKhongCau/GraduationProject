@@ -8,7 +8,7 @@ import { ENV } from "../../../../config/env.js";
 async function handleChatbotStream(fromId, toUser, dmId, response, socket) {
   try {
     if (!response.ok) {
-      throw new Error(`Chatbot API error: ${response.status} ${response.statusText}`);
+      throw new Error(`Chatbot API error: ${ENV.CHATBOT_URL} - ${response.status} ${response.statusText}`);
     }
 
     let accumulatedText = "";

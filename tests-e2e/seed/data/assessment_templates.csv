@@ -1,0 +1,501 @@
+code,title,description
+SEED_TPL_0001,Sàng lọc trầm cảm #001,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0002,Đánh giá lo âu #002,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0003,Thang đo căng thẳng #003,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0004,Chất lượng giấc ngủ #004,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0005,Sức khỏe tinh thần #005,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0006,Kiệt sức nghề nghiệp #006,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0007,Lòng tự trọng #007,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0008,Hạnh phúc chủ quan #008,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0009,Cảm xúc tuổi teen #009,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0010,Thích nghi sinh viên #010,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0011,Sàng lọc trầm cảm #011,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0012,Đánh giá lo âu #012,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0013,Thang đo căng thẳng #013,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0014,Chất lượng giấc ngủ #014,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0015,Sức khỏe tinh thần #015,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0016,Kiệt sức nghề nghiệp #016,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0017,Lòng tự trọng #017,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0018,Hạnh phúc chủ quan #018,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0019,Cảm xúc tuổi teen #019,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0020,Thích nghi sinh viên #020,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0021,Sàng lọc trầm cảm #021,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0022,Đánh giá lo âu #022,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0023,Thang đo căng thẳng #023,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0024,Chất lượng giấc ngủ #024,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0025,Sức khỏe tinh thần #025,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0026,Kiệt sức nghề nghiệp #026,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0027,Lòng tự trọng #027,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0028,Hạnh phúc chủ quan #028,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0029,Cảm xúc tuổi teen #029,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0030,Thích nghi sinh viên #030,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0031,Sàng lọc trầm cảm #031,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0032,Đánh giá lo âu #032,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0033,Thang đo căng thẳng #033,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0034,Chất lượng giấc ngủ #034,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0035,Sức khỏe tinh thần #035,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0036,Kiệt sức nghề nghiệp #036,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0037,Lòng tự trọng #037,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0038,Hạnh phúc chủ quan #038,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0039,Cảm xúc tuổi teen #039,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0040,Thích nghi sinh viên #040,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0041,Sàng lọc trầm cảm #041,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0042,Đánh giá lo âu #042,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0043,Thang đo căng thẳng #043,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0044,Chất lượng giấc ngủ #044,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0045,Sức khỏe tinh thần #045,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0046,Kiệt sức nghề nghiệp #046,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0047,Lòng tự trọng #047,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0048,Hạnh phúc chủ quan #048,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0049,Cảm xúc tuổi teen #049,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0050,Thích nghi sinh viên #050,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0051,Sàng lọc trầm cảm #051,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0052,Đánh giá lo âu #052,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0053,Thang đo căng thẳng #053,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0054,Chất lượng giấc ngủ #054,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0055,Sức khỏe tinh thần #055,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0056,Kiệt sức nghề nghiệp #056,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0057,Lòng tự trọng #057,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0058,Hạnh phúc chủ quan #058,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0059,Cảm xúc tuổi teen #059,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0060,Thích nghi sinh viên #060,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0061,Sàng lọc trầm cảm #061,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0062,Đánh giá lo âu #062,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0063,Thang đo căng thẳng #063,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0064,Chất lượng giấc ngủ #064,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0065,Sức khỏe tinh thần #065,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0066,Kiệt sức nghề nghiệp #066,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0067,Lòng tự trọng #067,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0068,Hạnh phúc chủ quan #068,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0069,Cảm xúc tuổi teen #069,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0070,Thích nghi sinh viên #070,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0071,Sàng lọc trầm cảm #071,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0072,Đánh giá lo âu #072,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0073,Thang đo căng thẳng #073,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0074,Chất lượng giấc ngủ #074,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0075,Sức khỏe tinh thần #075,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0076,Kiệt sức nghề nghiệp #076,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0077,Lòng tự trọng #077,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0078,Hạnh phúc chủ quan #078,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0079,Cảm xúc tuổi teen #079,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0080,Thích nghi sinh viên #080,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0081,Sàng lọc trầm cảm #081,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0082,Đánh giá lo âu #082,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0083,Thang đo căng thẳng #083,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0084,Chất lượng giấc ngủ #084,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0085,Sức khỏe tinh thần #085,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0086,Kiệt sức nghề nghiệp #086,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0087,Lòng tự trọng #087,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0088,Hạnh phúc chủ quan #088,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0089,Cảm xúc tuổi teen #089,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0090,Thích nghi sinh viên #090,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0091,Sàng lọc trầm cảm #091,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0092,Đánh giá lo âu #092,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0093,Thang đo căng thẳng #093,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0094,Chất lượng giấc ngủ #094,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0095,Sức khỏe tinh thần #095,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0096,Kiệt sức nghề nghiệp #096,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0097,Lòng tự trọng #097,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0098,Hạnh phúc chủ quan #098,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0099,Cảm xúc tuổi teen #099,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0100,Thích nghi sinh viên #100,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0101,Sàng lọc trầm cảm #101,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0102,Đánh giá lo âu #102,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0103,Thang đo căng thẳng #103,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0104,Chất lượng giấc ngủ #104,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0105,Sức khỏe tinh thần #105,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0106,Kiệt sức nghề nghiệp #106,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0107,Lòng tự trọng #107,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0108,Hạnh phúc chủ quan #108,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0109,Cảm xúc tuổi teen #109,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0110,Thích nghi sinh viên #110,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0111,Sàng lọc trầm cảm #111,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0112,Đánh giá lo âu #112,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0113,Thang đo căng thẳng #113,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0114,Chất lượng giấc ngủ #114,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0115,Sức khỏe tinh thần #115,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0116,Kiệt sức nghề nghiệp #116,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0117,Lòng tự trọng #117,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0118,Hạnh phúc chủ quan #118,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0119,Cảm xúc tuổi teen #119,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0120,Thích nghi sinh viên #120,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0121,Sàng lọc trầm cảm #121,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0122,Đánh giá lo âu #122,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0123,Thang đo căng thẳng #123,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0124,Chất lượng giấc ngủ #124,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0125,Sức khỏe tinh thần #125,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0126,Kiệt sức nghề nghiệp #126,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0127,Lòng tự trọng #127,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0128,Hạnh phúc chủ quan #128,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0129,Cảm xúc tuổi teen #129,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0130,Thích nghi sinh viên #130,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0131,Sàng lọc trầm cảm #131,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0132,Đánh giá lo âu #132,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0133,Thang đo căng thẳng #133,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0134,Chất lượng giấc ngủ #134,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0135,Sức khỏe tinh thần #135,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0136,Kiệt sức nghề nghiệp #136,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0137,Lòng tự trọng #137,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0138,Hạnh phúc chủ quan #138,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0139,Cảm xúc tuổi teen #139,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0140,Thích nghi sinh viên #140,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0141,Sàng lọc trầm cảm #141,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0142,Đánh giá lo âu #142,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0143,Thang đo căng thẳng #143,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0144,Chất lượng giấc ngủ #144,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0145,Sức khỏe tinh thần #145,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0146,Kiệt sức nghề nghiệp #146,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0147,Lòng tự trọng #147,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0148,Hạnh phúc chủ quan #148,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0149,Cảm xúc tuổi teen #149,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0150,Thích nghi sinh viên #150,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0151,Sàng lọc trầm cảm #151,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0152,Đánh giá lo âu #152,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0153,Thang đo căng thẳng #153,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0154,Chất lượng giấc ngủ #154,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0155,Sức khỏe tinh thần #155,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0156,Kiệt sức nghề nghiệp #156,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0157,Lòng tự trọng #157,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0158,Hạnh phúc chủ quan #158,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0159,Cảm xúc tuổi teen #159,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0160,Thích nghi sinh viên #160,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0161,Sàng lọc trầm cảm #161,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0162,Đánh giá lo âu #162,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0163,Thang đo căng thẳng #163,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0164,Chất lượng giấc ngủ #164,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0165,Sức khỏe tinh thần #165,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0166,Kiệt sức nghề nghiệp #166,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0167,Lòng tự trọng #167,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0168,Hạnh phúc chủ quan #168,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0169,Cảm xúc tuổi teen #169,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0170,Thích nghi sinh viên #170,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0171,Sàng lọc trầm cảm #171,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0172,Đánh giá lo âu #172,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0173,Thang đo căng thẳng #173,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0174,Chất lượng giấc ngủ #174,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0175,Sức khỏe tinh thần #175,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0176,Kiệt sức nghề nghiệp #176,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0177,Lòng tự trọng #177,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0178,Hạnh phúc chủ quan #178,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0179,Cảm xúc tuổi teen #179,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0180,Thích nghi sinh viên #180,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0181,Sàng lọc trầm cảm #181,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0182,Đánh giá lo âu #182,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0183,Thang đo căng thẳng #183,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0184,Chất lượng giấc ngủ #184,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0185,Sức khỏe tinh thần #185,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0186,Kiệt sức nghề nghiệp #186,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0187,Lòng tự trọng #187,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0188,Hạnh phúc chủ quan #188,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0189,Cảm xúc tuổi teen #189,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0190,Thích nghi sinh viên #190,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0191,Sàng lọc trầm cảm #191,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0192,Đánh giá lo âu #192,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0193,Thang đo căng thẳng #193,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0194,Chất lượng giấc ngủ #194,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0195,Sức khỏe tinh thần #195,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0196,Kiệt sức nghề nghiệp #196,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0197,Lòng tự trọng #197,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0198,Hạnh phúc chủ quan #198,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0199,Cảm xúc tuổi teen #199,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0200,Thích nghi sinh viên #200,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0201,Sàng lọc trầm cảm #201,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0202,Đánh giá lo âu #202,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0203,Thang đo căng thẳng #203,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0204,Chất lượng giấc ngủ #204,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0205,Sức khỏe tinh thần #205,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0206,Kiệt sức nghề nghiệp #206,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0207,Lòng tự trọng #207,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0208,Hạnh phúc chủ quan #208,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0209,Cảm xúc tuổi teen #209,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0210,Thích nghi sinh viên #210,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0211,Sàng lọc trầm cảm #211,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0212,Đánh giá lo âu #212,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0213,Thang đo căng thẳng #213,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0214,Chất lượng giấc ngủ #214,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0215,Sức khỏe tinh thần #215,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0216,Kiệt sức nghề nghiệp #216,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0217,Lòng tự trọng #217,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0218,Hạnh phúc chủ quan #218,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0219,Cảm xúc tuổi teen #219,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0220,Thích nghi sinh viên #220,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0221,Sàng lọc trầm cảm #221,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0222,Đánh giá lo âu #222,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0223,Thang đo căng thẳng #223,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0224,Chất lượng giấc ngủ #224,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0225,Sức khỏe tinh thần #225,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0226,Kiệt sức nghề nghiệp #226,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0227,Lòng tự trọng #227,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0228,Hạnh phúc chủ quan #228,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0229,Cảm xúc tuổi teen #229,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0230,Thích nghi sinh viên #230,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0231,Sàng lọc trầm cảm #231,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0232,Đánh giá lo âu #232,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0233,Thang đo căng thẳng #233,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0234,Chất lượng giấc ngủ #234,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0235,Sức khỏe tinh thần #235,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0236,Kiệt sức nghề nghiệp #236,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0237,Lòng tự trọng #237,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0238,Hạnh phúc chủ quan #238,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0239,Cảm xúc tuổi teen #239,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0240,Thích nghi sinh viên #240,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0241,Sàng lọc trầm cảm #241,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0242,Đánh giá lo âu #242,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0243,Thang đo căng thẳng #243,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0244,Chất lượng giấc ngủ #244,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0245,Sức khỏe tinh thần #245,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0246,Kiệt sức nghề nghiệp #246,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0247,Lòng tự trọng #247,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0248,Hạnh phúc chủ quan #248,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0249,Cảm xúc tuổi teen #249,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0250,Thích nghi sinh viên #250,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0251,Sàng lọc trầm cảm #251,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0252,Đánh giá lo âu #252,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0253,Thang đo căng thẳng #253,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0254,Chất lượng giấc ngủ #254,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0255,Sức khỏe tinh thần #255,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0256,Kiệt sức nghề nghiệp #256,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0257,Lòng tự trọng #257,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0258,Hạnh phúc chủ quan #258,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0259,Cảm xúc tuổi teen #259,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0260,Thích nghi sinh viên #260,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0261,Sàng lọc trầm cảm #261,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0262,Đánh giá lo âu #262,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0263,Thang đo căng thẳng #263,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0264,Chất lượng giấc ngủ #264,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0265,Sức khỏe tinh thần #265,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0266,Kiệt sức nghề nghiệp #266,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0267,Lòng tự trọng #267,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0268,Hạnh phúc chủ quan #268,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0269,Cảm xúc tuổi teen #269,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0270,Thích nghi sinh viên #270,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0271,Sàng lọc trầm cảm #271,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0272,Đánh giá lo âu #272,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0273,Thang đo căng thẳng #273,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0274,Chất lượng giấc ngủ #274,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0275,Sức khỏe tinh thần #275,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0276,Kiệt sức nghề nghiệp #276,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0277,Lòng tự trọng #277,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0278,Hạnh phúc chủ quan #278,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0279,Cảm xúc tuổi teen #279,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0280,Thích nghi sinh viên #280,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0281,Sàng lọc trầm cảm #281,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0282,Đánh giá lo âu #282,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0283,Thang đo căng thẳng #283,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0284,Chất lượng giấc ngủ #284,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0285,Sức khỏe tinh thần #285,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0286,Kiệt sức nghề nghiệp #286,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0287,Lòng tự trọng #287,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0288,Hạnh phúc chủ quan #288,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0289,Cảm xúc tuổi teen #289,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0290,Thích nghi sinh viên #290,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0291,Sàng lọc trầm cảm #291,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0292,Đánh giá lo âu #292,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0293,Thang đo căng thẳng #293,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0294,Chất lượng giấc ngủ #294,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0295,Sức khỏe tinh thần #295,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0296,Kiệt sức nghề nghiệp #296,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0297,Lòng tự trọng #297,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0298,Hạnh phúc chủ quan #298,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0299,Cảm xúc tuổi teen #299,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0300,Thích nghi sinh viên #300,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0301,Sàng lọc trầm cảm #301,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0302,Đánh giá lo âu #302,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0303,Thang đo căng thẳng #303,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0304,Chất lượng giấc ngủ #304,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0305,Sức khỏe tinh thần #305,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0306,Kiệt sức nghề nghiệp #306,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0307,Lòng tự trọng #307,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0308,Hạnh phúc chủ quan #308,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0309,Cảm xúc tuổi teen #309,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0310,Thích nghi sinh viên #310,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0311,Sàng lọc trầm cảm #311,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0312,Đánh giá lo âu #312,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0313,Thang đo căng thẳng #313,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0314,Chất lượng giấc ngủ #314,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0315,Sức khỏe tinh thần #315,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0316,Kiệt sức nghề nghiệp #316,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0317,Lòng tự trọng #317,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0318,Hạnh phúc chủ quan #318,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0319,Cảm xúc tuổi teen #319,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0320,Thích nghi sinh viên #320,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0321,Sàng lọc trầm cảm #321,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0322,Đánh giá lo âu #322,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0323,Thang đo căng thẳng #323,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0324,Chất lượng giấc ngủ #324,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0325,Sức khỏe tinh thần #325,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0326,Kiệt sức nghề nghiệp #326,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0327,Lòng tự trọng #327,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0328,Hạnh phúc chủ quan #328,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0329,Cảm xúc tuổi teen #329,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0330,Thích nghi sinh viên #330,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0331,Sàng lọc trầm cảm #331,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0332,Đánh giá lo âu #332,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0333,Thang đo căng thẳng #333,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0334,Chất lượng giấc ngủ #334,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0335,Sức khỏe tinh thần #335,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0336,Kiệt sức nghề nghiệp #336,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0337,Lòng tự trọng #337,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0338,Hạnh phúc chủ quan #338,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0339,Cảm xúc tuổi teen #339,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0340,Thích nghi sinh viên #340,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0341,Sàng lọc trầm cảm #341,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0342,Đánh giá lo âu #342,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0343,Thang đo căng thẳng #343,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0344,Chất lượng giấc ngủ #344,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0345,Sức khỏe tinh thần #345,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0346,Kiệt sức nghề nghiệp #346,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0347,Lòng tự trọng #347,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0348,Hạnh phúc chủ quan #348,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0349,Cảm xúc tuổi teen #349,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0350,Thích nghi sinh viên #350,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0351,Sàng lọc trầm cảm #351,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0352,Đánh giá lo âu #352,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0353,Thang đo căng thẳng #353,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0354,Chất lượng giấc ngủ #354,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0355,Sức khỏe tinh thần #355,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0356,Kiệt sức nghề nghiệp #356,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0357,Lòng tự trọng #357,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0358,Hạnh phúc chủ quan #358,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0359,Cảm xúc tuổi teen #359,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0360,Thích nghi sinh viên #360,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0361,Sàng lọc trầm cảm #361,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0362,Đánh giá lo âu #362,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0363,Thang đo căng thẳng #363,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0364,Chất lượng giấc ngủ #364,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0365,Sức khỏe tinh thần #365,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0366,Kiệt sức nghề nghiệp #366,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0367,Lòng tự trọng #367,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0368,Hạnh phúc chủ quan #368,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0369,Cảm xúc tuổi teen #369,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0370,Thích nghi sinh viên #370,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0371,Sàng lọc trầm cảm #371,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0372,Đánh giá lo âu #372,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0373,Thang đo căng thẳng #373,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0374,Chất lượng giấc ngủ #374,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0375,Sức khỏe tinh thần #375,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0376,Kiệt sức nghề nghiệp #376,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0377,Lòng tự trọng #377,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0378,Hạnh phúc chủ quan #378,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0379,Cảm xúc tuổi teen #379,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0380,Thích nghi sinh viên #380,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0381,Sàng lọc trầm cảm #381,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0382,Đánh giá lo âu #382,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0383,Thang đo căng thẳng #383,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0384,Chất lượng giấc ngủ #384,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0385,Sức khỏe tinh thần #385,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0386,Kiệt sức nghề nghiệp #386,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0387,Lòng tự trọng #387,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0388,Hạnh phúc chủ quan #388,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0389,Cảm xúc tuổi teen #389,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0390,Thích nghi sinh viên #390,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0391,Sàng lọc trầm cảm #391,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0392,Đánh giá lo âu #392,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0393,Thang đo căng thẳng #393,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0394,Chất lượng giấc ngủ #394,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0395,Sức khỏe tinh thần #395,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0396,Kiệt sức nghề nghiệp #396,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0397,Lòng tự trọng #397,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0398,Hạnh phúc chủ quan #398,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0399,Cảm xúc tuổi teen #399,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0400,Thích nghi sinh viên #400,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0401,Sàng lọc trầm cảm #401,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0402,Đánh giá lo âu #402,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0403,Thang đo căng thẳng #403,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0404,Chất lượng giấc ngủ #404,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0405,Sức khỏe tinh thần #405,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0406,Kiệt sức nghề nghiệp #406,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0407,Lòng tự trọng #407,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0408,Hạnh phúc chủ quan #408,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0409,Cảm xúc tuổi teen #409,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0410,Thích nghi sinh viên #410,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0411,Sàng lọc trầm cảm #411,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0412,Đánh giá lo âu #412,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0413,Thang đo căng thẳng #413,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0414,Chất lượng giấc ngủ #414,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0415,Sức khỏe tinh thần #415,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0416,Kiệt sức nghề nghiệp #416,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0417,Lòng tự trọng #417,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0418,Hạnh phúc chủ quan #418,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0419,Cảm xúc tuổi teen #419,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0420,Thích nghi sinh viên #420,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0421,Sàng lọc trầm cảm #421,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0422,Đánh giá lo âu #422,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0423,Thang đo căng thẳng #423,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0424,Chất lượng giấc ngủ #424,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0425,Sức khỏe tinh thần #425,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0426,Kiệt sức nghề nghiệp #426,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0427,Lòng tự trọng #427,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0428,Hạnh phúc chủ quan #428,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0429,Cảm xúc tuổi teen #429,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0430,Thích nghi sinh viên #430,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0431,Sàng lọc trầm cảm #431,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0432,Đánh giá lo âu #432,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0433,Thang đo căng thẳng #433,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0434,Chất lượng giấc ngủ #434,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0435,Sức khỏe tinh thần #435,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0436,Kiệt sức nghề nghiệp #436,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0437,Lòng tự trọng #437,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0438,Hạnh phúc chủ quan #438,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0439,Cảm xúc tuổi teen #439,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0440,Thích nghi sinh viên #440,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0441,Sàng lọc trầm cảm #441,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0442,Đánh giá lo âu #442,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0443,Thang đo căng thẳng #443,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0444,Chất lượng giấc ngủ #444,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0445,Sức khỏe tinh thần #445,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0446,Kiệt sức nghề nghiệp #446,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0447,Lòng tự trọng #447,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0448,Hạnh phúc chủ quan #448,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0449,Cảm xúc tuổi teen #449,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0450,Thích nghi sinh viên #450,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0451,Sàng lọc trầm cảm #451,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0452,Đánh giá lo âu #452,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0453,Thang đo căng thẳng #453,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0454,Chất lượng giấc ngủ #454,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0455,Sức khỏe tinh thần #455,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0456,Kiệt sức nghề nghiệp #456,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0457,Lòng tự trọng #457,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0458,Hạnh phúc chủ quan #458,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0459,Cảm xúc tuổi teen #459,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0460,Thích nghi sinh viên #460,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0461,Sàng lọc trầm cảm #461,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0462,Đánh giá lo âu #462,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0463,Thang đo căng thẳng #463,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0464,Chất lượng giấc ngủ #464,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0465,Sức khỏe tinh thần #465,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0466,Kiệt sức nghề nghiệp #466,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0467,Lòng tự trọng #467,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0468,Hạnh phúc chủ quan #468,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0469,Cảm xúc tuổi teen #469,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0470,Thích nghi sinh viên #470,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0471,Sàng lọc trầm cảm #471,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0472,Đánh giá lo âu #472,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0473,Thang đo căng thẳng #473,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0474,Chất lượng giấc ngủ #474,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0475,Sức khỏe tinh thần #475,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0476,Kiệt sức nghề nghiệp #476,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0477,Lòng tự trọng #477,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0478,Hạnh phúc chủ quan #478,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0479,Cảm xúc tuổi teen #479,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0480,Thích nghi sinh viên #480,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0481,Sàng lọc trầm cảm #481,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0482,Đánh giá lo âu #482,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0483,Thang đo căng thẳng #483,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0484,Chất lượng giấc ngủ #484,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0485,Sức khỏe tinh thần #485,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0486,Kiệt sức nghề nghiệp #486,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0487,Lòng tự trọng #487,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0488,Hạnh phúc chủ quan #488,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0489,Cảm xúc tuổi teen #489,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0490,Thích nghi sinh viên #490,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.
+SEED_TPL_0491,Sàng lọc trầm cảm #491,Bài đánh giá sàng lọc trầm cảm dành cho người dùng MindCare.
+SEED_TPL_0492,Đánh giá lo âu #492,Bài đánh giá đánh giá lo âu dành cho người dùng MindCare.
+SEED_TPL_0493,Thang đo căng thẳng #493,Bài đánh giá thang đo căng thẳng dành cho người dùng MindCare.
+SEED_TPL_0494,Chất lượng giấc ngủ #494,Bài đánh giá chất lượng giấc ngủ dành cho người dùng MindCare.
+SEED_TPL_0495,Sức khỏe tinh thần #495,Bài đánh giá sức khỏe tinh thần dành cho người dùng MindCare.
+SEED_TPL_0496,Kiệt sức nghề nghiệp #496,Bài đánh giá kiệt sức nghề nghiệp dành cho người dùng MindCare.
+SEED_TPL_0497,Lòng tự trọng #497,Bài đánh giá lòng tự trọng dành cho người dùng MindCare.
+SEED_TPL_0498,Hạnh phúc chủ quan #498,Bài đánh giá hạnh phúc chủ quan dành cho người dùng MindCare.
+SEED_TPL_0499,Cảm xúc tuổi teen #499,Bài đánh giá cảm xúc tuổi teen dành cho người dùng MindCare.
+SEED_TPL_0500,Thích nghi sinh viên #500,Bài đánh giá thích nghi sinh viên dành cho người dùng MindCare.

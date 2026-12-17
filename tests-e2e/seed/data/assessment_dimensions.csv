@@ -1,0 +1,501 @@
+code,name,description
+SEED_DIM_0001,Trầm cảm 001,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0002,Lo âu 002,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0003,Căng thẳng 003,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0004,Giấc ngủ 004,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0005,Lòng tự trọng 005,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0006,Cảm xúc 006,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0007,Quan hệ xã hội 007,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0008,Tập trung 008,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0009,Năng lượng 009,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0010,Ăn uống 010,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0011,Thích nghi 011,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0012,Động lực 012,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0013,Trầm cảm 013,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0014,Lo âu 014,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0015,Căng thẳng 015,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0016,Giấc ngủ 016,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0017,Lòng tự trọng 017,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0018,Cảm xúc 018,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0019,Quan hệ xã hội 019,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0020,Tập trung 020,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0021,Năng lượng 021,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0022,Ăn uống 022,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0023,Thích nghi 023,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0024,Động lực 024,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0025,Trầm cảm 025,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0026,Lo âu 026,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0027,Căng thẳng 027,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0028,Giấc ngủ 028,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0029,Lòng tự trọng 029,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0030,Cảm xúc 030,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0031,Quan hệ xã hội 031,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0032,Tập trung 032,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0033,Năng lượng 033,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0034,Ăn uống 034,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0035,Thích nghi 035,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0036,Động lực 036,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0037,Trầm cảm 037,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0038,Lo âu 038,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0039,Căng thẳng 039,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0040,Giấc ngủ 040,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0041,Lòng tự trọng 041,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0042,Cảm xúc 042,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0043,Quan hệ xã hội 043,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0044,Tập trung 044,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0045,Năng lượng 045,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0046,Ăn uống 046,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0047,Thích nghi 047,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0048,Động lực 048,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0049,Trầm cảm 049,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0050,Lo âu 050,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0051,Căng thẳng 051,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0052,Giấc ngủ 052,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0053,Lòng tự trọng 053,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0054,Cảm xúc 054,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0055,Quan hệ xã hội 055,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0056,Tập trung 056,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0057,Năng lượng 057,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0058,Ăn uống 058,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0059,Thích nghi 059,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0060,Động lực 060,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0061,Trầm cảm 061,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0062,Lo âu 062,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0063,Căng thẳng 063,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0064,Giấc ngủ 064,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0065,Lòng tự trọng 065,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0066,Cảm xúc 066,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0067,Quan hệ xã hội 067,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0068,Tập trung 068,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0069,Năng lượng 069,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0070,Ăn uống 070,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0071,Thích nghi 071,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0072,Động lực 072,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0073,Trầm cảm 073,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0074,Lo âu 074,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0075,Căng thẳng 075,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0076,Giấc ngủ 076,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0077,Lòng tự trọng 077,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0078,Cảm xúc 078,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0079,Quan hệ xã hội 079,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0080,Tập trung 080,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0081,Năng lượng 081,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0082,Ăn uống 082,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0083,Thích nghi 083,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0084,Động lực 084,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0085,Trầm cảm 085,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0086,Lo âu 086,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0087,Căng thẳng 087,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0088,Giấc ngủ 088,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0089,Lòng tự trọng 089,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0090,Cảm xúc 090,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0091,Quan hệ xã hội 091,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0092,Tập trung 092,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0093,Năng lượng 093,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0094,Ăn uống 094,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0095,Thích nghi 095,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0096,Động lực 096,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0097,Trầm cảm 097,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0098,Lo âu 098,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0099,Căng thẳng 099,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0100,Giấc ngủ 100,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0101,Lòng tự trọng 101,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0102,Cảm xúc 102,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0103,Quan hệ xã hội 103,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0104,Tập trung 104,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0105,Năng lượng 105,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0106,Ăn uống 106,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0107,Thích nghi 107,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0108,Động lực 108,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0109,Trầm cảm 109,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0110,Lo âu 110,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0111,Căng thẳng 111,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0112,Giấc ngủ 112,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0113,Lòng tự trọng 113,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0114,Cảm xúc 114,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0115,Quan hệ xã hội 115,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0116,Tập trung 116,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0117,Năng lượng 117,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0118,Ăn uống 118,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0119,Thích nghi 119,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0120,Động lực 120,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0121,Trầm cảm 121,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0122,Lo âu 122,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0123,Căng thẳng 123,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0124,Giấc ngủ 124,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0125,Lòng tự trọng 125,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0126,Cảm xúc 126,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0127,Quan hệ xã hội 127,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0128,Tập trung 128,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0129,Năng lượng 129,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0130,Ăn uống 130,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0131,Thích nghi 131,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0132,Động lực 132,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0133,Trầm cảm 133,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0134,Lo âu 134,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0135,Căng thẳng 135,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0136,Giấc ngủ 136,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0137,Lòng tự trọng 137,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0138,Cảm xúc 138,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0139,Quan hệ xã hội 139,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0140,Tập trung 140,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0141,Năng lượng 141,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0142,Ăn uống 142,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0143,Thích nghi 143,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0144,Động lực 144,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0145,Trầm cảm 145,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0146,Lo âu 146,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0147,Căng thẳng 147,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0148,Giấc ngủ 148,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0149,Lòng tự trọng 149,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0150,Cảm xúc 150,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0151,Quan hệ xã hội 151,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0152,Tập trung 152,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0153,Năng lượng 153,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0154,Ăn uống 154,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0155,Thích nghi 155,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0156,Động lực 156,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0157,Trầm cảm 157,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0158,Lo âu 158,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0159,Căng thẳng 159,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0160,Giấc ngủ 160,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0161,Lòng tự trọng 161,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0162,Cảm xúc 162,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0163,Quan hệ xã hội 163,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0164,Tập trung 164,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0165,Năng lượng 165,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0166,Ăn uống 166,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0167,Thích nghi 167,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0168,Động lực 168,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0169,Trầm cảm 169,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0170,Lo âu 170,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0171,Căng thẳng 171,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0172,Giấc ngủ 172,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0173,Lòng tự trọng 173,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0174,Cảm xúc 174,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0175,Quan hệ xã hội 175,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0176,Tập trung 176,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0177,Năng lượng 177,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0178,Ăn uống 178,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0179,Thích nghi 179,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0180,Động lực 180,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0181,Trầm cảm 181,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0182,Lo âu 182,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0183,Căng thẳng 183,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0184,Giấc ngủ 184,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0185,Lòng tự trọng 185,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0186,Cảm xúc 186,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0187,Quan hệ xã hội 187,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0188,Tập trung 188,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0189,Năng lượng 189,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0190,Ăn uống 190,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0191,Thích nghi 191,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0192,Động lực 192,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0193,Trầm cảm 193,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0194,Lo âu 194,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0195,Căng thẳng 195,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0196,Giấc ngủ 196,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0197,Lòng tự trọng 197,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0198,Cảm xúc 198,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0199,Quan hệ xã hội 199,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0200,Tập trung 200,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0201,Năng lượng 201,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0202,Ăn uống 202,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0203,Thích nghi 203,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0204,Động lực 204,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0205,Trầm cảm 205,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0206,Lo âu 206,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0207,Căng thẳng 207,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0208,Giấc ngủ 208,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0209,Lòng tự trọng 209,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0210,Cảm xúc 210,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0211,Quan hệ xã hội 211,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0212,Tập trung 212,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0213,Năng lượng 213,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0214,Ăn uống 214,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0215,Thích nghi 215,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0216,Động lực 216,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0217,Trầm cảm 217,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0218,Lo âu 218,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0219,Căng thẳng 219,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0220,Giấc ngủ 220,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0221,Lòng tự trọng 221,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0222,Cảm xúc 222,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0223,Quan hệ xã hội 223,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0224,Tập trung 224,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0225,Năng lượng 225,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0226,Ăn uống 226,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0227,Thích nghi 227,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0228,Động lực 228,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0229,Trầm cảm 229,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0230,Lo âu 230,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0231,Căng thẳng 231,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0232,Giấc ngủ 232,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0233,Lòng tự trọng 233,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0234,Cảm xúc 234,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0235,Quan hệ xã hội 235,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0236,Tập trung 236,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0237,Năng lượng 237,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0238,Ăn uống 238,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0239,Thích nghi 239,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0240,Động lực 240,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0241,Trầm cảm 241,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0242,Lo âu 242,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0243,Căng thẳng 243,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0244,Giấc ngủ 244,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0245,Lòng tự trọng 245,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0246,Cảm xúc 246,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0247,Quan hệ xã hội 247,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0248,Tập trung 248,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0249,Năng lượng 249,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0250,Ăn uống 250,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0251,Thích nghi 251,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0252,Động lực 252,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0253,Trầm cảm 253,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0254,Lo âu 254,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0255,Căng thẳng 255,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0256,Giấc ngủ 256,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0257,Lòng tự trọng 257,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0258,Cảm xúc 258,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0259,Quan hệ xã hội 259,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0260,Tập trung 260,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0261,Năng lượng 261,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0262,Ăn uống 262,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0263,Thích nghi 263,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0264,Động lực 264,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0265,Trầm cảm 265,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0266,Lo âu 266,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0267,Căng thẳng 267,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0268,Giấc ngủ 268,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0269,Lòng tự trọng 269,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0270,Cảm xúc 270,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0271,Quan hệ xã hội 271,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0272,Tập trung 272,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0273,Năng lượng 273,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0274,Ăn uống 274,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0275,Thích nghi 275,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0276,Động lực 276,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0277,Trầm cảm 277,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0278,Lo âu 278,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0279,Căng thẳng 279,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0280,Giấc ngủ 280,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0281,Lòng tự trọng 281,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0282,Cảm xúc 282,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0283,Quan hệ xã hội 283,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0284,Tập trung 284,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0285,Năng lượng 285,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0286,Ăn uống 286,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0287,Thích nghi 287,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0288,Động lực 288,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0289,Trầm cảm 289,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0290,Lo âu 290,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0291,Căng thẳng 291,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0292,Giấc ngủ 292,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0293,Lòng tự trọng 293,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0294,Cảm xúc 294,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0295,Quan hệ xã hội 295,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0296,Tập trung 296,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0297,Năng lượng 297,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0298,Ăn uống 298,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0299,Thích nghi 299,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0300,Động lực 300,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0301,Trầm cảm 301,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0302,Lo âu 302,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0303,Căng thẳng 303,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0304,Giấc ngủ 304,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0305,Lòng tự trọng 305,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0306,Cảm xúc 306,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0307,Quan hệ xã hội 307,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0308,Tập trung 308,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0309,Năng lượng 309,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0310,Ăn uống 310,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0311,Thích nghi 311,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0312,Động lực 312,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0313,Trầm cảm 313,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0314,Lo âu 314,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0315,Căng thẳng 315,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0316,Giấc ngủ 316,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0317,Lòng tự trọng 317,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0318,Cảm xúc 318,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0319,Quan hệ xã hội 319,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0320,Tập trung 320,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0321,Năng lượng 321,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0322,Ăn uống 322,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0323,Thích nghi 323,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0324,Động lực 324,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0325,Trầm cảm 325,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0326,Lo âu 326,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0327,Căng thẳng 327,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0328,Giấc ngủ 328,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0329,Lòng tự trọng 329,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0330,Cảm xúc 330,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0331,Quan hệ xã hội 331,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0332,Tập trung 332,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0333,Năng lượng 333,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0334,Ăn uống 334,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0335,Thích nghi 335,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0336,Động lực 336,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0337,Trầm cảm 337,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0338,Lo âu 338,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0339,Căng thẳng 339,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0340,Giấc ngủ 340,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0341,Lòng tự trọng 341,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0342,Cảm xúc 342,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0343,Quan hệ xã hội 343,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0344,Tập trung 344,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0345,Năng lượng 345,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0346,Ăn uống 346,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0347,Thích nghi 347,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0348,Động lực 348,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0349,Trầm cảm 349,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0350,Lo âu 350,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0351,Căng thẳng 351,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0352,Giấc ngủ 352,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0353,Lòng tự trọng 353,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0354,Cảm xúc 354,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0355,Quan hệ xã hội 355,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0356,Tập trung 356,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0357,Năng lượng 357,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0358,Ăn uống 358,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0359,Thích nghi 359,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0360,Động lực 360,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0361,Trầm cảm 361,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0362,Lo âu 362,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0363,Căng thẳng 363,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0364,Giấc ngủ 364,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0365,Lòng tự trọng 365,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0366,Cảm xúc 366,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0367,Quan hệ xã hội 367,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0368,Tập trung 368,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0369,Năng lượng 369,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0370,Ăn uống 370,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0371,Thích nghi 371,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0372,Động lực 372,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0373,Trầm cảm 373,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0374,Lo âu 374,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0375,Căng thẳng 375,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0376,Giấc ngủ 376,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0377,Lòng tự trọng 377,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0378,Cảm xúc 378,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0379,Quan hệ xã hội 379,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0380,Tập trung 380,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0381,Năng lượng 381,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0382,Ăn uống 382,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0383,Thích nghi 383,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0384,Động lực 384,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0385,Trầm cảm 385,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0386,Lo âu 386,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0387,Căng thẳng 387,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0388,Giấc ngủ 388,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0389,Lòng tự trọng 389,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0390,Cảm xúc 390,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0391,Quan hệ xã hội 391,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0392,Tập trung 392,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0393,Năng lượng 393,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0394,Ăn uống 394,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0395,Thích nghi 395,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0396,Động lực 396,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0397,Trầm cảm 397,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0398,Lo âu 398,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0399,Căng thẳng 399,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0400,Giấc ngủ 400,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0401,Lòng tự trọng 401,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0402,Cảm xúc 402,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0403,Quan hệ xã hội 403,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0404,Tập trung 404,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0405,Năng lượng 405,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0406,Ăn uống 406,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0407,Thích nghi 407,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0408,Động lực 408,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0409,Trầm cảm 409,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0410,Lo âu 410,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0411,Căng thẳng 411,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0412,Giấc ngủ 412,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0413,Lòng tự trọng 413,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0414,Cảm xúc 414,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0415,Quan hệ xã hội 415,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0416,Tập trung 416,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0417,Năng lượng 417,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0418,Ăn uống 418,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0419,Thích nghi 419,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0420,Động lực 420,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0421,Trầm cảm 421,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0422,Lo âu 422,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0423,Căng thẳng 423,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0424,Giấc ngủ 424,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0425,Lòng tự trọng 425,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0426,Cảm xúc 426,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0427,Quan hệ xã hội 427,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0428,Tập trung 428,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0429,Năng lượng 429,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0430,Ăn uống 430,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0431,Thích nghi 431,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0432,Động lực 432,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0433,Trầm cảm 433,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0434,Lo âu 434,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0435,Căng thẳng 435,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0436,Giấc ngủ 436,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0437,Lòng tự trọng 437,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0438,Cảm xúc 438,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0439,Quan hệ xã hội 439,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0440,Tập trung 440,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0441,Năng lượng 441,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0442,Ăn uống 442,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0443,Thích nghi 443,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0444,Động lực 444,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0445,Trầm cảm 445,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0446,Lo âu 446,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0447,Căng thẳng 447,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0448,Giấc ngủ 448,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0449,Lòng tự trọng 449,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0450,Cảm xúc 450,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0451,Quan hệ xã hội 451,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0452,Tập trung 452,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0453,Năng lượng 453,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0454,Ăn uống 454,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0455,Thích nghi 455,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0456,Động lực 456,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0457,Trầm cảm 457,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0458,Lo âu 458,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0459,Căng thẳng 459,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0460,Giấc ngủ 460,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0461,Lòng tự trọng 461,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0462,Cảm xúc 462,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0463,Quan hệ xã hội 463,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0464,Tập trung 464,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0465,Năng lượng 465,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0466,Ăn uống 466,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0467,Thích nghi 467,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0468,Động lực 468,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0469,Trầm cảm 469,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0470,Lo âu 470,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0471,Căng thẳng 471,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0472,Giấc ngủ 472,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0473,Lòng tự trọng 473,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0474,Cảm xúc 474,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0475,Quan hệ xã hội 475,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0476,Tập trung 476,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0477,Năng lượng 477,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0478,Ăn uống 478,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0479,Thích nghi 479,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0480,Động lực 480,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0481,Trầm cảm 481,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0482,Lo âu 482,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0483,Căng thẳng 483,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0484,Giấc ngủ 484,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0485,Lòng tự trọng 485,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0486,Cảm xúc 486,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0487,Quan hệ xã hội 487,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0488,Tập trung 488,Khía cạnh đo lường mức độ tập trung.
+SEED_DIM_0489,Năng lượng 489,Khía cạnh đo lường mức độ năng lượng.
+SEED_DIM_0490,Ăn uống 490,Khía cạnh đo lường mức độ ăn uống.
+SEED_DIM_0491,Thích nghi 491,Khía cạnh đo lường mức độ thích nghi.
+SEED_DIM_0492,Động lực 492,Khía cạnh đo lường mức độ động lực.
+SEED_DIM_0493,Trầm cảm 493,Khía cạnh đo lường mức độ trầm cảm.
+SEED_DIM_0494,Lo âu 494,Khía cạnh đo lường mức độ lo âu.
+SEED_DIM_0495,Căng thẳng 495,Khía cạnh đo lường mức độ căng thẳng.
+SEED_DIM_0496,Giấc ngủ 496,Khía cạnh đo lường mức độ giấc ngủ.
+SEED_DIM_0497,Lòng tự trọng 497,Khía cạnh đo lường mức độ lòng tự trọng.
+SEED_DIM_0498,Cảm xúc 498,Khía cạnh đo lường mức độ cảm xúc.
+SEED_DIM_0499,Quan hệ xã hội 499,Khía cạnh đo lường mức độ quan hệ xã hội.
+SEED_DIM_0500,Tập trung 500,Khía cạnh đo lường mức độ tập trung.

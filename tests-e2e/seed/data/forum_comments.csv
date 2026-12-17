@@ -1,0 +1,501 @@
+comment_key,post_key,author_email,content
+SEED-CMT-0001,SEED-POST-0206,seed.patient0008@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0001)
+SEED-CMT-0002,SEED-POST-0244,seed.expert0037@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0002)"
+SEED-CMT-0003,SEED-POST-0208,seed.patient0016@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0003)
+SEED-CMT-0004,SEED-POST-0237,seed.patient0005@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0004)
+SEED-CMT-0005,SEED-POST-0324,seed.patient0027@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0005)"
+SEED-CMT-0006,SEED-POST-0433,seed.expert0028@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0006)"
+SEED-CMT-0007,SEED-POST-0490,seed.patient0009@mindcare.test,Bài viết rất hữu ích! (#0007)
+SEED-CMT-0008,SEED-POST-0174,seed.expert0033@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0008)
+SEED-CMT-0009,SEED-POST-0208,seed.expert0038@mindcare.test,Bài viết rất hữu ích! (#0009)
+SEED-CMT-0010,SEED-POST-0116,seed.patient0032@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0010)
+SEED-CMT-0011,SEED-POST-0459,seed.patient0030@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0011)
+SEED-CMT-0012,SEED-POST-0375,seed.expert0007@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0012)"
+SEED-CMT-0013,SEED-POST-0387,seed.expert0006@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0013)
+SEED-CMT-0014,SEED-POST-0350,seed.patient0006@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0014)
+SEED-CMT-0015,SEED-POST-0393,seed.patient0028@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0015)
+SEED-CMT-0016,SEED-POST-0166,seed.patient0009@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0016)
+SEED-CMT-0017,SEED-POST-0093,seed.patient0028@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0017)
+SEED-CMT-0018,SEED-POST-0240,seed.expert0028@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0018)
+SEED-CMT-0019,SEED-POST-0217,seed.expert0022@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0019)
+SEED-CMT-0020,SEED-POST-0309,seed.expert0008@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0020)
+SEED-CMT-0021,SEED-POST-0132,seed.expert0027@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0021)
+SEED-CMT-0022,SEED-POST-0407,seed.patient0025@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0022)"
+SEED-CMT-0023,SEED-POST-0481,seed.expert0029@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0023)"
+SEED-CMT-0024,SEED-POST-0008,seed.expert0026@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0024)
+SEED-CMT-0025,SEED-POST-0103,seed.patient0021@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0025)
+SEED-CMT-0026,SEED-POST-0210,seed.patient0027@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0026)"
+SEED-CMT-0027,SEED-POST-0373,seed.patient0020@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0027)"
+SEED-CMT-0028,SEED-POST-0310,seed.patient0027@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0028)"
+SEED-CMT-0029,SEED-POST-0286,seed.expert0007@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0029)
+SEED-CMT-0030,SEED-POST-0372,seed.expert0010@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0030)"
+SEED-CMT-0031,SEED-POST-0004,seed.patient0005@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0031)
+SEED-CMT-0032,SEED-POST-0022,seed.expert0026@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0032)
+SEED-CMT-0033,SEED-POST-0018,seed.expert0003@mindcare.test,Bài viết rất hữu ích! (#0033)
+SEED-CMT-0034,SEED-POST-0209,seed.patient0015@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0034)
+SEED-CMT-0035,SEED-POST-0427,seed.patient0004@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0035)
+SEED-CMT-0036,SEED-POST-0423,seed.expert0023@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0036)"
+SEED-CMT-0037,SEED-POST-0257,seed.expert0015@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0037)
+SEED-CMT-0038,SEED-POST-0373,seed.patient0002@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0038)"
+SEED-CMT-0039,SEED-POST-0296,seed.patient0027@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0039)"
+SEED-CMT-0040,SEED-POST-0125,seed.expert0020@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0040)"
+SEED-CMT-0041,SEED-POST-0151,seed.expert0039@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0041)
+SEED-CMT-0042,SEED-POST-0155,seed.patient0005@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0042)"
+SEED-CMT-0043,SEED-POST-0443,seed.patient0017@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0043)
+SEED-CMT-0044,SEED-POST-0335,seed.expert0039@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0044)
+SEED-CMT-0045,SEED-POST-0220,seed.expert0002@mindcare.test,Bài viết rất hữu ích! (#0045)
+SEED-CMT-0046,SEED-POST-0393,seed.patient0034@mindcare.test,Bài viết rất hữu ích! (#0046)
+SEED-CMT-0047,SEED-POST-0414,seed.patient0012@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0047)
+SEED-CMT-0048,SEED-POST-0157,seed.patient0030@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0048)
+SEED-CMT-0049,SEED-POST-0106,seed.expert0026@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0049)
+SEED-CMT-0050,SEED-POST-0472,seed.patient0021@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0050)
+SEED-CMT-0051,SEED-POST-0356,seed.patient0005@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0051)
+SEED-CMT-0052,SEED-POST-0234,seed.expert0032@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0052)
+SEED-CMT-0053,SEED-POST-0208,seed.expert0017@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0053)
+SEED-CMT-0054,SEED-POST-0397,seed.expert0010@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0054)"
+SEED-CMT-0055,SEED-POST-0489,seed.patient0011@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0055)"
+SEED-CMT-0056,SEED-POST-0178,seed.patient0031@mindcare.test,Bài viết rất hữu ích! (#0056)
+SEED-CMT-0057,SEED-POST-0191,seed.patient0012@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0057)"
+SEED-CMT-0058,SEED-POST-0424,seed.patient0013@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0058)
+SEED-CMT-0059,SEED-POST-0487,seed.patient0021@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0059)
+SEED-CMT-0060,SEED-POST-0114,seed.expert0037@mindcare.test,Bài viết rất hữu ích! (#0060)
+SEED-CMT-0061,SEED-POST-0279,seed.patient0028@mindcare.test,Bài viết rất hữu ích! (#0061)
+SEED-CMT-0062,SEED-POST-0093,seed.patient0022@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0062)
+SEED-CMT-0063,SEED-POST-0434,seed.expert0004@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0063)"
+SEED-CMT-0064,SEED-POST-0177,seed.patient0021@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0064)"
+SEED-CMT-0065,SEED-POST-0250,seed.expert0020@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0065)"
+SEED-CMT-0066,SEED-POST-0187,seed.expert0007@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0066)"
+SEED-CMT-0067,SEED-POST-0388,seed.expert0028@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0067)
+SEED-CMT-0068,SEED-POST-0279,seed.patient0008@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0068)"
+SEED-CMT-0069,SEED-POST-0341,seed.patient0016@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0069)
+SEED-CMT-0070,SEED-POST-0186,seed.expert0027@mindcare.test,Bài viết rất hữu ích! (#0070)
+SEED-CMT-0071,SEED-POST-0408,seed.patient0029@mindcare.test,Bài viết rất hữu ích! (#0071)
+SEED-CMT-0072,SEED-POST-0417,seed.expert0007@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0072)
+SEED-CMT-0073,SEED-POST-0460,seed.patient0036@mindcare.test,Bài viết rất hữu ích! (#0073)
+SEED-CMT-0074,SEED-POST-0490,seed.patient0003@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0074)"
+SEED-CMT-0075,SEED-POST-0005,seed.expert0030@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0075)
+SEED-CMT-0076,SEED-POST-0188,seed.expert0027@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0076)
+SEED-CMT-0077,SEED-POST-0274,seed.expert0004@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0077)
+SEED-CMT-0078,SEED-POST-0009,seed.expert0039@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0078)
+SEED-CMT-0079,SEED-POST-0101,seed.patient0006@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0079)"
+SEED-CMT-0080,SEED-POST-0180,seed.expert0037@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0080)
+SEED-CMT-0081,SEED-POST-0034,seed.expert0021@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0081)
+SEED-CMT-0082,SEED-POST-0263,seed.expert0027@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0082)
+SEED-CMT-0083,SEED-POST-0196,seed.expert0010@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0083)
+SEED-CMT-0084,SEED-POST-0496,seed.patient0038@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0084)
+SEED-CMT-0085,SEED-POST-0481,seed.expert0002@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0085)
+SEED-CMT-0086,SEED-POST-0154,seed.patient0008@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0086)
+SEED-CMT-0087,SEED-POST-0137,seed.expert0012@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0087)"
+SEED-CMT-0088,SEED-POST-0402,seed.expert0011@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0088)
+SEED-CMT-0089,SEED-POST-0390,seed.expert0019@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0089)
+SEED-CMT-0090,SEED-POST-0388,seed.patient0007@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0090)"
+SEED-CMT-0091,SEED-POST-0134,seed.patient0030@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0091)
+SEED-CMT-0092,SEED-POST-0129,seed.expert0030@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0092)
+SEED-CMT-0093,SEED-POST-0129,seed.patient0022@mindcare.test,Bài viết rất hữu ích! (#0093)
+SEED-CMT-0094,SEED-POST-0098,seed.expert0033@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0094)
+SEED-CMT-0095,SEED-POST-0371,seed.patient0012@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0095)
+SEED-CMT-0096,SEED-POST-0325,seed.expert0038@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0096)
+SEED-CMT-0097,SEED-POST-0461,seed.expert0040@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0097)"
+SEED-CMT-0098,SEED-POST-0450,seed.expert0013@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0098)
+SEED-CMT-0099,SEED-POST-0360,seed.patient0015@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0099)"
+SEED-CMT-0100,SEED-POST-0158,seed.expert0016@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0100)
+SEED-CMT-0101,SEED-POST-0171,seed.patient0029@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0101)"
+SEED-CMT-0102,SEED-POST-0255,seed.patient0011@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0102)"
+SEED-CMT-0103,SEED-POST-0323,seed.expert0002@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0103)
+SEED-CMT-0104,SEED-POST-0437,seed.expert0004@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0104)
+SEED-CMT-0105,SEED-POST-0089,seed.expert0002@mindcare.test,Bài viết rất hữu ích! (#0105)
+SEED-CMT-0106,SEED-POST-0270,seed.expert0036@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0106)
+SEED-CMT-0107,SEED-POST-0426,seed.expert0015@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0107)
+SEED-CMT-0108,SEED-POST-0405,seed.expert0037@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0108)
+SEED-CMT-0109,SEED-POST-0161,seed.expert0030@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0109)"
+SEED-CMT-0110,SEED-POST-0423,seed.patient0016@mindcare.test,Bài viết rất hữu ích! (#0110)
+SEED-CMT-0111,SEED-POST-0110,seed.patient0008@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0111)
+SEED-CMT-0112,SEED-POST-0485,seed.patient0005@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0112)
+SEED-CMT-0113,SEED-POST-0180,seed.patient0010@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0113)
+SEED-CMT-0114,SEED-POST-0280,seed.expert0034@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0114)
+SEED-CMT-0115,SEED-POST-0083,seed.patient0006@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0115)"
+SEED-CMT-0116,SEED-POST-0002,seed.expert0015@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0116)
+SEED-CMT-0117,SEED-POST-0326,seed.patient0008@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0117)
+SEED-CMT-0118,SEED-POST-0171,seed.patient0003@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0118)
+SEED-CMT-0119,SEED-POST-0047,seed.expert0035@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0119)
+SEED-CMT-0120,SEED-POST-0138,seed.patient0024@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0120)
+SEED-CMT-0121,SEED-POST-0175,seed.patient0001@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0121)
+SEED-CMT-0122,SEED-POST-0276,seed.patient0016@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0122)
+SEED-CMT-0123,SEED-POST-0444,seed.patient0003@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0123)
+SEED-CMT-0124,SEED-POST-0198,seed.expert0027@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0124)
+SEED-CMT-0125,SEED-POST-0391,seed.patient0023@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0125)
+SEED-CMT-0126,SEED-POST-0072,seed.patient0017@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0126)
+SEED-CMT-0127,SEED-POST-0310,seed.expert0002@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0127)
+SEED-CMT-0128,SEED-POST-0018,seed.patient0011@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0128)"
+SEED-CMT-0129,SEED-POST-0348,seed.expert0006@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0129)
+SEED-CMT-0130,SEED-POST-0262,seed.patient0037@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0130)
+SEED-CMT-0131,SEED-POST-0058,seed.expert0005@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0131)
+SEED-CMT-0132,SEED-POST-0415,seed.patient0005@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0132)"
+SEED-CMT-0133,SEED-POST-0208,seed.patient0011@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0133)
+SEED-CMT-0134,SEED-POST-0059,seed.expert0033@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0134)
+SEED-CMT-0135,SEED-POST-0499,seed.patient0019@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0135)
+SEED-CMT-0136,SEED-POST-0369,seed.expert0027@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0136)"
+SEED-CMT-0137,SEED-POST-0401,seed.expert0006@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0137)
+SEED-CMT-0138,SEED-POST-0093,seed.expert0027@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0138)
+SEED-CMT-0139,SEED-POST-0457,seed.patient0015@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0139)
+SEED-CMT-0140,SEED-POST-0295,seed.expert0032@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0140)"
+SEED-CMT-0141,SEED-POST-0474,seed.patient0022@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0141)
+SEED-CMT-0142,SEED-POST-0321,seed.expert0036@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0142)
+SEED-CMT-0143,SEED-POST-0075,seed.patient0003@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0143)
+SEED-CMT-0144,SEED-POST-0207,seed.expert0027@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0144)"
+SEED-CMT-0145,SEED-POST-0497,seed.patient0037@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0145)
+SEED-CMT-0146,SEED-POST-0095,seed.expert0039@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0146)
+SEED-CMT-0147,SEED-POST-0415,seed.expert0021@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0147)"
+SEED-CMT-0148,SEED-POST-0237,seed.patient0038@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0148)
+SEED-CMT-0149,SEED-POST-0169,seed.expert0025@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0149)
+SEED-CMT-0150,SEED-POST-0366,seed.expert0023@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0150)
+SEED-CMT-0151,SEED-POST-0383,seed.patient0018@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0151)
+SEED-CMT-0152,SEED-POST-0301,seed.expert0031@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0152)
+SEED-CMT-0153,SEED-POST-0272,seed.patient0031@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0153)
+SEED-CMT-0154,SEED-POST-0053,seed.expert0026@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0154)
+SEED-CMT-0155,SEED-POST-0324,seed.patient0001@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0155)"
+SEED-CMT-0156,SEED-POST-0416,seed.patient0035@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0156)
+SEED-CMT-0157,SEED-POST-0437,seed.patient0023@mindcare.test,Bài viết rất hữu ích! (#0157)
+SEED-CMT-0158,SEED-POST-0396,seed.expert0026@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0158)
+SEED-CMT-0159,SEED-POST-0456,seed.expert0001@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0159)
+SEED-CMT-0160,SEED-POST-0226,seed.patient0012@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0160)"
+SEED-CMT-0161,SEED-POST-0200,seed.expert0035@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0161)"
+SEED-CMT-0162,SEED-POST-0327,seed.patient0030@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0162)
+SEED-CMT-0163,SEED-POST-0139,seed.expert0016@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0163)"
+SEED-CMT-0164,SEED-POST-0152,seed.patient0023@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0164)
+SEED-CMT-0165,SEED-POST-0430,seed.expert0031@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0165)
+SEED-CMT-0166,SEED-POST-0289,seed.patient0036@mindcare.test,Bài viết rất hữu ích! (#0166)
+SEED-CMT-0167,SEED-POST-0185,seed.expert0039@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0167)
+SEED-CMT-0168,SEED-POST-0089,seed.expert0034@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0168)"
+SEED-CMT-0169,SEED-POST-0402,seed.patient0016@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0169)"
+SEED-CMT-0170,SEED-POST-0447,seed.expert0035@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0170)
+SEED-CMT-0171,SEED-POST-0157,seed.patient0031@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0171)
+SEED-CMT-0172,SEED-POST-0317,seed.patient0012@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0172)
+SEED-CMT-0173,SEED-POST-0487,seed.expert0031@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0173)
+SEED-CMT-0174,SEED-POST-0377,seed.expert0009@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0174)"
+SEED-CMT-0175,SEED-POST-0403,seed.expert0035@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0175)
+SEED-CMT-0176,SEED-POST-0260,seed.expert0020@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0176)
+SEED-CMT-0177,SEED-POST-0298,seed.patient0020@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0177)
+SEED-CMT-0178,SEED-POST-0393,seed.patient0018@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0178)
+SEED-CMT-0179,SEED-POST-0336,seed.patient0029@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0179)
+SEED-CMT-0180,SEED-POST-0007,seed.expert0029@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0180)
+SEED-CMT-0181,SEED-POST-0183,seed.expert0014@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0181)
+SEED-CMT-0182,SEED-POST-0174,seed.patient0032@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0182)"
+SEED-CMT-0183,SEED-POST-0128,seed.patient0015@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0183)
+SEED-CMT-0184,SEED-POST-0166,seed.patient0021@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0184)"
+SEED-CMT-0185,SEED-POST-0256,seed.expert0010@mindcare.test,Bài viết rất hữu ích! (#0185)
+SEED-CMT-0186,SEED-POST-0043,seed.patient0016@mindcare.test,Bài viết rất hữu ích! (#0186)
+SEED-CMT-0187,SEED-POST-0281,seed.expert0040@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0187)
+SEED-CMT-0188,SEED-POST-0382,seed.expert0030@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0188)
+SEED-CMT-0189,SEED-POST-0017,seed.expert0021@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0189)"
+SEED-CMT-0190,SEED-POST-0258,seed.expert0001@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0190)
+SEED-CMT-0191,SEED-POST-0487,seed.expert0014@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0191)
+SEED-CMT-0192,SEED-POST-0022,seed.expert0038@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0192)
+SEED-CMT-0193,SEED-POST-0366,seed.expert0025@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0193)
+SEED-CMT-0194,SEED-POST-0463,seed.expert0013@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0194)"
+SEED-CMT-0195,SEED-POST-0490,seed.patient0014@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0195)
+SEED-CMT-0196,SEED-POST-0303,seed.patient0022@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0196)"
+SEED-CMT-0197,SEED-POST-0373,seed.patient0035@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0197)"
+SEED-CMT-0198,SEED-POST-0366,seed.patient0005@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0198)"
+SEED-CMT-0199,SEED-POST-0104,seed.patient0031@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0199)"
+SEED-CMT-0200,SEED-POST-0235,seed.patient0034@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0200)"
+SEED-CMT-0201,SEED-POST-0026,seed.patient0020@mindcare.test,Bài viết rất hữu ích! (#0201)
+SEED-CMT-0202,SEED-POST-0067,seed.expert0033@mindcare.test,Bài viết rất hữu ích! (#0202)
+SEED-CMT-0203,SEED-POST-0415,seed.expert0032@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0203)
+SEED-CMT-0204,SEED-POST-0489,seed.patient0014@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0204)
+SEED-CMT-0205,SEED-POST-0357,seed.expert0036@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0205)
+SEED-CMT-0206,SEED-POST-0354,seed.patient0009@mindcare.test,Bài viết rất hữu ích! (#0206)
+SEED-CMT-0207,SEED-POST-0053,seed.patient0001@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0207)
+SEED-CMT-0208,SEED-POST-0476,seed.expert0003@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0208)
+SEED-CMT-0209,SEED-POST-0158,seed.patient0031@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0209)
+SEED-CMT-0210,SEED-POST-0220,seed.patient0016@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0210)"
+SEED-CMT-0211,SEED-POST-0193,seed.expert0009@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0211)"
+SEED-CMT-0212,SEED-POST-0149,seed.patient0037@mindcare.test,Bài viết rất hữu ích! (#0212)
+SEED-CMT-0213,SEED-POST-0413,seed.patient0014@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0213)"
+SEED-CMT-0214,SEED-POST-0227,seed.expert0002@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0214)
+SEED-CMT-0215,SEED-POST-0367,seed.expert0035@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0215)
+SEED-CMT-0216,SEED-POST-0492,seed.expert0039@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0216)"
+SEED-CMT-0217,SEED-POST-0367,seed.expert0038@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0217)"
+SEED-CMT-0218,SEED-POST-0257,seed.patient0004@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0218)"
+SEED-CMT-0219,SEED-POST-0233,seed.patient0039@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0219)"
+SEED-CMT-0220,SEED-POST-0491,seed.patient0021@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0220)"
+SEED-CMT-0221,SEED-POST-0094,seed.expert0025@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0221)
+SEED-CMT-0222,SEED-POST-0397,seed.expert0032@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0222)
+SEED-CMT-0223,SEED-POST-0123,seed.expert0034@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0223)"
+SEED-CMT-0224,SEED-POST-0370,seed.expert0027@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0224)
+SEED-CMT-0225,SEED-POST-0102,seed.patient0021@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0225)
+SEED-CMT-0226,SEED-POST-0207,seed.expert0009@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0226)"
+SEED-CMT-0227,SEED-POST-0255,seed.patient0006@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0227)"
+SEED-CMT-0228,SEED-POST-0399,seed.patient0017@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0228)
+SEED-CMT-0229,SEED-POST-0401,seed.patient0025@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0229)
+SEED-CMT-0230,SEED-POST-0409,seed.patient0024@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0230)
+SEED-CMT-0231,SEED-POST-0469,seed.patient0033@mindcare.test,Bài viết rất hữu ích! (#0231)
+SEED-CMT-0232,SEED-POST-0111,seed.patient0039@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0232)
+SEED-CMT-0233,SEED-POST-0141,seed.expert0014@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0233)"
+SEED-CMT-0234,SEED-POST-0169,seed.expert0009@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0234)"
+SEED-CMT-0235,SEED-POST-0144,seed.expert0014@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0235)
+SEED-CMT-0236,SEED-POST-0053,seed.expert0005@mindcare.test,Bài viết rất hữu ích! (#0236)
+SEED-CMT-0237,SEED-POST-0255,seed.expert0007@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0237)
+SEED-CMT-0238,SEED-POST-0355,seed.patient0028@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0238)"
+SEED-CMT-0239,SEED-POST-0215,seed.patient0035@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0239)"
+SEED-CMT-0240,SEED-POST-0200,seed.patient0011@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0240)"
+SEED-CMT-0241,SEED-POST-0401,seed.expert0005@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0241)
+SEED-CMT-0242,SEED-POST-0123,seed.expert0015@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0242)
+SEED-CMT-0243,SEED-POST-0199,seed.expert0019@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0243)
+SEED-CMT-0244,SEED-POST-0034,seed.expert0018@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0244)
+SEED-CMT-0245,SEED-POST-0269,seed.expert0019@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0245)
+SEED-CMT-0246,SEED-POST-0491,seed.expert0037@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0246)"
+SEED-CMT-0247,SEED-POST-0211,seed.patient0036@mindcare.test,Bài viết rất hữu ích! (#0247)
+SEED-CMT-0248,SEED-POST-0021,seed.patient0030@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0248)
+SEED-CMT-0249,SEED-POST-0222,seed.expert0008@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0249)
+SEED-CMT-0250,SEED-POST-0035,seed.expert0022@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0250)
+SEED-CMT-0251,SEED-POST-0395,seed.patient0002@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0251)"
+SEED-CMT-0252,SEED-POST-0274,seed.expert0012@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0252)
+SEED-CMT-0253,SEED-POST-0192,seed.patient0017@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0253)"
+SEED-CMT-0254,SEED-POST-0482,seed.patient0035@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0254)"
+SEED-CMT-0255,SEED-POST-0436,seed.expert0017@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0255)
+SEED-CMT-0256,SEED-POST-0042,seed.patient0021@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0256)
+SEED-CMT-0257,SEED-POST-0022,seed.patient0002@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0257)"
+SEED-CMT-0258,SEED-POST-0020,seed.expert0037@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0258)
+SEED-CMT-0259,SEED-POST-0352,seed.expert0015@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0259)
+SEED-CMT-0260,SEED-POST-0366,seed.patient0004@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0260)
+SEED-CMT-0261,SEED-POST-0348,seed.patient0031@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0261)"
+SEED-CMT-0262,SEED-POST-0079,seed.patient0024@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0262)"
+SEED-CMT-0263,SEED-POST-0207,seed.patient0036@mindcare.test,Bài viết rất hữu ích! (#0263)
+SEED-CMT-0264,SEED-POST-0103,seed.expert0003@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0264)
+SEED-CMT-0265,SEED-POST-0112,seed.expert0028@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0265)"
+SEED-CMT-0266,SEED-POST-0287,seed.patient0026@mindcare.test,Bài viết rất hữu ích! (#0266)
+SEED-CMT-0267,SEED-POST-0311,seed.expert0027@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0267)"
+SEED-CMT-0268,SEED-POST-0113,seed.expert0017@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0268)
+SEED-CMT-0269,SEED-POST-0068,seed.patient0033@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0269)
+SEED-CMT-0270,SEED-POST-0383,seed.expert0010@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0270)
+SEED-CMT-0271,SEED-POST-0029,seed.expert0015@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0271)
+SEED-CMT-0272,SEED-POST-0022,seed.expert0026@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0272)"
+SEED-CMT-0273,SEED-POST-0272,seed.expert0027@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0273)
+SEED-CMT-0274,SEED-POST-0478,seed.expert0034@mindcare.test,Bài viết rất hữu ích! (#0274)
+SEED-CMT-0275,SEED-POST-0468,seed.patient0014@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0275)
+SEED-CMT-0276,SEED-POST-0210,seed.expert0025@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0276)"
+SEED-CMT-0277,SEED-POST-0419,seed.patient0004@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0277)"
+SEED-CMT-0278,SEED-POST-0210,seed.patient0031@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0278)"
+SEED-CMT-0279,SEED-POST-0246,seed.expert0020@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0279)"
+SEED-CMT-0280,SEED-POST-0065,seed.patient0012@mindcare.test,Bài viết rất hữu ích! (#0280)
+SEED-CMT-0281,SEED-POST-0088,seed.patient0027@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0281)"
+SEED-CMT-0282,SEED-POST-0242,seed.expert0033@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0282)
+SEED-CMT-0283,SEED-POST-0195,seed.expert0021@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0283)"
+SEED-CMT-0284,SEED-POST-0298,seed.expert0003@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0284)
+SEED-CMT-0285,SEED-POST-0236,seed.patient0001@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0285)
+SEED-CMT-0286,SEED-POST-0044,seed.expert0031@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0286)
+SEED-CMT-0287,SEED-POST-0131,seed.patient0026@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0287)
+SEED-CMT-0288,SEED-POST-0322,seed.patient0015@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0288)"
+SEED-CMT-0289,SEED-POST-0105,seed.patient0024@mindcare.test,Bài viết rất hữu ích! (#0289)
+SEED-CMT-0290,SEED-POST-0490,seed.patient0010@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0290)
+SEED-CMT-0291,SEED-POST-0495,seed.patient0039@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0291)"
+SEED-CMT-0292,SEED-POST-0106,seed.expert0012@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0292)
+SEED-CMT-0293,SEED-POST-0239,seed.patient0026@mindcare.test,Bài viết rất hữu ích! (#0293)
+SEED-CMT-0294,SEED-POST-0340,seed.patient0023@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0294)
+SEED-CMT-0295,SEED-POST-0492,seed.expert0037@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0295)"
+SEED-CMT-0296,SEED-POST-0315,seed.expert0019@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0296)
+SEED-CMT-0297,SEED-POST-0443,seed.patient0028@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0297)
+SEED-CMT-0298,SEED-POST-0437,seed.patient0035@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0298)
+SEED-CMT-0299,SEED-POST-0368,seed.expert0035@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0299)
+SEED-CMT-0300,SEED-POST-0033,seed.patient0022@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0300)"
+SEED-CMT-0301,SEED-POST-0318,seed.patient0024@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0301)"
+SEED-CMT-0302,SEED-POST-0315,seed.expert0014@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0302)
+SEED-CMT-0303,SEED-POST-0451,seed.expert0040@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0303)
+SEED-CMT-0304,SEED-POST-0482,seed.patient0027@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0304)
+SEED-CMT-0305,SEED-POST-0270,seed.expert0006@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0305)
+SEED-CMT-0306,SEED-POST-0483,seed.patient0011@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0306)
+SEED-CMT-0307,SEED-POST-0265,seed.patient0030@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0307)
+SEED-CMT-0308,SEED-POST-0369,seed.patient0031@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0308)"
+SEED-CMT-0309,SEED-POST-0371,seed.expert0001@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0309)
+SEED-CMT-0310,SEED-POST-0179,seed.expert0036@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0310)"
+SEED-CMT-0311,SEED-POST-0059,seed.expert0030@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0311)"
+SEED-CMT-0312,SEED-POST-0179,seed.expert0021@mindcare.test,Bài viết rất hữu ích! (#0312)
+SEED-CMT-0313,SEED-POST-0410,seed.expert0023@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0313)
+SEED-CMT-0314,SEED-POST-0148,seed.patient0022@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0314)
+SEED-CMT-0315,SEED-POST-0265,seed.expert0017@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0315)
+SEED-CMT-0316,SEED-POST-0415,seed.expert0024@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0316)
+SEED-CMT-0317,SEED-POST-0002,seed.patient0015@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0317)
+SEED-CMT-0318,SEED-POST-0326,seed.expert0007@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0318)
+SEED-CMT-0319,SEED-POST-0217,seed.expert0014@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0319)"
+SEED-CMT-0320,SEED-POST-0344,seed.patient0023@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0320)
+SEED-CMT-0321,SEED-POST-0085,seed.expert0036@mindcare.test,Bài viết rất hữu ích! (#0321)
+SEED-CMT-0322,SEED-POST-0324,seed.patient0003@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0322)"
+SEED-CMT-0323,SEED-POST-0312,seed.expert0006@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0323)"
+SEED-CMT-0324,SEED-POST-0240,seed.expert0032@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0324)
+SEED-CMT-0325,SEED-POST-0492,seed.patient0005@mindcare.test,Bài viết rất hữu ích! (#0325)
+SEED-CMT-0326,SEED-POST-0436,seed.patient0002@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0326)
+SEED-CMT-0327,SEED-POST-0474,seed.expert0001@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0327)"
+SEED-CMT-0328,SEED-POST-0206,seed.patient0027@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0328)
+SEED-CMT-0329,SEED-POST-0165,seed.expert0027@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0329)
+SEED-CMT-0330,SEED-POST-0115,seed.expert0024@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0330)"
+SEED-CMT-0331,SEED-POST-0019,seed.expert0001@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0331)
+SEED-CMT-0332,SEED-POST-0212,seed.expert0005@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0332)"
+SEED-CMT-0333,SEED-POST-0109,seed.expert0006@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0333)"
+SEED-CMT-0334,SEED-POST-0455,seed.expert0001@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0334)
+SEED-CMT-0335,SEED-POST-0238,seed.patient0040@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0335)"
+SEED-CMT-0336,SEED-POST-0312,seed.patient0005@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0336)
+SEED-CMT-0337,SEED-POST-0421,seed.patient0033@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0337)"
+SEED-CMT-0338,SEED-POST-0257,seed.patient0013@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0338)
+SEED-CMT-0339,SEED-POST-0254,seed.expert0026@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0339)"
+SEED-CMT-0340,SEED-POST-0399,seed.expert0017@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0340)
+SEED-CMT-0341,SEED-POST-0260,seed.patient0012@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0341)
+SEED-CMT-0342,SEED-POST-0386,seed.patient0039@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0342)"
+SEED-CMT-0343,SEED-POST-0066,seed.patient0036@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0343)"
+SEED-CMT-0344,SEED-POST-0455,seed.patient0039@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0344)"
+SEED-CMT-0345,SEED-POST-0253,seed.expert0001@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0345)"
+SEED-CMT-0346,SEED-POST-0038,seed.patient0021@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0346)"
+SEED-CMT-0347,SEED-POST-0120,seed.patient0021@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0347)
+SEED-CMT-0348,SEED-POST-0079,seed.expert0027@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0348)
+SEED-CMT-0349,SEED-POST-0028,seed.patient0017@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0349)
+SEED-CMT-0350,SEED-POST-0140,seed.patient0025@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0350)"
+SEED-CMT-0351,SEED-POST-0067,seed.patient0007@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0351)"
+SEED-CMT-0352,SEED-POST-0415,seed.patient0012@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0352)
+SEED-CMT-0353,SEED-POST-0479,seed.expert0008@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0353)
+SEED-CMT-0354,SEED-POST-0157,seed.patient0004@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0354)
+SEED-CMT-0355,SEED-POST-0188,seed.expert0032@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0355)
+SEED-CMT-0356,SEED-POST-0101,seed.patient0031@mindcare.test,Bài viết rất hữu ích! (#0356)
+SEED-CMT-0357,SEED-POST-0307,seed.expert0031@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0357)
+SEED-CMT-0358,SEED-POST-0008,seed.patient0037@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0358)
+SEED-CMT-0359,SEED-POST-0179,seed.patient0012@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0359)
+SEED-CMT-0360,SEED-POST-0272,seed.expert0010@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0360)
+SEED-CMT-0361,SEED-POST-0467,seed.patient0003@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0361)"
+SEED-CMT-0362,SEED-POST-0309,seed.patient0021@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0362)"
+SEED-CMT-0363,SEED-POST-0002,seed.patient0021@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0363)
+SEED-CMT-0364,SEED-POST-0209,seed.patient0008@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0364)
+SEED-CMT-0365,SEED-POST-0128,seed.patient0017@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0365)
+SEED-CMT-0366,SEED-POST-0225,seed.patient0034@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0366)
+SEED-CMT-0367,SEED-POST-0277,seed.patient0016@mindcare.test,Bài viết rất hữu ích! (#0367)
+SEED-CMT-0368,SEED-POST-0267,seed.patient0001@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0368)
+SEED-CMT-0369,SEED-POST-0061,seed.expert0037@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0369)
+SEED-CMT-0370,SEED-POST-0425,seed.expert0019@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0370)"
+SEED-CMT-0371,SEED-POST-0468,seed.expert0018@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0371)"
+SEED-CMT-0372,SEED-POST-0363,seed.expert0002@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0372)
+SEED-CMT-0373,SEED-POST-0207,seed.expert0019@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0373)"
+SEED-CMT-0374,SEED-POST-0484,seed.expert0017@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0374)
+SEED-CMT-0375,SEED-POST-0220,seed.expert0003@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0375)
+SEED-CMT-0376,SEED-POST-0177,seed.expert0016@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0376)
+SEED-CMT-0377,SEED-POST-0369,seed.patient0013@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0377)
+SEED-CMT-0378,SEED-POST-0364,seed.patient0014@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0378)
+SEED-CMT-0379,SEED-POST-0040,seed.expert0035@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0379)
+SEED-CMT-0380,SEED-POST-0438,seed.patient0034@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0380)"
+SEED-CMT-0381,SEED-POST-0068,seed.patient0033@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0381)"
+SEED-CMT-0382,SEED-POST-0096,seed.patient0021@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0382)"
+SEED-CMT-0383,SEED-POST-0122,seed.expert0028@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0383)
+SEED-CMT-0384,SEED-POST-0087,seed.patient0001@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0384)
+SEED-CMT-0385,SEED-POST-0021,seed.patient0037@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0385)"
+SEED-CMT-0386,SEED-POST-0338,seed.patient0028@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0386)
+SEED-CMT-0387,SEED-POST-0211,seed.expert0002@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0387)"
+SEED-CMT-0388,SEED-POST-0274,seed.expert0023@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0388)
+SEED-CMT-0389,SEED-POST-0308,seed.patient0022@mindcare.test,Bài viết rất hữu ích! (#0389)
+SEED-CMT-0390,SEED-POST-0319,seed.expert0022@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0390)"
+SEED-CMT-0391,SEED-POST-0342,seed.expert0030@mindcare.test,Bài viết rất hữu ích! (#0391)
+SEED-CMT-0392,SEED-POST-0039,seed.expert0006@mindcare.test,Bài viết rất hữu ích! (#0392)
+SEED-CMT-0393,SEED-POST-0049,seed.expert0012@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0393)"
+SEED-CMT-0394,SEED-POST-0228,seed.patient0022@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0394)"
+SEED-CMT-0395,SEED-POST-0005,seed.expert0024@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0395)
+SEED-CMT-0396,SEED-POST-0102,seed.patient0039@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0396)
+SEED-CMT-0397,SEED-POST-0491,seed.expert0036@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0397)"
+SEED-CMT-0398,SEED-POST-0178,seed.expert0031@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0398)
+SEED-CMT-0399,SEED-POST-0276,seed.expert0002@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0399)
+SEED-CMT-0400,SEED-POST-0219,seed.expert0022@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0400)
+SEED-CMT-0401,SEED-POST-0218,seed.expert0006@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0401)
+SEED-CMT-0402,SEED-POST-0314,seed.expert0017@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0402)
+SEED-CMT-0403,SEED-POST-0017,seed.expert0035@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0403)"
+SEED-CMT-0404,SEED-POST-0249,seed.expert0025@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0404)
+SEED-CMT-0405,SEED-POST-0177,seed.expert0020@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0405)
+SEED-CMT-0406,SEED-POST-0013,seed.patient0017@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0406)
+SEED-CMT-0407,SEED-POST-0101,seed.patient0033@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0407)"
+SEED-CMT-0408,SEED-POST-0487,seed.expert0005@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0408)"
+SEED-CMT-0409,SEED-POST-0421,seed.patient0007@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0409)"
+SEED-CMT-0410,SEED-POST-0004,seed.patient0010@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0410)"
+SEED-CMT-0411,SEED-POST-0419,seed.patient0026@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0411)"
+SEED-CMT-0412,SEED-POST-0360,seed.patient0020@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0412)
+SEED-CMT-0413,SEED-POST-0026,seed.expert0032@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0413)
+SEED-CMT-0414,SEED-POST-0270,seed.expert0026@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0414)"
+SEED-CMT-0415,SEED-POST-0166,seed.expert0008@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0415)
+SEED-CMT-0416,SEED-POST-0010,seed.expert0013@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0416)
+SEED-CMT-0417,SEED-POST-0240,seed.expert0032@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0417)
+SEED-CMT-0418,SEED-POST-0442,seed.patient0011@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0418)
+SEED-CMT-0419,SEED-POST-0361,seed.expert0023@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0419)
+SEED-CMT-0420,SEED-POST-0492,seed.patient0027@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0420)
+SEED-CMT-0421,SEED-POST-0162,seed.patient0021@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0421)
+SEED-CMT-0422,SEED-POST-0266,seed.expert0025@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0422)"
+SEED-CMT-0423,SEED-POST-0001,seed.expert0018@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0423)
+SEED-CMT-0424,SEED-POST-0153,seed.expert0001@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0424)
+SEED-CMT-0425,SEED-POST-0226,seed.expert0016@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0425)
+SEED-CMT-0426,SEED-POST-0072,seed.expert0040@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0426)
+SEED-CMT-0427,SEED-POST-0076,seed.patient0012@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0427)
+SEED-CMT-0428,SEED-POST-0158,seed.patient0011@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0428)"
+SEED-CMT-0429,SEED-POST-0149,seed.expert0018@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0429)"
+SEED-CMT-0430,SEED-POST-0214,seed.patient0008@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0430)"
+SEED-CMT-0431,SEED-POST-0124,seed.expert0001@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0431)
+SEED-CMT-0432,SEED-POST-0215,seed.expert0026@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0432)"
+SEED-CMT-0433,SEED-POST-0015,seed.patient0023@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0433)
+SEED-CMT-0434,SEED-POST-0129,seed.expert0023@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0434)"
+SEED-CMT-0435,SEED-POST-0408,seed.expert0017@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0435)
+SEED-CMT-0436,SEED-POST-0378,seed.patient0016@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0436)"
+SEED-CMT-0437,SEED-POST-0364,seed.patient0022@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0437)
+SEED-CMT-0438,SEED-POST-0098,seed.patient0006@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0438)
+SEED-CMT-0439,SEED-POST-0121,seed.patient0029@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0439)
+SEED-CMT-0440,SEED-POST-0136,seed.patient0016@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0440)"
+SEED-CMT-0441,SEED-POST-0166,seed.expert0023@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0441)
+SEED-CMT-0442,SEED-POST-0479,seed.expert0016@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0442)
+SEED-CMT-0443,SEED-POST-0263,seed.expert0005@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0443)"
+SEED-CMT-0444,SEED-POST-0361,seed.patient0002@mindcare.test,Bài viết rất hữu ích! (#0444)
+SEED-CMT-0445,SEED-POST-0195,seed.expert0020@mindcare.test,Bài viết rất hữu ích! (#0445)
+SEED-CMT-0446,SEED-POST-0228,seed.patient0028@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0446)
+SEED-CMT-0447,SEED-POST-0166,seed.expert0038@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0447)
+SEED-CMT-0448,SEED-POST-0305,seed.expert0013@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0448)
+SEED-CMT-0449,SEED-POST-0361,seed.expert0031@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0449)"
+SEED-CMT-0450,SEED-POST-0213,seed.patient0008@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0450)"
+SEED-CMT-0451,SEED-POST-0151,seed.patient0037@mindcare.test,Bài viết rất hữu ích! (#0451)
+SEED-CMT-0452,SEED-POST-0106,seed.patient0026@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0452)
+SEED-CMT-0453,SEED-POST-0112,seed.expert0035@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0453)"
+SEED-CMT-0454,SEED-POST-0453,seed.expert0031@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0454)"
+SEED-CMT-0455,SEED-POST-0124,seed.patient0002@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0455)"
+SEED-CMT-0456,SEED-POST-0465,seed.expert0039@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0456)
+SEED-CMT-0457,SEED-POST-0159,seed.patient0012@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0457)"
+SEED-CMT-0458,SEED-POST-0031,seed.expert0034@mindcare.test,Bài viết rất hữu ích! (#0458)
+SEED-CMT-0459,SEED-POST-0223,seed.expert0001@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0459)
+SEED-CMT-0460,SEED-POST-0115,seed.expert0030@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0460)
+SEED-CMT-0461,SEED-POST-0178,seed.patient0016@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0461)"
+SEED-CMT-0462,SEED-POST-0494,seed.patient0022@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0462)"
+SEED-CMT-0463,SEED-POST-0111,seed.expert0009@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0463)"
+SEED-CMT-0464,SEED-POST-0426,seed.patient0015@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0464)"
+SEED-CMT-0465,SEED-POST-0414,seed.expert0010@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0465)
+SEED-CMT-0466,SEED-POST-0133,seed.expert0039@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0466)
+SEED-CMT-0467,SEED-POST-0098,seed.expert0023@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0467)"
+SEED-CMT-0468,SEED-POST-0286,seed.patient0009@mindcare.test,Bài viết rất hữu ích! (#0468)
+SEED-CMT-0469,SEED-POST-0010,seed.patient0025@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0469)
+SEED-CMT-0470,SEED-POST-0088,seed.expert0007@mindcare.test,Mình đã áp dụng và thấy hiệu quả. (#0470)
+SEED-CMT-0471,SEED-POST-0410,seed.expert0008@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0471)
+SEED-CMT-0472,SEED-POST-0181,seed.expert0038@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0472)
+SEED-CMT-0473,SEED-POST-0114,seed.expert0016@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0473)"
+SEED-CMT-0474,SEED-POST-0237,seed.expert0012@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0474)
+SEED-CMT-0475,SEED-POST-0417,seed.patient0001@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0475)"
+SEED-CMT-0476,SEED-POST-0227,seed.patient0017@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0476)
+SEED-CMT-0477,SEED-POST-0155,seed.patient0019@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0477)
+SEED-CMT-0478,SEED-POST-0378,seed.patient0035@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0478)
+SEED-CMT-0479,SEED-POST-0250,seed.patient0014@mindcare.test,Bài viết rất hữu ích! (#0479)
+SEED-CMT-0480,SEED-POST-0026,seed.expert0005@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0480)
+SEED-CMT-0481,SEED-POST-0183,seed.expert0027@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0481)"
+SEED-CMT-0482,SEED-POST-0327,seed.expert0015@mindcare.test,Bài viết rất hữu ích! (#0482)
+SEED-CMT-0483,SEED-POST-0062,seed.patient0030@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0483)"
+SEED-CMT-0484,SEED-POST-0210,seed.patient0024@mindcare.test,"Cảm ơn, mình sẽ thử cách này. (#0484)"
+SEED-CMT-0485,SEED-POST-0215,seed.expert0019@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0485)
+SEED-CMT-0486,SEED-POST-0263,seed.expert0028@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0486)
+SEED-CMT-0487,SEED-POST-0120,seed.expert0005@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0487)"
+SEED-CMT-0488,SEED-POST-0171,seed.patient0016@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0488)"
+SEED-CMT-0489,SEED-POST-0487,seed.patient0026@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0489)
+SEED-CMT-0490,SEED-POST-0182,seed.patient0016@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0490)
+SEED-CMT-0491,SEED-POST-0474,seed.expert0014@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0491)
+SEED-CMT-0492,SEED-POST-0039,seed.patient0024@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0492)"
+SEED-CMT-0493,SEED-POST-0278,seed.expert0026@mindcare.test,Hãy dành thời gian cho bản thân nhiều hơn. (#0493)
+SEED-CMT-0494,SEED-POST-0013,seed.patient0007@mindcare.test,Viết nhật ký cũng giúp mình rất nhiều. (#0494)
+SEED-CMT-0495,SEED-POST-0146,seed.expert0021@mindcare.test,Mình nghĩ bạn nên trao đổi với chuyên gia. (#0495)
+SEED-CMT-0496,SEED-POST-0196,seed.expert0023@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0496)
+SEED-CMT-0497,SEED-POST-0257,seed.patient0035@mindcare.test,"Đồng cảm với bạn, cố lên nhé! (#0497)"
+SEED-CMT-0498,SEED-POST-0025,seed.expert0036@mindcare.test,Bạn thử tập thở sâu 5 phút mỗi tối xem sao. (#0498)
+SEED-CMT-0499,SEED-POST-0154,seed.expert0025@mindcare.test,"Cảm ơn bạn đã chia sẻ, mình cũng từng như vậy. (#0499)"
+SEED-CMT-0500,SEED-POST-0496,seed.expert0034@mindcare.test,Có ai có thêm kinh nghiệm không ạ? (#0500)
