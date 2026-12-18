@@ -68,7 +68,7 @@ export interface ProcessWithdrawalRequest {
   adminNote?: string;
 }
 
-export type PaymentGateway = "VNPAY" | "MOMO" | "MOCK";
+export type PaymentGateway = "VNPAY" | "SEPAY" | "MOMO" | "MOCK";
 export type OrderStatus = "PENDING" | "SUCCESS" | "FAILED" | "EXPIRED";
 
 export interface CreateOrderRequest {
@@ -86,7 +86,7 @@ export type PaymentReturnBookingStatus =
   | "COMPLETED"
   | "UNKNOWN";
 
-/** Result of GET /payments/vnpay-return (payment-service). */
+/** Result of GET /payments/vnpay-return or /payments/sepay-return (payment-service). */
 export interface PaymentReturnResult {
   orderId: string;
   appointmentId?: string;
@@ -94,7 +94,7 @@ export interface PaymentReturnResult {
   /** Present only when the order belongs to an appointment. */
   bookingStatus?: PaymentReturnBookingStatus;
   amountVnd: number;
-  /** Raw vnp_ResponseCode ("00" = success, "24" = cancelled by user, ...). */
+  /** VNPay: raw vnp_ResponseCode ("00" = success, "24" = cancelled by user, ...). SePay: "00" once paid, otherwise "". */
   responseCode: string;
   gatewayTxnRef?: string;
   paidAt?: number;
@@ -107,6 +107,8 @@ export interface CreateOrderResponse {
   commissionAmount: number;
   paymentUrl: string;
   status: OrderStatus;
+  /** Gateway the server picked (VNPAY | SEPAY); both are opened by redirecting to paymentUrl. */
+  gateway?: PaymentGateway;
 }
 
 // ---------------------------------------------------------------------------

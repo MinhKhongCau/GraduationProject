@@ -102,7 +102,7 @@ export async function processWithdrawal(
   return response.data.data;
 }
 
-/** Creates a VNPay order for a booking; redirect the patient to the returned paymentUrl. */
+/** Creates a payment order (VNPay or SePay, chosen by the server); redirect the patient to the returned paymentUrl. */
 export async function createOrder(payload: CreateOrderRequest): Promise<CreateOrderResponse> {
   const response = await paymentClient.post<ServiceEnvelope<CreateOrderResponse>>(
     PAYMENT_ENDPOINTS.ORDERS,
@@ -120,6 +120,18 @@ export async function verifyVNPayReturn(rawQuery: string): Promise<PaymentReturn
   const query = rawQuery.startsWith("?") ? rawQuery.slice(1) : rawQuery;
   const response = await paymentClient.get<ServiceEnvelope<PaymentReturnResult>>(
     `${PAYMENT_ENDPOINTS.VNPAY_RETURN}?${query}`
+  );
+  return response.data.data;
+}
+
+/**
+ * Reads the status of a SePay order after SePay redirects back to the payment-result page. While
+ * the order is pending, payment-service checks SePay and settles it, so the page can poll this.
+ * order_id is put in the URL directly because the client's snake_case transform targets `params`.
+ */
+export async function getSePayReturn(orderId: string): Promise<PaymentReturnResult> {
+  const response = await paymentClient.get<ServiceEnvelope<PaymentReturnResult>>(
+    `${PAYMENT_ENDPOINTS.SEPAY_RETURN}?order_id=${encodeURIComponent(orderId)}`
   );
   return response.data.data;
 }

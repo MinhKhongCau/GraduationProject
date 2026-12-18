@@ -24,6 +24,8 @@ type CreateOrderResponse struct {
 	PaymentURL       string    `json:"payment_url"`
 	Status           string    `json:"status"`
 	ExpiresAt        int64     `json:"expires_at"`
+	// Gateway: VNPAY | SEPAY. Cả hai đều redirect trình duyệt tới payment_url.
+	Gateway string `json:"gateway,omitempty"`
 }
 
 // CreateOrder handles POST /api/v1/payments/orders.
@@ -88,6 +90,7 @@ func (h *Handler) CreateOrder(c *gin.Context) {
 		PaymentURL:       payURL,
 		Status:           order.Status.String(),
 		ExpiresAt:        order.ExpiresAt,
+		Gateway:          order.Gateway,
 	}
 
 	response.Success(c, "Payment order created successfully", res)

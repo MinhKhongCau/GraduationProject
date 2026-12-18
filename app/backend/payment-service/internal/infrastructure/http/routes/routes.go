@@ -32,6 +32,9 @@ func SetupRoutes(
 		api.GET("/orders/:id", pHandler.GetPaymentOrder)
 		api.GET("/vnpay-ipn", pHandler.HandleVNPayIPN)
 		api.GET("/vnpay-return", pHandler.HandleVNPayReturn)
+		api.GET("/sepay-checkout/:id", pHandler.HandleSePayCheckout)
+		api.POST("/sepay-ipn", pHandler.HandleSePayIPN)
+		api.GET("/sepay-return", pHandler.HandleSePayReturn)
 
 		// Quản lý giao dịch: chuyên gia xem doanh thu của mình
 		api.GET("/expert/orders", pHandler.ListExpertOrders)
