@@ -40,7 +40,7 @@ function BookingSummary({ appointmentId }: { appointmentId: string }) {
   );
 }
 
-/** Auto-creates the VNPay order on mount and redirects; offers retry/pay-later on failure. */
+/** Auto-creates the payment order on mount and redirects; offers retry/pay-later on failure. */
 export function PaymentStep({ appointmentId, onPay, isPending, isError }: PaymentStepProps) {
   useEffect(() => {
     onPay();
@@ -72,7 +72,7 @@ export function PaymentStep({ appointmentId, onPay, isPending, isError }: Paymen
           <Loader2 className="mb-4 h-12 w-12 animate-spin text-primary" />
           <h1 className="mb-2 text-2xl font-bold text-foreground">Redirecting to secure payment…</h1>
           <p className="max-w-md text-sm text-muted-foreground">
-            Your booking is on hold. Please wait while we take you to VNPay to complete payment.
+            Your booking is on hold. Please wait while we take you to the payment page to complete payment.
           </p>
         </>
       )}

@@ -197,6 +197,18 @@ services:
       - VNP_HASH_SECRET=${VNP_HASH_SECRET}
       - VNP_PAYMENT_URL=${VNP_PAYMENT_URL}
       - VNP_RETURN_URL=${VNP_RETURN_URL}
+      # Cổng thanh toán: vnpay | sepay. Để trống: có VNP_* thì dùng VNPay, không có mà có SEPAY_MERCHANT_ID thì dùng SePay
+      - PAYMENT_PROVIDER=${PAYMENT_PROVIDER:-}
+      - PAYMENT_PUBLIC_API_URL=${PAYMENT_PUBLIC_API_URL:-}
+      # SePay Payment Gateway (sandbox | production)
+      - SEPAY_ENV=${SEPAY_ENV:-}
+      - SEPAY_MERCHANT_ID=${SEPAY_MERCHANT_ID:-}
+      - SEPAY_SECRET_KEY=${SEPAY_SECRET_KEY:-}
+      - SEPAY_CHECKOUT_URL=${SEPAY_CHECKOUT_URL:-}
+      - SEPAY_API_URL=${SEPAY_API_URL:-}
+      - SEPAY_IPN_SECRET_KEY=${SEPAY_IPN_SECRET_KEY:-}
+      # Trang FE payment-result mà SePay đưa trình duyệt về
+      - SEPAY_RETURN_URL=${SEPAY_RETURN_URL:-}
       # Payment order lifecycle + outbox
       - PAYMENT_ORDER_TTL_MINUTES=${PAYMENT_ORDER_TTL_MINUTES:-15}
       - PAYMENT_MIN_USABLE_WINDOW_SECONDS=${PAYMENT_MIN_USABLE_WINDOW_SECONDS:-60}

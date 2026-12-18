@@ -62,10 +62,20 @@ func (u *paymentUsecase) ProcessIPN(ctx context.Context, params map[string][]str
 		PaymentDate:       vnpPaymentDate,
 	}
 
+	return u.settleGatewayCallback(ctx, orderID, vnpAmount, vnpResponseCode == "00", evidence)
+}
+
+// settleGatewayCallback chốt một order theo kết quả cổng thanh toán đã được xác thực
+// (VNPay IPN/return, SePay webhook...). Dùng chung để mọi cổng đi qua cùng một luồng:
+// kiểm tra số tiền, chống replay, duplicate capture, escrow ví hệ thống và outbox event.
+// captured=true nghĩa là cổng xác nhận đã thu tiền thành công.
+func (u *paymentUsecase) settleGatewayCallback(ctx context.Context, orderID uuid.UUID, paidAmount int64, captured bool, evidence gatewayIPNEvidence) (bool, error) {
+	txnNo := evidence.TransactionNumber
+
 	// 3. Tiáº¿n hÃ nh cáº­p nháº­t Database
 	var alreadyProcessed bool
 	var appointmentID *uuid.UUID
-	err = u.uow.WithinTx(ctx, func(tx Tx) error {
+	err := u.uow.WithinTx(ctx, func(tx Tx) error {
 		order, appointmentOrders, err := loadOrderForIPN(ctx, tx, orderID)
 		if err != nil {
 			return err
@@ -84,12 +94,12 @@ func (u *paymentUsecase) ProcessIPN(ctx context.Context, params map[string][]str
 			return nil
 		}
 
-		if order.GrossAmount.Int64() != vnpAmount {
+		if order.GrossAmount.Int64() != paidAmount {
 			return errors.New("amount mismatch")
 		}
 		locallyExpired := order.Status == paymentdomain.OrderStatusExpired ||
 			(order.Status == paymentdomain.OrderStatusPending && paymentdomain.IsOrderExpired(u.clock(), order.ExpiresAt))
-		if locallyExpired && vnpResponseCode != "00" {
+		if locallyExpired && !captured {
 			if order.Status == paymentdomain.OrderStatusPending {
 				order.Status = paymentdomain.OrderStatusExpired
 				if err := tx.UpdateOrder(ctx, order); err != nil {
@@ -100,12 +110,12 @@ func (u *paymentUsecase) ProcessIPN(ctx context.Context, params map[string][]str
 			return nil
 		}
 
-		if vnpResponseCode == "00" && order.AppointmentID != nil {
+		if captured && order.AppointmentID != nil {
 			for i := range appointmentOrders {
 				other := &appointmentOrders[i]
 				if other.ID != order.ID && other.Status == paymentdomain.OrderStatusSuccess {
-					if vnpTxnNo != "" {
-						existing, lookupErr := tx.GetGatewayTxnRef(ctx, vnpTxnNo)
+					if txnNo != "" {
+						existing, lookupErr := tx.GetGatewayTxnRef(ctx, txnNo)
 						if lookupErr != nil && !errors.Is(lookupErr, ErrTxRecordNotFound) {
 							return lookupErr
 						}
@@ -125,8 +135,8 @@ func (u *paymentUsecase) ProcessIPN(ctx context.Context, params map[string][]str
 		}
 
 		// Replay attack check for orders that are still eligible for normal settlement.
-		if vnpTxnNo != "" {
-			existing, err := tx.GetGatewayTxnRef(ctx, vnpTxnNo)
+		if txnNo != "" {
+			existing, err := tx.GetGatewayTxnRef(ctx, txnNo)
 			if err != nil {
 				if !errors.Is(err, ErrTxRecordNotFound) {
 					return err
@@ -137,7 +147,7 @@ func (u *paymentUsecase) ProcessIPN(ctx context.Context, params map[string][]str
 		}
 
 		paidAt := u.clock().UnixMilli()
-		if vnpResponseCode == "00" {
+		if captured {
 			if order.AppointmentID != nil {
 				if err := tx.ExpireOtherPendingOrders(ctx, *order.AppointmentID, order.ID); err != nil {
 					return err
@@ -147,7 +157,7 @@ func (u *paymentUsecase) ProcessIPN(ctx context.Context, params map[string][]str
 			order.GatewayCaptureStatus = paymentdomain.GatewayCaptureSucceeded
 			order.FulfillmentStatus = paymentdomain.FulfillmentPending
 			order.PaidAt = &paidAt
-			order.GatewayTxnRef = vnpTxnNo
+			order.GatewayTxnRef = txnNo
 			applyGatewayEvidence(order, evidence)
 
 			if err := tx.UpdateOrder(ctx, order); err != nil {

@@ -75,6 +75,8 @@ export const PAYMENT_ENDPOINTS = {
   ORDERS: "/payments/orders",
   /** Public: verifies the VNPay return query (vnp_SecureHash), settles the order and returns payment + booking status. */
   VNPAY_RETURN: "/payments/vnpay-return",
+  /** Public: payment + booking status of a SePay order (?order_id=); settles it if SePay reports it paid. */
+  SEPAY_RETURN: "/payments/sepay-return",
   /** [PATIENT] Totals of own payments (total paid counts SUCCESS only). */
   ORDERS_SUMMARY: "/payments/orders/summary",
   ORDER: (orderId: string) => `/payments/orders/${orderId}`,
