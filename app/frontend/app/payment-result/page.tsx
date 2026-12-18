@@ -10,11 +10,60 @@ import type { PaymentReturnResult } from "@/types";
 
 const POLL_INTERVAL_MS = 2000;
 const MAX_POLLS = 10;
+/** SePay confirms asynchronously (IPN or REST check), so a pending order is polled for ~30s. */
+const MAX_SEPAY_PENDING_POLLS = 15;
+
+/** sepay_result appended to SEPAY_RETURN_URL by payment-service: success | error | cancel. */
+type SePayRedirectResult = "success" | "error" | "cancel";
+
+interface PaymentLink {
+  /** Loads payment + booking status; may settle the order server-side. */
+  load: () => Promise<PaymentReturnResult>;
+  /** SePay only: why SePay sent the browser back. */
+  sePayResult?: SePayRedirectResult;
+}
 
 type ViewState =
   | { kind: "loading" }
-  | { kind: "result"; result: PaymentReturnResult; waitingForBooking: boolean }
+  | {
+      kind: "result";
+      result: PaymentReturnResult;
+      waitingForBooking: boolean;
+      waitingForPayment: boolean;
+      sePayResult?: SePayRedirectResult;
+    }
   | { kind: "error"; message: string };
+
+/**
+ * VNPay appends vnp_* parameters (signed, verified server-side). SePay redirects to
+ * SEPAY_RETURN_URL with ?order_id=...&gateway=SEPAY&sepay_result=..., and the page polls
+ * payment-service, which checks SePay before answering.
+ */
+function readPaymentLink(rawQuery: string): PaymentLink | null {
+  const params = new URLSearchParams(rawQuery);
+  if (params.has("vnp_TxnRef")) {
+    return { load: () => paymentApi.verifyVNPayReturn(rawQuery) };
+  }
+  const orderId = params.get("order_id");
+  if (params.get("gateway") === "SEPAY" && orderId) {
+    const result = params.get("sepay_result");
+    return {
+      load: () => paymentApi.getSePayReturn(orderId),
+      sePayResult: result === "success" || result === "error" || result === "cancel" ? result : undefined,
+    };
+  }
+  return null;
+}
+
+/** SePay: keep polling a pending order unless the patient cancelled or the payment errored. */
+function isPaymentPending(result: PaymentReturnResult, link: PaymentLink): boolean {
+  return (
+    result.paymentStatus === "PENDING" &&
+    link.sePayResult !== undefined &&
+    link.sePayResult !== "cancel" &&
+    link.sePayResult !== "error"
+  );
+}
 
 /** Booking confirmation is asynchronous (outbox → gRPC/RabbitMQ), so keep polling while it is pending. */
 function isBookingPending(result: PaymentReturnResult): boolean {
@@ -26,32 +75,32 @@ function isBookingPending(result: PaymentReturnResult): boolean {
 }
 
 /**
- * VNPay's browser redirect target (VNP_RETURN_URL). The query string VNPay appended is
- * forwarded to payment-service, which verifies vnp_SecureHash, settles the order (idempotent,
- * same logic as the IPN) and reports the payment status plus the current booking status.
+ * Browser redirect target of the payment gateways (VNP_RETURN_URL / SEPAY_RETURN_URL).
+ * VNPay: the query string is forwarded to payment-service, which verifies vnp_SecureHash, settles
+ * the order (idempotent, same logic as the IPN) and reports payment + booking status.
+ * SePay: payment-service is polled by order id; it settles the order once SePay reports it paid.
  */
 export default function PaymentResultPage() {
   const [state, setState] = useState<ViewState>({ kind: "loading" });
 
   useEffect(() => {
     // Raw query string: VNPay's signature covers these exact parameters.
-    const rawQuery = window.location.search;
-    const hasPaymentParams = new URLSearchParams(rawQuery).has("vnp_TxnRef");
+    const link = readPaymentLink(window.location.search);
     let cancelled = false;
     let timer: ReturnType<typeof setTimeout> | undefined;
 
     const verify = async (attempt: number) => {
-      if (!hasPaymentParams) {
+      if (!link) {
         setState({ kind: "error", message: "No payment information was found in this link." });
         return;
       }
       try {
-        const result = await paymentApi.verifyVNPayReturn(rawQuery);
+        const result = await link.load();
         if (cancelled) return;
-        const pending = isBookingPending(result);
-        const waitingForBooking = pending && attempt < MAX_POLLS;
-        setState({ kind: "result", result, waitingForBooking });
-        if (waitingForBooking) {
+        const waitingForPayment = isPaymentPending(result, link) && attempt < MAX_SEPAY_PENDING_POLLS;
+        const waitingForBooking = isBookingPending(result) && attempt < MAX_POLLS;
+        setState({ kind: "result", result, waitingForBooking, waitingForPayment, sePayResult: link.sePayResult });
+        if (waitingForBooking || waitingForPayment) {
           timer = setTimeout(() => void verify(attempt + 1), POLL_INTERVAL_MS);
         }
       } catch {
@@ -102,7 +151,7 @@ function ResultContent({ state }: { state: ViewState }) {
     );
   }
 
-  const { result, waitingForBooking } = state;
+  const { result, waitingForBooking, waitingForPayment, sePayResult } = state;
   const amount = `${result.amountVnd.toLocaleString("vi-VN")} đ`;
 
   if (result.paymentStatus === "SUCCESS") {
@@ -130,14 +179,31 @@ function ResultContent({ state }: { state: ViewState }) {
     );
   }
 
+  if (result.paymentStatus === "PENDING" && (sePayResult === "cancel" || sePayResult === "error")) {
+    return (
+      <>
+        <StatusIcon tone="danger" />
+        <h1 className="text-2xl font-bold text-foreground">Payment not completed</h1>
+        <p className="text-sm text-muted-foreground">
+          {sePayResult === "cancel" ? "You cancelled the payment." : "The payment was not successful."} No money
+          was charged. Your booking is still on hold — you can pay again from My Bookings before it expires.
+        </p>
+        <OrderReference result={result} />
+      </>
+    );
+  }
+
   if (result.paymentStatus === "PENDING") {
     return (
       <>
         <StatusIcon tone="warning" />
         <h1 className="text-2xl font-bold text-foreground">Payment is being processed</h1>
         <p className="text-sm text-muted-foreground">
-          We have not received the final result from VNPay yet. Check My Bookings in a few minutes.
+          {waitingForPayment
+            ? "Waiting for the payment gateway to confirm your payment…"
+            : "We have not received the final result from the payment gateway yet. Check My Bookings in a few minutes."}
         </p>
+        {waitingForPayment && <Spinner className="h-6 w-6" />}
         <OrderReference result={result} />
       </>
     );
@@ -188,7 +254,7 @@ function OrderReference({ result }: { result: PaymentReturnResult }) {
   return (
     <p className="text-xs text-muted-foreground">
       Order {result.orderId}
-      {result.gatewayTxnRef ? ` · VNPay ref ${result.gatewayTxnRef}` : ""}
+      {result.gatewayTxnRef ? ` · Ref ${result.gatewayTxnRef}` : ""}
     </p>
   );
 }

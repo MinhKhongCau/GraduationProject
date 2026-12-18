@@ -130,6 +130,12 @@ services:
           # FE trang kết quả chuyển tiếp query VNPay; được xác thực bằng vnp_SecureHash, không cần JWT
           # (trên app native, trình duyệt thanh toán không có phiên đăng nhập).
           - /api/v1/payments/vnpay-return
+          # SePay: trang tự submit form sang SePay (trình duyệt mở trực tiếp, không có JWT)
+          - /api/v1/payments/sepay-checkout
+          # SePay IPN; xác thực bằng header X-Secret-Key, không cần JWT
+          - /api/v1/payments/sepay-ipn
+          # FE trang kết quả hỏi trạng thái đơn SePay (theo order UUID), không cần JWT
+          - /api/v1/payments/sepay-return
         strip_path: false
       - name: payment-private-routes
         paths:

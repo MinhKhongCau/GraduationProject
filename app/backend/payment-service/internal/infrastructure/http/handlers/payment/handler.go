@@ -10,6 +10,8 @@ type Handler struct {
 	manager apppayment.ManageUsecase
 	// settlement chi trả thù lao chuyên gia khi buổi tư vấn hoàn tất (route nội bộ).
 	settlement apppayment.SettlementUsecase
+	// sepayIPN bật IPN SePay (WithSePayIPN); nil khi đang dùng VNPay hoặc chưa cấu hình.
+	sepayIPN *SePayIPNConfig
 }
 
 func NewHandler(usecase apppayment.Usecase) *Handler {

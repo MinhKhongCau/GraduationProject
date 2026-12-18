@@ -54,7 +54,7 @@ func (u *paymentUsecase) CreateOrder(ctx context.Context, payerID uuid.UUID, app
 		CommissionRate:       commission.Rate,
 		CommissionAmount:     commission.Amount,
 		NetAmount:            commission.NetAmount,
-		Gateway:              "VNPAY",
+		Gateway:              u.gatewayName,
 		Status:               paymentdomain.OrderStatusPending,
 		GatewayCaptureStatus: paymentdomain.GatewayCapturePending,
 		FulfillmentStatus:    paymentdomain.FulfillmentPending,
@@ -176,7 +176,7 @@ func validateReusableOrder(existing, expected *paymentdomain.PaymentOrder) error
 		existing.PayerID != expected.PayerID ||
 		existing.ExpertID != expected.ExpertID ||
 		existing.GrossAmount != expected.GrossAmount ||
-		existing.Gateway != "VNPAY" || existing.ExpiresAt <= 0 {
+		existing.Gateway != expected.Gateway || existing.ExpiresAt <= 0 {
 		return ErrExistingOrderConflict
 	}
 	return nil

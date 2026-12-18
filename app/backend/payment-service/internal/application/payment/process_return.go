@@ -3,6 +3,7 @@ package payment
 import (
 	"context"
 	"log"
+	paymentdomain "payment-service/internal/domain/payment"
 
 	"github.com/google/uuid"
 )
@@ -49,11 +50,16 @@ func (u *paymentUsecase) ProcessReturn(ctx context.Context, params map[string][]
 		return nil, ErrPaymentOrderNotFound
 	}
 
+	return u.paymentReturnResult(ctx, order, firstIPNValue(params, "vnp_ResponseCode")), nil
+}
+
+// paymentReturnResult dựng kết quả cho trang payment-result (dùng chung VNPay và SePay).
+func (u *paymentUsecase) paymentReturnResult(ctx context.Context, order *paymentdomain.PaymentOrder, responseCode string) *PaymentReturnResult {
 	result := &PaymentReturnResult{
 		OrderID:       order.ID.String(),
 		PaymentStatus: order.Status.String(),
 		AmountVND:     order.GrossAmount.Int64(),
-		ResponseCode:  firstIPNValue(params, "vnp_ResponseCode"),
+		ResponseCode:  responseCode,
 		GatewayTxnRef: order.GatewayTxnRef,
 		PaidAt:        order.PaidAt,
 	}
@@ -61,7 +67,7 @@ func (u *paymentUsecase) ProcessReturn(ctx context.Context, params map[string][]
 		result.AppointmentID = order.AppointmentID.String()
 		result.BookingStatus = u.readBookingStatus(ctx, result.AppointmentID)
 	}
-	return result, nil
+	return result
 }
 
 func (u *paymentUsecase) readBookingStatus(ctx context.Context, appointmentID string) string {

@@ -14,7 +14,6 @@ import (
 	"payment-service/internal/infrastructure/client/bookingrest"
 	"payment-service/internal/infrastructure/client/internalauth"
 	"payment-service/internal/infrastructure/client/profilegrpc"
-	"payment-service/internal/infrastructure/client/vnpay"
 	paymentgrpc "payment-service/internal/infrastructure/grpc"
 	paymentHandler "payment-service/internal/infrastructure/http/handlers/payment"
 	walletHandler "payment-service/internal/infrastructure/http/handlers/wallet"
@@ -95,11 +94,12 @@ func main() {
 	// Usecases
 	walletUsecase := appwallet.NewUsecase(walletRepo)
 
-	vnpTmnCode := os.Getenv("VNP_TMN_CODE")
-	vnpHashSecret := os.Getenv("VNP_HASH_SECRET")
-	vnpPaymentURL := os.Getenv("VNP_PAYMENT_URL")
-	vnpReturnURL := os.Getenv("VNP_RETURN_URL")
-	vnpayClient := vnpay.NewVNPayClient(vnpTmnCode, vnpHashSecret, vnpPaymentURL, vnpReturnURL)
+	// Cổng thanh toán chọn theo env: VNPay (mặc định) hoặc SePay (xem payment_gateway.go).
+	gatewaySetup, err := selectPaymentGateway(os.Getenv)
+	if err != nil {
+		log.Fatalf("Invalid payment gateway config: %v", err)
+	}
+	log.Printf("💳 Payment gateway: %s", gatewaySetup.Name)
 
 	systemWalletUserID, err := uuid.Parse(config.AppConfig.SystemWalletUserID)
 	if err != nil {
@@ -107,7 +107,7 @@ func main() {
 	}
 
 	paymentUoW := repository.NewUnitOfWork(config.DB, walletUsecase)
-	paymentUsecase := apppayment.NewUsecaseWithOptions(paymentRepo, paymentUoW, vnpayClient, bookingSvcClient, apppayment.Options{
+	paymentUsecase := apppayment.NewUsecaseWithOptions(paymentRepo, paymentUoW, gatewaySetup.Gateway, bookingSvcClient, apppayment.Options{
 		OrderTTL:       config.AppConfig.PaymentOrderTTL,
 		MinimumWindow:  config.AppConfig.PaymentMinUsableWindow,
 		ManagedExperts: profileClient,
@@ -121,6 +121,9 @@ func main() {
 	// Handlers
 	wHandler := walletHandler.NewHandler(walletUsecase).WithManagedReader(appwallet.NewManagedReader(walletRepo, profileClient))
 	pHandler := paymentHandler.NewHandler(paymentUsecase)
+	if gatewaySetup.SePayIPN != nil {
+		pHandler.WithSePayIPN(*gatewaySetup.SePayIPN)
+	}
 	wdHandler := withdrawalHandler.NewHandler(withdrawalUsecase)
 
 	// 4.1 gRPC server: booking-service tra số tiền thanh toán của lịch hẹn (PaymentQueryService)

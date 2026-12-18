@@ -47,6 +47,23 @@ type PaymentGateway interface {
 	VerifyChecksum(params map[string][]string) bool
 }
 
+// DefaultGatewayName là giá trị payment_orders.gateway khi cổng không tự khai báo tên (VNPay).
+const DefaultGatewayName = paymentdomain.GatewayVNPay
+
+// GatewayNamer (tuỳ chọn): cổng thanh toán khai báo tên lưu vào payment_orders.gateway.
+type GatewayNamer interface {
+	GatewayName() string
+}
+
+func resolveGatewayName(gateway PaymentGateway) string {
+	if namer, ok := gateway.(GatewayNamer); ok {
+		if name := namer.GatewayName(); name != "" {
+			return name
+		}
+	}
+	return DefaultGatewayName
+}
+
 type Repository interface {
 	Create(order *paymentdomain.PaymentOrder) error
 	GetByID(orderID uuid.UUID) (*paymentdomain.PaymentOrder, error)
@@ -90,6 +107,8 @@ type paymentUsecase struct {
 	appointments AppointmentDirectory
 	// systemWalletUserID là ví của hệ thống: giữ tiền bệnh nhân trả cho tới khi buổi tư vấn hoàn tất.
 	systemWalletUserID uuid.UUID
+	// gatewayName lưu vào payment_orders.gateway (VNPAY | SEPAY).
+	gatewayName string
 }
 
 func NewUsecase(repo Repository, uow UnitOfWork, vnpayClient PaymentGateway, bookingClient BookingServiceClient) Usecase {
@@ -124,6 +143,7 @@ func NewUsecaseWithOptions(repo Repository, uow UnitOfWork, vnpayClient PaymentG
 		repo:           repo,
 		uow:            uow,
 		vnpayClient:    vnpayClient,
+		gatewayName:    resolveGatewayName(vnpayClient),
 		bookingClient:  bookingClient,
 		orderTTL:       options.OrderTTL,
 		minimumWindow:  options.MinimumWindow,
