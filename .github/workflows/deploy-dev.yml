@@ -128,12 +128,13 @@ jobs:
           VNP_PAYMENT_URL=${{ secrets.VNP_PAYMENT_URL }}
           VNP_RETURN_URL=${{ secrets.VNP_RETURN_URL }}
           PAYMENT_PROVIDER=${{ secrets.PAYMENT_PROVIDER }}
-          PAYMENT_PUBLIC_API_URL=${{ secrets.PAYMENT_PUBLIC_API_URL }}
+          PAYMENT_PUBLIC_API_URL=${{ secrets.PAYMENT_PUBLIC_API_URL || vars.NEXT_PUBLIC_API_URL || 'https://api.qmcloud.io.vn/api/v1' }}
           SEPAY_ENV=${{ secrets.SEPAY_ENV }}
           SEPAY_MERCHANT_ID=${{ secrets.SEPAY_MERCHANT_ID }}
           SEPAY_SECRET_KEY=${{ secrets.SEPAY_SECRET_KEY }}
+          SEPAY_PAYMENT_METHOD=${{ vars.SEPAY_PAYMENT_METHOD || 'BANK_TRANSFER' }}
           SEPAY_IPN_SECRET_KEY=${{ secrets.SEPAY_IPN_SECRET_KEY }}
-          SEPAY_RETURN_URL=${{ secrets.SEPAY_RETURN_URL }}
+          SEPAY_RETURN_URL=${{ secrets.SEPAY_RETURN_URL || 'https://sandbox.qmcloud.io.vn/payment-result' }}
 
           S3_BUCKET=${{ secrets.S3_BUCKET }}
           S3_ENDPOINT=${{ secrets.S3_ENDPOINT }}
